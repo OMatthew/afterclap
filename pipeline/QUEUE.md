@@ -4,7 +4,7 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 
 | Pri | Story | Format | Stage | Next action | Due |
 |---|---|---|---|---|---|
-| 1 | 22-lightning-mine | Short (feeds lf01) | 6 cut | Script v3 PASS, voice 53.1 s, art = lf01 crops (prep22.py). Cut review 1 FIX (scribble ridge drawing, slow opening, crater pool, two caption stamps): fixed, re-render; cut review 2 next. On SHIP: schedule **Wed Dec 2, 2:30 PM CT**, but only after Wednesday's run re-checks 20's stayed-to-watch (kill switch: 21 44%, 23 38%; if 20 settles under 50%, hold and tell Matthew). Related video: 20 now, lf01 once it is out | Dec 2 |
+| 1 | 22-lightning-mine | Short (feeds lf01) | 7 scheduled | **Wed Dec 2, 2:30 PM CT (lcHt58t8TE4)**; gate 6 SHIP round 2. Wednesday's run first: re-check 20's stayed-to-watch (kill switch: 21 44%, 23 38%); if 20 settles under 50%, set 22 to Private and tell Matthew. After it is public: set 20's related video to 22 (Sonnet helper). Later: related video to lf01 | Dec 2 |
 | 1b | 20-first-sleep | Short | 8 learn | Public Nov 28 (7tonTaAymP4); 23's related video set to 20 (Nov 30). Stayed-to-watch 75% on 6 engaged views: re-check Wed | Wed run |
 | 1c | 21-turkey-pardon / 23-blue-hippo | Shorts | 8 learn | Stayed 43.9% / 38.0% (ANALYTICS-2026-11-30). Old private copy LdHCdWmI4QE: Matthew's to delete | weekly |
 | 2 | lf01-minefields | Long (16:9) | 5 art | 28 of 31 drawings traced. Next: redo four-things, defence-belt, walk-lane (Gemini, bold) or rethink those beats; then shots.py for 37 beats, layout (landscape), render, full-cut Fable review. Lesson from 22: thin-line Gemini drawings trace better after a crop and upscale (prep22.py) | publish ~Dec 7 (slipped) |
