@@ -7,11 +7,11 @@ In 1955,
 lightning hit a farm
 
 3
-00:00:02,560 --> 00:00:03,400
+00:00:02,560 --> 00:00:03,940
 field in Belgium.
 
 4
-00:00:03,400 --> 00:00:05,680
+00:00:03,940 --> 00:00:05,680
 And the field blew up.
 
 5
@@ -71,11 +71,11 @@ In the First World War,
 German troops held
 
 19
-00:00:24,060 --> 00:00:25,180
+00:00:24,060 --> 00:00:25,680
 the high ground here.
 
 20
-00:00:25,180 --> 00:00:27,080
+00:00:25,680 --> 00:00:27,080
 So British miners dug
 
 21

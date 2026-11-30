@@ -64,20 +64,16 @@
    ],
    "paint": [
     {
-     "word": "lightning",
-     "t": 1.58,
+     "word": "1955",
+     "t": 0.18,
      "art": "storm-field",
      "at": [
       0.832,
       0.2
      ],
-     "R": 26,
+     "R": 44,
      "exit": "right",
-     "splat": {
-      "nSpk": 0,
-      "nSat": 0,
-      "drip": 0
-     }
+     "enter": "right"
     }
    ]
   },
@@ -127,10 +123,10 @@
      "t": 9.58,
      "art": "crater",
      "at": [
-      0.5469,
-      0.7006
+      0.8594,
+      0.5732
      ],
-     "R": 64,
+     "R": 34,
      "enter": "top",
      "splat": {
       "nSpk": 0,
@@ -143,8 +139,8 @@
      "t": 12.74,
      "art": "crater",
      "at": [
-      0.8398,
-      0.5945
+      0.7422,
+      0.1486
      ],
      "R": 34,
      "exit": "right",
@@ -222,7 +218,12 @@
       0.6385
      ],
      "R": 44,
-     "exit": "left"
+     "exit": "left",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
     }
    ]
   },
@@ -230,24 +231,29 @@
    "id": 6,
    "art": [
     {
-     "id": "ridge-blast",
+     "id": "plunger",
      "x": 540,
      "y": 765,
-     "w": 1040
+     "w": 760
     }
    ],
    "paint": [
     {
      "word": "nineteen",
      "t": 31.98,
-     "art": "ridge-blast",
+     "art": "plunger",
      "at": [
-      0.5221,
-      0.4412
+      0.6318,
+      0.5268
      ],
-     "R": 40,
+     "R": 60,
      "exit": "right",
-     "enter": "left"
+     "enter": "left",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
     }
    ]
   },
@@ -267,7 +273,7 @@
      "t": 40.5,
      "art": "lost-mines",
      "at": [
-      0.8644,
+      0.8196,
       0.7434
      ],
      "R": 40,
@@ -327,7 +333,7 @@
      "t": 45.3,
      "art": "soil-section",
      "at": [
-      0.4284,
+      0.4971,
       0.9017
      ],
      "R": 34,

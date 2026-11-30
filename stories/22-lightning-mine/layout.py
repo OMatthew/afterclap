@@ -37,7 +37,7 @@ ART = {
     3: [fit('crater', 1040)],
     4: [fit('soil-section', 1040)],
     5: [fit('tunnel-listeners', 1040)],
-    6: [fit('ridge-blast', 1040)],
+    6: [fit('plunger', 760)],
     7: [fit('lost-mines', 1040)],
     8: [fit('field-blast', 1040)],
     9: [fit('soil-section', 1040)],
@@ -55,17 +55,17 @@ def ex(swell=None, calm=True, exit=None, enter=None):
 # Red lead throughout; no colour is called out. A cow dies and things explode, so every splat is calm and nothing
 # lands on a cow, the farmer or the miner: paint goes on the bolt, the blasts, the crater, the charges and the crates.
 PAINT = {
-    (1, 'lightning'): ('storm-field', [852, 215], 26, ex(exit='right')),               # the bolt above the pylon; cows far left-bottom
+    (1, '1955'): ('storm-field', [852, 215], 44, ex(enter='right', exit='right', calm=False)),          # the bolt, landing in the first half second (hook); cows far left-bottom
     (2, 'blew'): ('field-blast', [560, 360], 44, ex(enter='right', exit='up')),        # the blast column, well right of the running cows
-    (3, 'crater'): ('crater', [560, 330], 64, ex(enter='top')),                        # the crater floor, far from the farmer at left
-    (3, 'buries'): ('crater', [860, 280], 34, ex(exit='right')),                       # the far (right) rim: moves away from the farmer
+    (3, 'crater'): ('crater', [880, 270], 34, ex(enter='top')),                        # the far (right) rim, not the floor: a red pool after 'a cow was killed' read as blood (cut review 3)
+    (3, 'buries'): ('crater', [760, 70], 34, ex(exit='right')),                        # the farmhouse roof, further from the farmer
     (4, 'only'): ('soil-section', [95, 468], 34, ex(enter='right', exit='up')),        # the left charge
     (5, 'tunnels'): ('tunnel-listeners', [240, 100], 26, ex(enter='top')),             # the tunnel roof timber, left of the miner
-    (5, 'explosives'): ('tunnel-listeners', [95, 250], 44, ex(exit='left', calm=False)),  # the crates; the path runs down-left, away from his face
-    (6, 'nineteen'): ('ridge-blast', [520, 190], 40, ex(enter='left', exit='right', calm=False)),  # the middle blast (no people)
-    (7, 'left'): ('lost-mines', [872, 268], 40, ex(enter='right', exit='up')),         # the round charge on its wire
+    (5, 'explosives'): ('tunnel-listeners', [95, 250], 44, ex(exit='left')),          # the crates; the path runs down-left, away from his face; calm (no spatter by the miner)
+    (6, 'nineteen'): ('plunger', [520, 470], 60, ex(enter='left', exit='right')),     # the detonator box (ridge-blast re-ink was a scribble, cut review 1)
+    (7, 'left'): ('lost-mines', [828, 268], 40, ex(enter='right', exit='up')),         # the round charge on its wire
     (8, 'them'): ('field-blast', [560, 360], 44, ex(enter='top', exit='up')),           # back on the blast column, after the scroll settles
-    (9, 'still'): ('soil-section', [440, 468], 34, ex(enter='top', exit='up')),        # the middle charge
+    (9, 'still'): ('soil-section', [510, 468], 34, ex(enter='top', exit='up')),        # the middle charge
     (10, 'top'): ('farm-end', [512, 1372], 70, ex(enter='top')),                       # the charge under the farm, the last image
 }
 

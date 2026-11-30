@@ -27,19 +27,19 @@ A = {
     'crater': 'A farmer looks into a huge crater in the field; a farmhouse behind',
     'soil-section': 'Cross-section: five charges deep under a field, with a pylon and a farm on top',
     'tunnel-listeners': 'A WWI miner kneels listening in a timbered tunnel; crates stacked behind',
-    'ridge-blast': 'Night: a row of tall blasts along a low ridge with a ruined village on top',
+    'plunger': 'A plunger detonator box with its wire',
     'lost-mines': 'Underground: a flooded tunnel, a collapsed tunnel, and one round charge on a wire',
     'farm-end': 'A rebuilt farmhouse on the surface; deep below it, a charge at the end of its shaft',
 }
 art = lambda *ids: [{'id': i, 'desc': A[i]} for i in ids]
 
 S = []
-S.append(('In', 1, 'In 1955, lightning hit a farm field in Belgium.', art('storm-field'), [('the bolt', 'lightning', 1)]))
+S.append(('In', 1, 'In 1955, lightning hit a farm field in Belgium.', art('storm-field'), [('the bolt', '1955', 1)]))
 S.append(('And', 1, 'And the field blew up.', art('field-blast'), [('the blast', 'blew', 1)]))
-S.append(('A', 1, 'A cow was killed. Where the grass had been, there was a crater big enough to swallow a house. So who buries a bomb under a field?', art('crater'), [('the crater', 'crater', 1), ('the far rim', 'buries', 1)]))
+S.append(('A', 1, 'A cow was killed. Where the grass had been, there was a crater big enough to swallow a house. So who buries a bomb under a field?', art('crater'), [('the far rim', 'crater', 1), ('the farmhouse roof', 'buries', 1)]))
 S.append(('British', 1, "The British army. On purpose. Nearly forty years earlier. And that bomb wasn't the only one.", art('soil-section'), [('a charge', 'only', 1)]))
 S.append(('In', 1, 'In the First World War, German troops held the high ground here. So British miners dug tunnels under them, and packed the tunnels with explosives.', art('tunnel-listeners'), [('the tunnel roof', 'tunnels', 1), ('the crates', 'explosives', 1)]))
-S.append(('Then', 1, 'Then the British set off nineteen of those mines, within seconds of each other, and took the high ground that same day.', art('ridge-blast'), [('the blast', 'nineteen', 1)]))
+S.append(('Then', 1, 'Then the British set off nineteen of those mines, within seconds of each other, and took the high ground that same day.', art('plunger'), [('the plunger box', 'nineteen', 1)]))
 S.append(('But', 1, 'But not every mine was used. A few were left in the ground.', art('lost-mines'), [('the charge', 'left', 1)]))
 S.append(('lightning', 1, 'The lightning found one of them.', art('field-blast'), [('the blast', 'them', 1)]))
 S.append(('The', 1, 'The rest are thought to still be down there. Nobody has dug them up.', art('soil-section'), [('a charge', 'still', 1)]))
@@ -49,6 +49,8 @@ scenes, cursor = [], 0.0
 for k, (w0, n0, line, arts, paints) in enumerate(S):
     t0 = 0.0 if k == 0 else at(w0, n0, after=cursor + 0.05)
     start = 0.0 if k == 0 else round(t0 - 0.12, 2)
+    if k == 1:   # the blast arrives in the pause after 'Belgium', not after 'And' (cut review 1)
+        start = round(at('Belgium') + 0.35, 2)
     cursor = t0
     sc = {'id': k + 1, 'start': start, 'line': line, 'art': arts, 'paint': []}
     for on, word, n in paints:

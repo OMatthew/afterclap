@@ -9,7 +9,7 @@
     {
       "id": 1,
       "start": 0.0,
-      "end": 3.36,
+      "end": 3.53,
       "line": "In 1955, lightning hit a farm field in Belgium.",
       "art": [
         {
@@ -20,14 +20,14 @@
       "paint": [
         {
           "on": "the bolt",
-          "word": "lightning",
-          "t": 1.58
+          "word": "1955",
+          "t": 0.18
         }
       ]
     },
     {
       "id": 2,
-      "start": 3.36,
+      "start": 3.53,
       "end": 5.64,
       "line": "And the field blew up.",
       "art": [
@@ -57,12 +57,12 @@
       ],
       "paint": [
         {
-          "on": "the crater",
+          "on": "the far rim",
           "word": "crater",
           "t": 9.58
         },
         {
-          "on": "the far rim",
+          "on": "the farmhouse roof",
           "word": "buries",
           "t": 12.74
         }
@@ -118,13 +118,13 @@
       "line": "Then the British set off nineteen of those mines, within seconds of each other, and took the high ground that same day.",
       "art": [
         {
-          "id": "ridge-blast",
-          "desc": "Night: a row of tall blasts along a low ridge with a ruined village on top"
+          "id": "plunger",
+          "desc": "A plunger detonator box with its wire"
         }
       ],
       "paint": [
         {
-          "on": "the blast",
+          "on": "the plunger box",
           "word": "nineteen",
           "t": 31.98
         }

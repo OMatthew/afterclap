@@ -11,13 +11,13 @@ CROPS = {  # id: (left, top, right, bottom) in the 1024-wide lf01 drawing
     'field-blast': (30, 40, 900, 640),
     'crater': (0, 160, 1024, 650),
     'tunnel-listeners': (0, 220, 820, 640),
-    'ridge-blast': (60, 60, 1000, 600),
+    'plunger': (40, 140, 470, 600),        # from plunger-vs-mine: the left half, the detonator
     'lost-mines': (0, 120, 1024, 640),
     'soil-section': (0, 80, 1024, 660),
     'farm-end': (726, 150, 1024, 660),   # from soil-section: the rebuilt farm over its charge
 }
 for aid, box in CROPS.items():
-    im = Image.open(os.path.join(SRC, {'farm-end': 'soil-section'}.get(aid, aid) + '.png')).convert('RGB').crop(box)
+    im = Image.open(os.path.join(SRC, {'farm-end': 'soil-section', 'plunger': 'plunger-vs-mine'}.get(aid, aid) + '.png')).convert('RGB').crop(box)
     w, h = im.size
     im = im.resize((1024, round(h * 1024 / w)), Image.LANCZOS)
     os.makedirs(os.path.join(HERE, 'art'), exist_ok=True)
