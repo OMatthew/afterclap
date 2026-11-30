@@ -1,0 +1,210 @@
+{
+  "story": "22-lightning-mine",
+  "question": "Why did a field in Belgium blow up?",
+  "audio": "voice.mp3",
+  "words": "words.json",
+  "duration": 53.6,
+  "notes": "Narration v3 (Fable v3 PASS; panel v1 PASS, v2 re-panel). Times from words.json via shots.py. Each scene is one stop on the vertical paper strip.",
+  "scenes": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.36,
+      "line": "In 1955, lightning hit a farm field in Belgium.",
+      "art": [
+        {
+          "id": "storm-field",
+          "desc": "A storm over a flat field: lightning at a power pylon, two cows grazing"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the bolt",
+          "word": "lightning",
+          "t": 1.58
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.36,
+      "end": 5.64,
+      "line": "And the field blew up.",
+      "art": [
+        {
+          "id": "field-blast",
+          "desc": "The field erupts in a tall blast beside the tipping pylon; two cows run"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the blast",
+          "word": "blew",
+          "t": 4.64
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 5.64,
+      "end": 15.02,
+      "line": "A cow was killed. Where the grass had been, there was a crater big enough to swallow a house. So who buries a bomb under a field?",
+      "art": [
+        {
+          "id": "crater",
+          "desc": "A farmer looks into a huge crater in the field; a farmhouse behind"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the crater",
+          "word": "crater",
+          "t": 9.58
+        },
+        {
+          "on": "the far rim",
+          "word": "buries",
+          "t": 12.74
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 15.02,
+      "end": 21.66,
+      "line": "The British army. On purpose. Nearly forty years earlier. And that bomb wasn't the only one.",
+      "art": [
+        {
+          "id": "soil-section",
+          "desc": "Cross-section: five charges deep under a field, with a pylon and a farm on top"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a charge",
+          "word": "only",
+          "t": 20.72
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 21.66,
+      "end": 30.6,
+      "line": "In the First World War, German troops held the high ground here. So British miners dug tunnels under them, and packed the tunnels with explosives.",
+      "art": [
+        {
+          "id": "tunnel-listeners",
+          "desc": "A WWI miner kneels listening in a timbered tunnel; crates stacked behind"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the tunnel roof",
+          "word": "tunnels",
+          "t": 27.16
+        },
+        {
+          "on": "the crates",
+          "word": "explosives",
+          "t": 29.38
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 30.6,
+      "end": 37.46,
+      "line": "Then the British set off nineteen of those mines, within seconds of each other, and took the high ground that same day.",
+      "art": [
+        {
+          "id": "ridge-blast",
+          "desc": "Night: a row of tall blasts along a low ridge with a ruined village on top"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the blast",
+          "word": "nineteen",
+          "t": 31.98
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 37.46,
+      "end": 42.06,
+      "line": "But not every mine was used. A few were left in the ground.",
+      "art": [
+        {
+          "id": "lost-mines",
+          "desc": "Underground: a flooded tunnel, a collapsed tunnel, and one round charge on a wire"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the charge",
+          "word": "left",
+          "t": 40.5
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 42.06,
+      "end": 44.04,
+      "line": "The lightning found one of them.",
+      "art": [
+        {
+          "id": "field-blast",
+          "desc": "The field erupts in a tall blast beside the tipping pylon; two cows run"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the blast",
+          "word": "them",
+          "t": 43.48
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 44.04,
+      "end": 48.72,
+      "line": "The rest are thought to still be down there. Nobody has dug them up.",
+      "art": [
+        {
+          "id": "soil-section",
+          "desc": "Cross-section: five charges deep under a field, with a pylon and a farm on top"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a charge",
+          "word": "still",
+          "t": 45.3
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 48.72,
+      "end": 53.6,
+      "line": "And after the war, someone rebuilt a farm right on top of one.",
+      "art": [
+        {
+          "id": "farm-end",
+          "desc": "A rebuilt farmhouse on the surface; deep below it, a charge at the end of its shaft"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the charge",
+          "word": "top",
+          "t": 52.18
+        }
+      ]
+    }
+  ]
+}

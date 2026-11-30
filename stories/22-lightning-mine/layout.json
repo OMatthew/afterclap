@@ -1,0 +1,374 @@
+{
+ "style": {
+  "ink": 6.4,
+  "inner": 0.68,
+  "minLen": 5,
+  "boil": 0.35,
+  "boilFps": 4,
+  "reel": {
+   "on": false
+  },
+  "loop": true,
+  "loopFade": [
+   0.75,
+   0.1
+  ],
+  "introTitle": {
+   "words": [
+    "Why did a field",
+    "in Belgium blow up?"
+   ],
+   "until": 2.6,
+   "fade": 0.4,
+   "size": 100,
+   "top": 190
+  },
+  "cap": {
+   "size": 80,
+   "stroke": 1.1,
+   "maxW": 900
+  },
+  "capChars": 26,
+  "hangIntro": true
+ },
+ "cover": {
+  "words": [
+   "Still",
+   "down there."
+  ],
+  "art": "farm-end",
+  "at": [
+   0.5089,
+   0.908
+  ],
+  "x": 540,
+  "y": 1180,
+  "w": 700,
+  "R": 80,
+  "splat": {
+   "nSpk": 0,
+   "nSat": 0,
+   "drip": 0
+  }
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "art": [
+    {
+     "id": "storm-field",
+     "x": 540,
+     "y": 985,
+     "w": 867
+    }
+   ],
+   "paint": [
+    {
+     "word": "lightning",
+     "t": 1.58,
+     "art": "storm-field",
+     "at": [
+      0.832,
+      0.2
+     ],
+     "R": 26,
+     "exit": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "art": [
+    {
+     "id": "field-blast",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "blew",
+     "t": 4.64,
+     "art": "field-blast",
+     "at": [
+      0.5442,
+      0.4894
+     ],
+     "R": 44,
+     "exit": "up",
+     "enter": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "art": [
+    {
+     "id": "crater",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "crater",
+     "t": 9.58,
+     "art": "crater",
+     "at": [
+      0.5469,
+      0.7006
+     ],
+     "R": 64,
+     "enter": "top",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "buries",
+     "t": 12.74,
+     "art": "crater",
+     "at": [
+      0.8398,
+      0.5945
+     ],
+     "R": 34,
+     "exit": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "art": [
+    {
+     "id": "soil-section",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "only",
+     "t": 20.72,
+     "art": "soil-section",
+     "at": [
+      0.0902,
+      0.9017
+     ],
+     "R": 34,
+     "exit": "up",
+     "enter": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "art": [
+    {
+     "id": "tunnel-listeners",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "tunnels",
+     "t": 27.16,
+     "art": "tunnel-listeners",
+     "at": [
+      0.2152,
+      0.0615
+     ],
+     "R": 26,
+     "enter": "top",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "explosives",
+     "t": 29.38,
+     "art": "tunnel-listeners",
+     "at": [
+      0.0701,
+      0.6385
+     ],
+     "R": 44,
+     "exit": "left"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "art": [
+    {
+     "id": "ridge-blast",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "nineteen",
+     "t": 31.98,
+     "art": "ridge-blast",
+     "at": [
+      0.5221,
+      0.4412
+     ],
+     "R": 40,
+     "exit": "right",
+     "enter": "left"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "art": [
+    {
+     "id": "lost-mines",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "left",
+     "t": 40.5,
+     "art": "lost-mines",
+     "at": [
+      0.8644,
+      0.7434
+     ],
+     "R": 40,
+     "exit": "up",
+     "enter": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "art": [
+    {
+     "id": "field-blast",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "them",
+     "t": 43.48,
+     "art": "field-blast",
+     "at": [
+      0.5442,
+      0.4894
+     ],
+     "R": 44,
+     "exit": "up",
+     "enter": "top",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "art": [
+    {
+     "id": "soil-section",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "still",
+     "t": 45.3,
+     "art": "soil-section",
+     "at": [
+      0.4284,
+      0.9017
+     ],
+     "R": 34,
+     "exit": "up",
+     "enter": "top",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "art": [
+    {
+     "id": "farm-end",
+     "x": 540,
+     "y": 745,
+     "w": 779
+    }
+   ],
+   "paint": [
+    {
+     "word": "top",
+     "t": 52.18,
+     "art": "farm-end",
+     "at": [
+      0.5089,
+      0.908
+     ],
+     "R": 70,
+     "enter": "top",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  }
+ ]
+}
