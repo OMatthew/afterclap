@@ -65,7 +65,7 @@
    "paint": [
     {
      "word": "1955",
-     "t": 0.18,
+     "t": 0.14,
      "art": "storm-field",
      "at": [
       0.832,
@@ -120,7 +120,7 @@
    "paint": [
     {
      "word": "crater",
-     "t": 9.58,
+     "t": 9.64,
      "art": "crater",
      "at": [
       0.8594,
@@ -136,7 +136,7 @@
     },
     {
      "word": "buries",
-     "t": 12.74,
+     "t": 12.84,
      "art": "crater",
      "at": [
       0.7422,
@@ -164,8 +164,8 @@
    ],
    "paint": [
     {
-     "word": "only",
-     "t": 20.72,
+     "word": "purpose",
+     "t": 16.66,
      "art": "soil-section",
      "at": [
       0.0902,
@@ -195,7 +195,7 @@
    "paint": [
     {
      "word": "tunnels",
-     "t": 27.16,
+     "t": 24.8,
      "art": "tunnel-listeners",
      "at": [
       0.2152,
@@ -211,7 +211,7 @@
     },
     {
      "word": "explosives",
-     "t": 29.38,
+     "t": 26.92,
      "art": "tunnel-listeners",
      "at": [
       0.0701,
@@ -240,7 +240,7 @@
    "paint": [
     {
      "word": "nineteen",
-     "t": 31.98,
+     "t": 29.64,
      "art": "plunger",
      "at": [
       0.6318,
@@ -270,7 +270,7 @@
    "paint": [
     {
      "word": "left",
-     "t": 40.5,
+     "t": 38.12,
      "art": "lost-mines",
      "at": [
       0.8196,
@@ -300,7 +300,7 @@
    "paint": [
     {
      "word": "them",
-     "t": 43.48,
+     "t": 41.16,
      "art": "field-blast",
      "at": [
       0.5442,
@@ -330,7 +330,7 @@
    "paint": [
     {
      "word": "still",
-     "t": 45.3,
+     "t": 43.16,
      "art": "soil-section",
      "at": [
       0.4971,
@@ -360,7 +360,7 @@
    "paint": [
     {
      "word": "top",
-     "t": 52.18,
+     "t": 50.2,
      "art": "farm-end",
      "at": [
       0.5089,

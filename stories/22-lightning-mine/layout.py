@@ -59,7 +59,7 @@ PAINT = {
     (2, 'blew'): ('field-blast', [560, 360], 44, ex(enter='right', exit='up')),        # the blast column, well right of the running cows
     (3, 'crater'): ('crater', [880, 270], 34, ex(enter='top')),                        # the far (right) rim, not the floor: a red pool after 'a cow was killed' read as blood (cut review 3)
     (3, 'buries'): ('crater', [760, 70], 34, ex(exit='right')),                        # the farmhouse roof, further from the farmer
-    (4, 'only'): ('soil-section', [95, 468], 34, ex(enter='right', exit='up')),        # the left charge
+    (4, 'purpose'): ('soil-section', [95, 468], 34, ex(enter='right', exit='up')),     # the left charge
     (5, 'tunnels'): ('tunnel-listeners', [240, 100], 26, ex(enter='top')),             # the tunnel roof timber, left of the miner
     (5, 'explosives'): ('tunnel-listeners', [95, 250], 44, ex(exit='left')),          # the crates; the path runs down-left, away from his face; calm (no spatter by the miner)
     (6, 'nineteen'): ('plunger', [520, 470], 60, ex(enter='left', exit='right')),     # the detonator box (ridge-blast re-ink was a scribble, cut review 1)

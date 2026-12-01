@@ -37,11 +37,11 @@ S = []
 S.append(('In', 1, 'In 1955, lightning hit a farm field in Belgium.', art('storm-field'), [('the bolt', '1955', 1)]))
 S.append(('And', 1, 'And the field blew up.', art('field-blast'), [('the blast', 'blew', 1)]))
 S.append(('A', 1, 'A cow was killed. Where the grass had been, there was a crater big enough to swallow a house. So who buries a bomb under a field?', art('crater'), [('the far rim', 'crater', 1), ('the farmhouse roof', 'buries', 1)]))
-S.append(('British', 1, "The British army. On purpose. Nearly forty years earlier. And that bomb wasn't the only one.", art('soil-section'), [('a charge', 'only', 1)]))
+S.append(('British', 1, "The British army put it there on purpose, nearly forty years earlier.", art('soil-section'), [('a charge', 'purpose', 1)]))
 S.append(('In', 1, 'In the First World War, German troops held the high ground here. So British miners dug tunnels under them, and packed the tunnels with explosives.', art('tunnel-listeners'), [('the tunnel roof', 'tunnels', 1), ('the crates', 'explosives', 1)]))
 S.append(('Then', 1, 'Then the British set off nineteen of those mines, within seconds of each other, and took the high ground that same day.', art('plunger'), [('the plunger box', 'nineteen', 1)]))
 S.append(('But', 1, 'But not every mine was used. A few were left in the ground.', art('lost-mines'), [('the charge', 'left', 1)]))
-S.append(('lightning', 1, 'The lightning found one of them.', art('field-blast'), [('the blast', 'them', 1)]))
+S.append(('lightning', 1, 'The lightning set off one of them.', art('field-blast'), [('the blast', 'them', 1)]))
 S.append(('The', 1, 'The rest are thought to still be down there. Nobody has dug them up.', art('soil-section'), [('a charge', 'still', 1)]))
 S.append(('And', 1, 'And after the war, someone rebuilt a farm right on top of one.', art('farm-end'), [('the charge', 'top', 1)]))
 
@@ -67,7 +67,7 @@ out = {
     'story': '22-lightning-mine',
     'question': "Why did a field in Belgium blow up?",
     'audio': 'voice.mp3', 'words': 'words.json', 'duration': dur,
-    'notes': 'Narration v3 (Fable v3 PASS; panel v1 PASS, v2 re-panel). Times from words.json via shots.py. Each scene is one stop on the vertical paper strip.',
+    'notes': 'Narration v4 (Fable v4 PASS; panel v1 PASS, v2 re-panel). Times from words.json via shots.py. Each scene is one stop on the vertical paper strip.',
     'scenes': [{k: s[k] for k in ('id', 'start', 'end', 'line', 'art', 'paint') if k in s} for s in scenes],
 }
 with open(os.path.join(HERE, 'shots.json'), 'w') as fh:

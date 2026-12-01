@@ -3,13 +3,13 @@
   "question": "Why did a field in Belgium blow up?",
   "audio": "voice.mp3",
   "words": "words.json",
-  "duration": 53.6,
-  "notes": "Narration v3 (Fable v3 PASS; panel v1 PASS, v2 re-panel). Times from words.json via shots.py. Each scene is one stop on the vertical paper strip.",
+  "duration": 51.6,
+  "notes": "Narration v4 (Fable v4 PASS; panel v1 PASS, v2 re-panel). Times from words.json via shots.py. Each scene is one stop on the vertical paper strip.",
   "scenes": [
     {
       "id": 1,
       "start": 0.0,
-      "end": 3.53,
+      "end": 3.51,
       "line": "In 1955, lightning hit a farm field in Belgium.",
       "art": [
         {
@@ -21,14 +21,14 @@
         {
           "on": "the bolt",
           "word": "1955",
-          "t": 0.18
+          "t": 0.14
         }
       ]
     },
     {
       "id": 2,
-      "start": 3.53,
-      "end": 5.64,
+      "start": 3.51,
+      "end": 5.72,
       "line": "And the field blew up.",
       "art": [
         {
@@ -46,8 +46,8 @@
     },
     {
       "id": 3,
-      "start": 5.64,
-      "end": 15.02,
+      "start": 5.72,
+      "end": 15.22,
       "line": "A cow was killed. Where the grass had been, there was a crater big enough to swallow a house. So who buries a bomb under a field?",
       "art": [
         {
@@ -59,20 +59,20 @@
         {
           "on": "the far rim",
           "word": "crater",
-          "t": 9.58
+          "t": 9.64
         },
         {
           "on": "the farmhouse roof",
           "word": "buries",
-          "t": 12.74
+          "t": 12.84
         }
       ]
     },
     {
       "id": 4,
-      "start": 15.02,
-      "end": 21.66,
-      "line": "The British army. On purpose. Nearly forty years earlier. And that bomb wasn't the only one.",
+      "start": 15.22,
+      "end": 19.36,
+      "line": "The British army put it there on purpose, nearly forty years earlier.",
       "art": [
         {
           "id": "soil-section",
@@ -82,15 +82,15 @@
       "paint": [
         {
           "on": "a charge",
-          "word": "only",
-          "t": 20.72
+          "word": "purpose",
+          "t": 16.66
         }
       ]
     },
     {
       "id": 5,
-      "start": 21.66,
-      "end": 30.6,
+      "start": 19.36,
+      "end": 27.98,
       "line": "In the First World War, German troops held the high ground here. So British miners dug tunnels under them, and packed the tunnels with explosives.",
       "art": [
         {
@@ -102,19 +102,19 @@
         {
           "on": "the tunnel roof",
           "word": "tunnels",
-          "t": 27.16
+          "t": 24.8
         },
         {
           "on": "the crates",
           "word": "explosives",
-          "t": 29.38
+          "t": 26.92
         }
       ]
     },
     {
       "id": 6,
-      "start": 30.6,
-      "end": 37.46,
+      "start": 27.98,
+      "end": 35.18,
       "line": "Then the British set off nineteen of those mines, within seconds of each other, and took the high ground that same day.",
       "art": [
         {
@@ -126,14 +126,14 @@
         {
           "on": "the plunger box",
           "word": "nineteen",
-          "t": 31.98
+          "t": 29.64
         }
       ]
     },
     {
       "id": 7,
-      "start": 37.46,
-      "end": 42.06,
+      "start": 35.18,
+      "end": 39.64,
       "line": "But not every mine was used. A few were left in the ground.",
       "art": [
         {
@@ -145,15 +145,15 @@
         {
           "on": "the charge",
           "word": "left",
-          "t": 40.5
+          "t": 38.12
         }
       ]
     },
     {
       "id": 8,
-      "start": 42.06,
-      "end": 44.04,
-      "line": "The lightning found one of them.",
+      "start": 39.64,
+      "end": 41.96,
+      "line": "The lightning set off one of them.",
       "art": [
         {
           "id": "field-blast",
@@ -164,14 +164,14 @@
         {
           "on": "the blast",
           "word": "them",
-          "t": 43.48
+          "t": 41.16
         }
       ]
     },
     {
       "id": 9,
-      "start": 44.04,
-      "end": 48.72,
+      "start": 41.96,
+      "end": 46.74,
       "line": "The rest are thought to still be down there. Nobody has dug them up.",
       "art": [
         {
@@ -183,14 +183,14 @@
         {
           "on": "a charge",
           "word": "still",
-          "t": 45.3
+          "t": 43.16
         }
       ]
     },
     {
       "id": 10,
-      "start": 48.72,
-      "end": 53.6,
+      "start": 46.74,
+      "end": 51.6,
       "line": "And after the war, someone rebuilt a farm right on top of one.",
       "art": [
         {
@@ -202,7 +202,7 @@
         {
           "on": "the charge",
           "word": "top",
-          "t": 52.18
+          "t": 50.2
         }
       ]
     }

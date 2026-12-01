@@ -6,13 +6,13 @@
   "art": "storm-field"
  },
  {
-  "t": -0.253,
+  "t": -0.287,
   "type": "drop",
   "x": 873.8439999999999,
   "gain": 0.6
  },
  {
-  "t": 0.16666666666666666,
+  "t": 0.13333333333333333,
   "type": "splat",
   "size": 44,
   "word": "1955"
@@ -64,219 +64,219 @@
   "art": "crater"
  },
  {
-  "t": 9.566666666666666,
+  "t": 9.633333333333333,
   "type": "splat",
   "size": 34,
   "word": "crater"
  },
  {
-  "t": 11.975,
+  "t": 12.075,
   "type": "gather"
  },
  {
-  "t": 12.295,
+  "t": 12.395,
   "type": "lift",
   "mode": "hop"
  },
  {
-  "t": 12.733333333333333,
+  "t": 12.833333333333334,
   "type": "splat",
   "size": 34,
   "word": "buries"
  },
  {
-  "t": 14.74,
+  "t": 14.94,
   "type": "gather"
  },
  {
-  "t": 15.09,
+  "t": 15.29,
   "type": "lift",
   "mode": "toss"
  },
  {
-  "t": 15.14,
+  "t": 15.34,
   "type": "scroll",
   "dur": 0.9
  },
  {
-  "t": 15.59,
+  "t": 15.79,
   "type": "pen",
-  "dur": 1,
+  "dur": 0.757,
   "art": "soil-section"
  },
  {
-  "t": 20.733333333333334,
+  "t": 16.666666666666668,
   "type": "splat",
   "size": 34,
-  "word": "only"
+  "word": "purpose"
  },
  {
-  "t": 21.233,
+  "t": 18.54,
   "type": "gather"
  },
  {
-  "t": 21.533,
-  "type": "scroll",
-  "dur": 0.8
- },
- {
-  "t": 21.583,
+  "t": 18.89,
   "type": "lift",
   "mode": "toss"
  },
  {
-  "t": 21.933,
+  "t": 18.94,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 19.39,
   "type": "pen",
   "dur": 1,
   "art": "tunnel-listeners"
  },
  {
-  "t": 27.166666666666668,
+  "t": 24.8,
   "type": "splat",
   "size": 26,
   "word": "tunnels"
  },
  {
-  "t": 28.616,
+  "t": 26.183,
   "type": "gather"
  },
  {
-  "t": 28.936,
+  "t": 26.503,
   "type": "lift",
   "mode": "hop"
  },
  {
-  "t": 29.366666666666667,
+  "t": 26.933333333333334,
   "type": "splat",
   "size": 44,
   "word": "explosives"
  },
  {
-  "t": 29.867,
+  "t": 27.433,
   "type": "gather"
  },
  {
-  "t": 30.167,
+  "t": 27.733,
   "type": "scroll",
-  "dur": 0.883
+  "dur": 0.8
  },
  {
-  "t": 30.217,
+  "t": 27.783,
   "type": "lift",
   "mode": "toss"
  },
  {
-  "t": 30.608,
+  "t": 28.133,
   "type": "pen",
-  "dur": 0.856,
+  "dur": 0.855,
   "art": "plunger"
  },
  {
-  "t": 31.966666666666665,
+  "t": 29.633333333333333,
   "type": "splat",
   "size": 60,
   "word": "nineteen"
  },
  {
-  "t": 36.62,
+  "t": 34.3,
   "type": "gather"
  },
  {
-  "t": 36.97,
+  "t": 34.65,
   "type": "lift",
   "mode": "toss"
  },
  {
-  "t": 37.02,
+  "t": 34.7,
   "type": "scroll",
-  "dur": 0.9
+  "dur": 0.93
  },
  {
-  "t": 37.47,
+  "t": 35.165,
   "type": "pen",
   "dur": 1,
   "art": "lost-mines"
  },
  {
-  "t": 40.5,
+  "t": 38.13333333333333,
   "type": "splat",
   "size": 40,
   "word": "left"
  },
  {
-  "t": 41.78,
+  "t": 39.36,
   "type": "gather"
  },
  {
-  "t": 42.13,
+  "t": 39.71,
   "type": "lift",
   "mode": "toss"
  },
  {
-  "t": 42.18,
+  "t": 39.76,
   "type": "scroll",
   "dur": 0.9
  },
  {
-  "t": 42.63,
+  "t": 40.21,
   "type": "pen",
-  "dur": 0.717,
+  "dur": 0.837,
   "art": "field-blast"
  },
  {
-  "t": 43.46666666666667,
+  "t": 41.166666666666664,
   "type": "splat",
   "size": 44,
   "word": "them"
  },
  {
-  "t": 43.967,
+  "t": 41.667,
   "type": "gather"
  },
  {
-  "t": 44.267,
+  "t": 41.967,
   "type": "scroll",
   "dur": 0.8
  },
  {
-  "t": 44.317,
+  "t": 42.017,
   "type": "lift",
-  "mode": "ride"
+  "mode": "toss"
  },
  {
-  "t": 44.667,
+  "t": 42.367,
   "type": "pen",
-  "dur": 0.513,
+  "dur": 0.68,
   "art": "soil-section"
  },
  {
-  "t": 45.3,
+  "t": 43.166666666666664,
   "type": "splat",
   "size": 34,
   "word": "still"
  },
  {
-  "t": 47.78,
+  "t": 45.68,
   "type": "gather"
  },
  {
-  "t": 48.13,
+  "t": 46.03,
   "type": "lift",
   "mode": "toss"
  },
  {
-  "t": 48.18,
+  "t": 46.08,
   "type": "scroll",
-  "dur": 0.99
+  "dur": 1.11
  },
  {
-  "t": 48.675,
+  "t": 46.635,
   "type": "pen",
   "dur": 1,
   "art": "farm-end"
  },
  {
-  "t": 52.166666666666664,
+  "t": 50.2,
   "type": "splat",
   "size": 70,
   "word": "top"
