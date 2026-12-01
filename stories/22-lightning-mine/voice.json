@@ -5,7 +5,7 @@
   "stability": 0.5,
   "tempo": 1.0,
   "pitch_semitones": 0.0,
-  "duration_sec": 53.1,
+  "duration_sec": 51.1,
   "chunks": [
     {
       "chunk": 0,
@@ -27,52 +27,44 @@
       "chunk": 2,
       "words": 19,
       "takes": 4,
-      "raw_wpm": 208,
+      "raw_wpm": 207,
       "stretch": 0.9,
-      "final_wpm": 188
+      "final_wpm": 186
     },
     {
       "chunk": 3,
-      "words": 17,
+      "words": 20,
       "takes": 1,
-      "raw_wpm": 149,
+      "raw_wpm": 180,
       "stretch": 1.0,
-      "final_wpm": 149
+      "final_wpm": 180
     },
     {
       "chunk": 4,
-      "words": 7,
+      "words": 47,
       "takes": 1,
-      "raw_wpm": 229,
+      "raw_wpm": 184,
       "stretch": 1.0,
-      "final_wpm": 229
+      "final_wpm": 184
     },
     {
       "chunk": 5,
-      "words": 47,
-      "takes": 1,
-      "raw_wpm": 185,
-      "stretch": 0.999,
+      "words": 20,
+      "takes": 4,
+      "raw_wpm": 203,
+      "stretch": 0.91,
       "final_wpm": 185
     },
     {
       "chunk": 6,
-      "words": 19,
-      "takes": 4,
-      "raw_wpm": 197,
-      "stretch": 0.937,
-      "final_wpm": 185
-    },
-    {
-      "chunk": 7,
       "words": 14,
       "takes": 4,
-      "raw_wpm": 217,
+      "raw_wpm": 218,
       "stretch": 0.9,
       "final_wpm": 196
     },
     {
-      "chunk": 8,
+      "chunk": 7,
       "words": 13,
       "takes": 4,
       "raw_wpm": 204,
