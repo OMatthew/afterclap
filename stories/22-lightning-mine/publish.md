@@ -1,7 +1,7 @@
 # 22-lightning-mine: upload package
 
 **Status:** ready (gate 6 SHIP v4, review/fable-cut-v3.md + lead re-check in LOG).
-**File:** out/lightning-mine-rough.mp4 (v4, ~51.6 s, commit COMMIT): https://raw.githubusercontent.com/OMatthew/afterclap/COMMIT/stories/22-lightning-mine/out/lightning-mine-rough.mp4
+**File:** out/lightning-mine-rough.mp4 (v4, ~51.6 s, commit 57aeb42): https://raw.githubusercontent.com/OMatthew/afterclap/57aeb42/stories/22-lightning-mine/out/lightning-mine-rough.mp4
 **Cover:** out/lightning-mine-cover.jpg ("Still / down there.", red paint on the charge under the farm; brand dot red). Shorts can't take a custom thumbnail upload; skip if Studio offers none.
 
 **Title (no payoff):** Why did a field in Belgium blow up?
