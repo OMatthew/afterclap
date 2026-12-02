@@ -1,0 +1,220 @@
+{
+  "story": "24-b59",
+  "question": "Why did a flash photo almost start a nuclear war?",
+  "audio": "voice.mp3",
+  "words": "words.json",
+  "duration": 58.9,
+  "notes": "Narration v4 (gate 3 PASS). Times from words.json via shots.py.",
+  "scenes": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.34,
+      "line": "A Soviet captain once turned a nuclear torpedo toward an American ship after a US plane took his picture.",
+      "art": [
+        {
+          "id": "torpedo-tubes",
+          "desc": "A submarine head-on at sea level, four torpedo tube doors open in its bow"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a tube door",
+          "word": "Soviet",
+          "t": 0.14
+        },
+        {
+          "on": "a tube door",
+          "word": "torpedo",
+          "t": 2.04
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.34,
+      "end": 11.4,
+      "line": "It was the Cuban Missile Crisis, and his submarine had surfaced among American destroyers",
+      "art": [
+        {
+          "id": "sub-surface",
+          "desc": "A 1960s diesel submarine on the surface at night, two small sailors on the tower, a destroyer far off"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the conning tower",
+          "word": "surfaced",
+          "t": 9.52
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 11.4,
+      "end": 15.52,
+      "line": "when the plane dropped flares so its cameras could see in the dark.",
+      "art": [
+        {
+          "id": "plane-flares",
+          "desc": "A twin-prop patrol plane drops three flares at night; a submarine far below"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a flare",
+          "word": "flares",
+          "t": 12.58
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 15.52,
+      "end": 20.74,
+      "line": "If you'd been hunted underwater for two days, you'd take those flashes for an attack.",
+      "art": [
+        {
+          "id": "hunted",
+          "desc": "Cut-away: a submarine underwater, destroyers on the surface above, small splashes between"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a splash",
+          "word": "hunted",
+          "t": 16.1
+        },
+        {
+          "on": "a splash",
+          "word": "attack",
+          "t": 19.92
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 20.74,
+      "end": 29.06,
+      "line": "So the captain aimed his torpedo tubes at the nearest destroyer. By one officer's account, he ordered a dive and had the nuclear torpedo made ready.",
+      "art": [
+        {
+          "id": "torpedo-tubes",
+          "desc": "A submarine head-on at sea level, four torpedo tube doors open in its bow"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a tube door",
+          "word": "aimed",
+          "t": 21.52
+        },
+        {
+          "on": "a tube door",
+          "word": "nuclear",
+          "t": 27.72
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 29.06,
+      "end": 39.26,
+      "line": "But to dive, everyone on deck had to climb down one narrow hatch, and Soviet officers later said a signals officer got stuck in it with his searchlight.",
+      "art": [
+        {
+          "id": "hatch",
+          "desc": "Cut-away of the conning tower: a sailor with a big searchlight stuck in the narrow hatch, a ladder below"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the ladder foot",
+          "word": "hatch",
+          "t": 33.32
+        },
+        {
+          "on": "the searchlight, outer edge",
+          "word": "searchlight",
+          "t": 37.94
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 39.26,
+      "end": 45.86,
+      "line": "Another officer, Vasily Arkhipov, who was still up on the bridge, could see the destroyer's signal lamp blinking.",
+      "art": [
+        {
+          "id": "arkhipov-bridge",
+          "desc": "An officer seen from behind on the sub tower at night, a distant warship with a blinking lamp"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the destroyer's lamp",
+          "word": "blinking",
+          "t": 44.96
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 45.86,
+      "end": 48.58,
+      "line": "It was flashing an apology for the plane.",
+      "art": [
+        {
+          "id": "signal-lamp",
+          "desc": "A destroyer's bridge: a sailor works a big signal lamp, light blinking out to sea"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the signal lamp",
+          "word": "apology",
+          "t": 46.82
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 48.58,
+      "end": 52.62,
+      "line": "Arkhipov called the captain back, and the torpedo doors closed.",
+      "art": [
+        {
+          "id": "doors-closed",
+          "desc": "The submarine head-on again, its four torpedo doors shut"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a shut door",
+          "word": "closed",
+          "t": 51.5
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 52.62,
+      "end": 58.9,
+      "line": "The Americans who'd flashed that apology didn't learn the torpedo was nuclear for forty years.",
+      "art": [
+        {
+          "id": "old-reader",
+          "desc": "An old man reads a thick book in an armchair; a model warship on the shelf behind him"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the model ship",
+          "word": "forty",
+          "t": 57.18
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+ "style": {
+  "ink": 6.4,
+  "inner": 0.68,
+  "minLen": 5,
+  "boil": 0.35,
+  "boilFps": 4,
+  "reel": {
+   "on": false
+  },
+  "loop": true,
+  "loopFade": [
+   0.75,
+   0.1
+  ],
+  "introTitle": {
+   "words": [
+    "Why did a flash photo",
+    "almost start",
+    "a nuclear war?"
+   ],
+   "until": 2.6,
+   "fade": 0.4,
+   "size": 96,
+   "top": 150
+  },
+  "cap": {
+   "size": 80,
+   "stroke": 1.1,
+   "maxW": 900
+  },
+  "capChars": 26,
+  "hangIntro": true
+ },
+ "cover": {
+  "words": [
+   "Stuck.",
+   "Luckily."
+  ],
+  "art": "hatch",
+  "at": [
+   0.3136,
+   0.3323
+  ],
+  "x": 540,
+  "y": 1180,
+  "w": 700,
+  "R": 50,
+  "splat": {
+   "nSpk": 0,
+   "nSat": 0,
+   "drip": 0
+  }
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "art": [
+    {
+     "id": "torpedo-tubes",
+     "x": 540,
+     "y": 985,
+     "w": 955
+    }
+   ],
+   "paint": [
+    {
+     "word": "Soviet",
+     "t": 0.14,
+     "art": "torpedo-tubes",
+     "at": [
+      0.4431,
+      0.6245
+     ],
+     "R": 40,
+     "enter": "right"
+    },
+    {
+     "word": "torpedo",
+     "t": 2.04,
+     "art": "torpedo-tubes",
+     "at": [
+      0.565,
+      0.6245
+     ],
+     "R": 34,
+     "exit": "up",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "art": [
+    {
+     "id": "sub-surface",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "surfaced",
+     "t": 9.52,
+     "art": "sub-surface",
+     "at": [
+      0.4882,
+      0.5075
+     ],
+     "R": 30,
+     "exit": "right",
+     "enter": "top",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "art": [
+    {
+     "id": "plane-flares",
+     "x": 540,
+     "y": 765,
+     "w": 758
+    }
+   ],
+   "paint": [
+    {
+     "word": "flares",
+     "t": 12.58,
+     "art": "plane-flares",
+     "at": [
+      0.5146,
+      0.4934
+     ],
+     "R": 30,
+     "exit": "left",
+     "enter": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "art": [
+    {
+     "id": "hunted",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "hunted",
+     "t": 16.1,
+     "art": "hunted",
+     "at": [
+      0.5461,
+      0.5094
+     ],
+     "R": 28,
+     "enter": "left",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "attack",
+     "t": 19.92,
+     "art": "hunted",
+     "at": [
+      0.6691,
+      0.4858
+     ],
+     "R": 32,
+     "exit": "up",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "art": [
+    {
+     "id": "torpedo-tubes",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "aimed",
+     "t": 21.52,
+     "art": "torpedo-tubes",
+     "at": [
+      0.4431,
+      0.7764
+     ],
+     "R": 36,
+     "enter": "top",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "nuclear",
+     "t": 27.72,
+     "art": "torpedo-tubes",
+     "at": [
+      0.565,
+      0.7764
+     ],
+     "R": 40,
+     "exit": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "art": [
+    {
+     "id": "hatch",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "hatch",
+     "t": 33.32,
+     "art": "hatch",
+     "at": [
+      0.8131,
+      0.6312
+     ],
+     "R": 28,
+     "enter": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "searchlight",
+     "t": 37.94,
+     "art": "hatch",
+     "at": [
+      0.3136,
+      0.3323
+     ],
+     "R": 28,
+     "exit": "left",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "art": [
+    {
+     "id": "arkhipov-bridge",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "blinking",
+     "t": 44.96,
+     "art": "arkhipov-bridge",
+     "at": [
+      0.7277,
+      0.3856
+     ],
+     "R": 26,
+     "exit": "right",
+     "enter": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "art": [
+    {
+     "id": "signal-lamp",
+     "x": 540,
+     "y": 765,
+     "w": 926
+    }
+   ],
+   "paint": [
+    {
+     "word": "apology",
+     "t": 46.82,
+     "art": "signal-lamp",
+     "at": [
+      0.4199,
+      0.5208
+     ],
+     "R": 30,
+     "exit": "left",
+     "enter": "left",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "art": [
+    {
+     "id": "doors-closed",
+     "x": 540,
+     "y": 765,
+     "w": 1040
+    }
+   ],
+   "paint": [
+    {
+     "word": "closed",
+     "t": 51.5,
+     "art": "doors-closed",
+     "at": [
+      0.4431,
+      0.6827
+     ],
+     "R": 40,
+     "exit": "up",
+     "enter": "top",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "art": [
+    {
+     "id": "old-reader",
+     "x": 540,
+     "y": 745,
+     "w": 896
+    }
+   ],
+   "paint": [
+    {
+     "word": "forty",
+     "t": 57.18,
+     "art": "old-reader",
+     "at": [
+      0.6853,
+      0.1006
+     ],
+     "R": 30,
+     "enter": "top",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+[
+ {
+  "t": -5,
+  "type": "pen",
+  "dur": 1,
+  "art": "torpedo-tubes"
+ },
+ {
+  "t": -0.287,
+  "type": "drop",
+  "x": 531.6605,
+  "gain": 0.6
+ },
+ {
+  "t": 0.13333333333333333,
+  "type": "splat",
+  "size": 40,
+  "word": "Soviet"
+ },
+ {
+  "t": 1.313,
+  "type": "gather"
+ },
+ {
+  "t": 1.633,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 2.033333333333333,
+  "type": "splat",
+  "size": 34,
+  "word": "torpedo"
+ },
+ {
+  "t": 5.6,
+  "type": "gather"
+ },
+ {
+  "t": 5.95,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 6,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 6.45,
+  "type": "pen",
+  "dur": 1,
+  "art": "sub-surface"
+ },
+ {
+  "t": 9.533333333333333,
+  "type": "splat",
+  "size": 30,
+  "word": "surfaced"
+ },
+ {
+  "t": 11.12,
+  "type": "gather"
+ },
+ {
+  "t": 11.47,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 11.52,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 11.97,
+  "type": "pen",
+  "dur": 0.477,
+  "art": "plane-flares"
+ },
+ {
+  "t": 12.566666666666666,
+  "type": "splat",
+  "size": 30,
+  "word": "flares"
+ },
+ {
+  "t": 14.64,
+  "type": "gather"
+ },
+ {
+  "t": 14.99,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 15.04,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 15.49,
+  "type": "pen",
+  "dur": 0.49,
+  "art": "hunted"
+ },
+ {
+  "t": 16.1,
+  "type": "splat",
+  "size": 28,
+  "word": "hunted"
+ },
+ {
+  "t": 19.213,
+  "type": "gather"
+ },
+ {
+  "t": 19.533,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 19.933333333333334,
+  "type": "splat",
+  "size": 32,
+  "word": "attack"
+ },
+ {
+  "t": 20.433,
+  "type": "gather"
+ },
+ {
+  "t": 20.733,
+  "type": "scroll",
+  "dur": 0.8
+ },
+ {
+  "t": 20.783,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 21.133,
+  "type": "pen",
+  "dur": 0.35,
+  "art": "torpedo-tubes"
+ },
+ {
+  "t": 21.533333333333335,
+  "type": "splat",
+  "size": 36,
+  "word": "aimed"
+ },
+ {
+  "t": 27.013,
+  "type": "gather"
+ },
+ {
+  "t": 27.333,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 27.733333333333334,
+  "type": "splat",
+  "size": 40,
+  "word": "nuclear"
+ },
+ {
+  "t": 28.78,
+  "type": "gather"
+ },
+ {
+  "t": 29.13,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 29.18,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 29.63,
+  "type": "pen",
+  "dur": 1,
+  "art": "hatch"
+ },
+ {
+  "t": 33.333333333333336,
+  "type": "splat",
+  "size": 28,
+  "word": "hatch"
+ },
+ {
+  "t": 37.025,
+  "type": "gather"
+ },
+ {
+  "t": 37.345,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 37.93333333333333,
+  "type": "splat",
+  "size": 28,
+  "word": "searchlight"
+ },
+ {
+  "t": 38.433,
+  "type": "gather"
+ },
+ {
+  "t": 38.733,
+  "type": "scroll",
+  "dur": 0.977
+ },
+ {
+  "t": 38.783,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 39.221,
+  "type": "pen",
+  "dur": 1,
+  "art": "arkhipov-bridge"
+ },
+ {
+  "t": 44.96666666666667,
+  "type": "splat",
+  "size": 26,
+  "word": "blinking"
+ },
+ {
+  "t": 45.467,
+  "type": "gather"
+ },
+ {
+  "t": 45.767,
+  "type": "scroll",
+  "dur": 0.8
+ },
+ {
+  "t": 45.817,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 46.167,
+  "type": "pen",
+  "dur": 0.546,
+  "art": "signal-lamp"
+ },
+ {
+  "t": 46.833333333333336,
+  "type": "splat",
+  "size": 30,
+  "word": "apology"
+ },
+ {
+  "t": 47.54,
+  "type": "gather"
+ },
+ {
+  "t": 47.89,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 47.94,
+  "type": "scroll",
+  "dur": 1.09
+ },
+ {
+  "t": 48.485,
+  "type": "pen",
+  "dur": 1,
+  "art": "doors-closed"
+ },
+ {
+  "t": 51.5,
+  "type": "splat",
+  "size": 40,
+  "word": "closed"
+ },
+ {
+  "t": 52,
+  "type": "gather"
+ },
+ {
+  "t": 52.3,
+  "type": "scroll",
+  "dur": 0.8
+ },
+ {
+  "t": 52.35,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 52.7,
+  "type": "pen",
+  "dur": 1,
+  "art": "old-reader"
+ },
+ {
+  "t": 57.166666666666664,
+  "type": "splat",
+  "size": 30,
+  "word": "forty"
+ }
+]
