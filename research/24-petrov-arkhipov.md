@@ -127,3 +127,8 @@ The famous version happens underwater (heat, depth charges, a furious captain, a
 - Torpedo order: keep a spoken hedge ("according to one officer aboard"); NSA calls it controversial even though USNI states it.
 - No vote. Hatch jam: "a signals officer's gear blocked the hatch" without saying exactly whom it held up beyond the NSA reading, hedged as one sailor's memory.
 - **Gate 2: PASS with these hedges.** Present-day anchor still to pick at script stage (the "signals only work if the receiver reads them" line is USNI's lesson; ours must be a fact, e.g. the 1972 Incidents at Sea rules, without claiming B-59 caused them).
+
+## Fact-table additions (lead, 2026-12-02, from the gate 3 and gate 6 reviews)
+- "Hunted underwater for about two days": NSA Briefing Book 75 (2002) chronology: US forces detected B-59 on the evening of 25 Oct; it surfaced at 20:50 on 27 Oct, hunted by ships and aircraft (USS Randolph group). Cony itself was in contact for about four hours (Slaughter 2016). PASS as "two days" of being hunted, not of one destroyer.
+- Ketov commanded B-4 (not B-59): confirmed on the NSA 2022 page by the round-1 cut reviewer (re-read 2026-12-02).
+- "The Americans learned in 1992" (Cutler, USNI 2026): unsupported; NSA EBB 75 and Slaughter both put it in 2002. Used: "forty years".
