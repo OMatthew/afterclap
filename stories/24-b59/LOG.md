@@ -1,0 +1,11 @@
+# 24-b59: log
+
+## 2026-12-02 (scheduled lead run)
+- **Topic (gate 1): PASS** (2026-11-30 research run). Angle: B-59 from the surface, not the vote.
+- **Research (gate 2): PASS with hedges.** USNI Oct 2026 (Cutler), NSA 2022 and Wikipedia read in Chrome (addendum in research/24-petrov-arkhipov.md). Cutler's "the Americans learned in 1992" is unsupported (NSA EBB 75 and Slaughter: 2002); not used.
+- **Script (gate 3): PASS (v4).** First script written under the new "Sound like a person" counts.
+  - v1 (171 w): Fable FIX (sole-cause hook, hatch attribution, aside placed before its fact, contractions). Panel END 62/82/68/44/66, median 66; exits: torpedo line 2 (Dana, Priya), 1972 ending 2 (Jake, Tyler); none by 3+. Blind test: ours picked 3 of 3 (82/85/72), readers quoting the hook and "Possibly the most useful traffic jam of the Cold War."
+  - v2: Fable's edits, hatch explained (Dana), torpedo line split (Priya), quip cut (blind readers), ending a fact instead of the treaty (Jake, Tyler). Fable FIX: "until 1992" wrong; two counts short. v3: Fable's two edits (merged flares sentence; "didn't learn the torpedo was nuclear for forty years").
+  - v3: Fable FIX on one line only (restore "Another officer, Vasily Arkhipov, who was still up on the bridge"), applied word for word. Re-panel Tyler 44 -> 66, Priya 66 -> 68 (both name the merged 27-word flares sentence as their dip, not 3+). Panel median now 68. Blind test v3: still 3 of 3 (72/80/72), readers now quoting the two hedges in a row and the even weights.
+  - v4: the second hedge made spoken and folded into one sentence; Fable v4 check FIX ("the Soviet officers remember" overclaimed), its exact edit applied: "and Soviet officers later said a signals officer got stuck in it". **Gate 3: PASS (v4).** The blind test is advisory (bank too famous; see research/SOUNDS-HUMAN-2026-12-02.md), and the one rewrite it allows is done; the hedges themselves are required by gate 2, so they stay.
+- Title: "Why did a flash photo almost start a nuclear war at sea?" Cover: "Stuck. Luckily." Description must carry: 1962 -> 2002 (Slaughter, NSA EBB 75); Ketov as the hatch source; the 1972 Incidents at Sea agreement; torpedo yield not settled.
