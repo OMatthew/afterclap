@@ -123,7 +123,7 @@ The famous version happens underwater (heat, depth charges, a furious captain, a
 
 **What this changes for the script (lead):**
 - The surface scene holds and gets stronger: the US was sending a pre-announced "come up" signal with practice charges, and the captain never got the notice. That is the cause, and it is documented on the US side (McNamara plan, deck logs).
-- "An apology blinked in Morse" rests on Plokhy (2021) alone. Say "signalling, not attacking" (NSA, Ketov) instead; drop the apology unless a second source turns up.
+- The apology itself is first-hand: Slaughter (Cony's signals officer) says his captain ordered him to flash an apology for the plane (table 3a), matched by Plokhy. What Arkhipov *read* is less certain: NSA says he saw the Americans "signaling, not attacking"; only Plokhy says he read it as an apology. So: "the destroyer was flashing an apology" (US side) and "Arkhipov saw it wasn't an attack" (Soviet side); never "Arkhipov read the apology".
 - Torpedo order: keep a spoken hedge ("according to one officer aboard"); NSA calls it controversial even though USNI states it.
 - No vote. Hatch jam: "a signals officer's gear blocked the hatch" without saying exactly whom it held up beyond the NSA reading, hedged as one sailor's memory.
 - **Gate 2: PASS with these hedges.** Present-day anchor still to pick at script stage (the "signals only work if the receiver reads them" line is USNI's lesson; ours must be a fact, e.g. the 1972 Incidents at Sea rules, without claiming B-59 caused them).
