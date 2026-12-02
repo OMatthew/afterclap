@@ -20,3 +20,4 @@
 - Cut review v4 (review/fable-cut-v3.md): FIX on one class only: three captions led the voice by 0.3-0.45 s (`within`, two `and`s stamped at the start of the pause; same slip was in v3). Restamped those plus `The` (British army) in words.json, re-rendered. Landings unchanged; the scene-4 scroll now runs in the pause after "under a field?" (14.5-15.7 s) with the pen done 0.56 s before the landing. Lead re-check of the scopes the reviewer named (captions 15.2, 25.8, 31.3, 32.8 s now lead by 0.08 s; frames 14.0-17.0 s): clean. **Gate 6: SHIP (v4).**
 - Publish: v4 replaces the scheduled v3 upload (lcHt58t8TE4 set to Private, not deleted: Matthew's to delete).
 - Re-uploaded as 1Ekpquxtv38, scheduled Wed Dec 2, 2:30 PM CT (Chicago picked first); fields re-read; old lcHt58t8TE4 set to Private (not deleted).
+- 2026-12-02 2:46 PM: Public confirmed (title, footer); 20 first sleep's related video now 22; 24's related video set to 22.
