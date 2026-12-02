@@ -15,7 +15,7 @@ Nothing shipped from Nov 13 to Nov 20: the planned Shorts (sliced bread, turkey 
 |---|---|---|
 | 1. Topic | lead | Scores on the topic sheet (present-day stakes, familiar anchor, surprise, visual, sources, not over-covered); no two similar topics in a row |
 | 2. Research | lead + research subagent | Every claim has 2 independent sources (1 if primary/official), with dates, in `research/<id>.md`; time-sensitive claims flagged |
-| 3. Script | lead | Fable fact check: no blocking issues. Viewer panel (5 personas, independent): median "still watching at the end" at least 60% for long-form, no line that 3+ panelists name as their exit point |
+| 3. Script | lead | Fable fact check: no blocking issues. Viewer panel (5 personas, independent): median "still watching at the end" at least 60% for long-form, no line that 3+ panelists name as their exit point. "Sound like a person" counts (CHANNEL_RULES) pass; blind cold-reader test run and logged (advisory until the human bank is ~20 lesser-known excerpts) |
 | 4. Voice | Mac | words.py match 0.95+, blips 0, duration in range (Shorts 45-60 s; long 8:00-11:00) |
 | 5. Art | image helper | Every drawing viewed; tracer faces checked; no red near faces or mouths; no clip-art look |
 | 6. Cut | lead | Stills checked; captions vs narration word for word; then a fresh Fable full-cut review: VERDICT SHIP |
