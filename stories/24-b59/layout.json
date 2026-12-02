@@ -109,12 +109,12 @@
      "t": 9.52,
      "art": "sub-surface",
      "at": [
-      0.4882,
-      0.5075
+      0.4377,
+      0.5543
      ],
      "R": 30,
-     "exit": "right",
-     "enter": "top",
+     "exit": "left",
+     "enter": "left",
      "splat": {
       "nSpk": 0,
       "nSat": 0,
@@ -259,11 +259,11 @@
      "t": 33.32,
      "art": "hatch",
      "at": [
-      0.8131,
-      0.6312
+      0.2693,
+      0.7978
      ],
      "R": 28,
-     "enter": "right",
+     "enter": "left",
      "splat": {
       "nSpk": 0,
       "nSat": 0,
@@ -304,8 +304,8 @@
      "t": 44.96,
      "art": "arkhipov-bridge",
      "at": [
-      0.7277,
-      0.3856
+      0.7966,
+      0.3511
      ],
      "R": 26,
      "exit": "right",

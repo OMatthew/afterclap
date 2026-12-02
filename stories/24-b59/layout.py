@@ -58,15 +58,15 @@ def ex(swell=None, calm=True, exit=None, enter=None):
 PAINT = {
     (1, 'Soviet'): ('torpedo-tubes', [452, 780], 40, ex(enter='right', calm=False)),   # lands at 0.14 s: motion in frame 1
     (1, 'torpedo'): ('torpedo-tubes', [572, 780], 34, ex(exit='up')),
-    (2, 'surfaced'): ('sub-surface', [497, 737], 30, ex(enter='top', exit='right')),     # the tower, below the two tiny sailors' heads? (they sit at y~640)
+    (2, 'surfaced'): ('sub-surface', [448, 765], 30, ex(enter='left', exit='left')),
     (3, 'flares'): ('plane-flares', [527, 753], 30, ex(enter='right', exit='left')),
     (4, 'hunted'): ('hunted', [557, 903], 28, ex(enter='left')),
     (4, 'attack'): ('hunted', [677, 888], 32, ex(exit='up')),
     (5, 'aimed'): ('torpedo-tubes', [452, 888], 36, ex(enter='top')),
     (5, 'nuclear'): ('torpedo-tubes', [572, 888], 40, ex(exit='right')),
-    (6, 'hatch'): ('hatch', [828, 880], 28, ex(enter='right')),                          # the tower's outer wall, right side (a pool at the ladder foot under his legs could read as blood)
+    (6, 'hatch'): ('hatch', [287, 1035], 28, ex(enter='left')),
     (6, 'searchlight'): ('hatch', [331, 602], 28, ex(exit='left')),                      # the lamp's outer (left) edge, ~290 px from his face; leaves left
-    (7, 'blinking'): ('arkhipov-bridge', [737, 716], 26, ex(enter='right', exit='right')), # the distant ship's lamp, right of Arkhipov
+    (7, 'blinking'): ('arkhipov-bridge', [805, 690], 26, ex(enter='right', exit='right')),
     (8, 'apology'): ('signal-lamp', [430, 677], 30, ex(enter='left', exit='left')),       # the lamp's front; the sailor stands to its right
     (9, 'closed'): ('doors-closed', [452, 776], 40, ex(enter='top', exit='up')),
     (10, 'forty'): ('old-reader', [692, 430], 30, ex(enter='top')),                       # the model ship on the shelf, above-right of his head

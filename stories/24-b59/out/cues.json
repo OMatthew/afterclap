@@ -167,21 +167,21 @@
   "word": "nuclear"
  },
  {
-  "t": 28.78,
+  "t": 28.86,
   "type": "gather"
  },
  {
-  "t": 29.13,
+  "t": 29.21,
   "type": "lift",
   "mode": "toss"
  },
  {
-  "t": 29.18,
+  "t": 29.26,
   "type": "scroll",
   "dur": 0.9
  },
  {
-  "t": 29.63,
+  "t": 29.71,
   "type": "pen",
   "dur": 1,
   "art": "hatch"
@@ -193,11 +193,11 @@
   "word": "hatch"
  },
  {
-  "t": 37.025,
+  "t": 37.084,
   "type": "gather"
  },
  {
-  "t": 37.345,
+  "t": 37.404,
   "type": "lift",
   "mode": "hop"
  },
