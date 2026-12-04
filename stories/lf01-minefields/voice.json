@@ -5,158 +5,158 @@
   "stability": 0.5,
   "tempo": 1.0,
   "pitch_semitones": 0.0,
-  "duration_sec": 503.5,
+  "duration_sec": 500.2,
   "chunks": [
     {
       "chunk": 0,
-      "words": 25,
-      "takes": 1,
-      "raw_wpm": 167,
-      "stretch": 0.926,
-      "final_wpm": 155
+      "words": 26,
+      "takes": 4,
+      "raw_wpm": 181,
+      "stretch": 0.9,
+      "final_wpm": 163
     },
     {
       "chunk": 1,
       "words": 5,
       "takes": 4,
-      "raw_wpm": 202,
+      "raw_wpm": 198,
       "stretch": 0.9,
-      "final_wpm": 181
+      "final_wpm": 178
     },
     {
       "chunk": 2,
-      "words": 24,
+      "words": 25,
       "takes": 4,
-      "raw_wpm": 170,
-      "stretch": 0.912,
+      "raw_wpm": 171,
+      "stretch": 0.908,
       "final_wpm": 155
     },
     {
       "chunk": 3,
-      "words": 25,
+      "words": 29,
       "takes": 4,
-      "raw_wpm": 184,
+      "raw_wpm": 191,
       "stretch": 0.9,
-      "final_wpm": 166
+      "final_wpm": 172
     },
     {
       "chunk": 4,
-      "words": 113,
+      "words": 107,
       "takes": 1,
-      "raw_wpm": 153,
-      "stretch": 1.0,
-      "final_wpm": 153
-    },
-    {
-      "chunk": 5,
-      "words": 69,
-      "takes": 4,
-      "raw_wpm": 170,
-      "stretch": 0.913,
+      "raw_wpm": 161,
+      "stretch": 0.964,
       "final_wpm": 155
     },
     {
+      "chunk": 5,
+      "words": 74,
+      "takes": 4,
+      "raw_wpm": 174,
+      "stretch": 0.9,
+      "final_wpm": 157
+    },
+    {
       "chunk": 6,
-      "words": 50,
+      "words": 49,
       "takes": 1,
-      "raw_wpm": 161,
+      "raw_wpm": 162,
       "stretch": 0.96,
       "final_wpm": 155
     },
     {
       "chunk": 7,
-      "words": 35,
+      "words": 36,
       "takes": 4,
-      "raw_wpm": 186,
+      "raw_wpm": 199,
       "stretch": 0.9,
-      "final_wpm": 168
+      "final_wpm": 179
     },
     {
       "chunk": 8,
-      "words": 59,
+      "words": 60,
       "takes": 4,
-      "raw_wpm": 177,
+      "raw_wpm": 180,
       "stretch": 0.9,
-      "final_wpm": 160
+      "final_wpm": 162
     },
     {
       "chunk": 9,
-      "words": 99,
-      "takes": 3,
-      "raw_wpm": 167,
-      "stretch": 0.93,
-      "final_wpm": 155
+      "words": 104,
+      "takes": 4,
+      "raw_wpm": 177,
+      "stretch": 0.9,
+      "final_wpm": 159
     },
     {
       "chunk": 10,
-      "words": 68,
+      "words": 66,
       "takes": 4,
-      "raw_wpm": 169,
-      "stretch": 0.918,
+      "raw_wpm": 171,
+      "stretch": 0.907,
       "final_wpm": 155
     },
     {
       "chunk": 11,
-      "words": 118,
+      "words": 117,
       "takes": 1,
-      "raw_wpm": 164,
-      "stretch": 0.946,
+      "raw_wpm": 165,
+      "stretch": 0.937,
       "final_wpm": 155
     },
     {
       "chunk": 12,
-      "words": 67,
+      "words": 70,
       "takes": 1,
-      "raw_wpm": 150,
-      "stretch": 1.0,
-      "final_wpm": 150
+      "raw_wpm": 164,
+      "stretch": 0.945,
+      "final_wpm": 155
     },
     {
       "chunk": 13,
       "words": 11,
       "takes": 1,
-      "raw_wpm": 126,
+      "raw_wpm": 127,
       "stretch": 1.0,
-      "final_wpm": 126
+      "final_wpm": 127
     },
     {
       "chunk": 14,
-      "words": 198,
+      "words": 207,
       "takes": 4,
-      "raw_wpm": 172,
-      "stretch": 0.902,
-      "final_wpm": 155
+      "raw_wpm": 179,
+      "stretch": 0.9,
+      "final_wpm": 161
     },
     {
       "chunk": 15,
-      "words": 174,
+      "words": 176,
       "takes": 1,
-      "raw_wpm": 163,
-      "stretch": 0.948,
+      "raw_wpm": 166,
+      "stretch": 0.932,
       "final_wpm": 155
     },
     {
       "chunk": 16,
       "words": 76,
       "takes": 2,
-      "raw_wpm": 166,
-      "stretch": 0.934,
+      "raw_wpm": 167,
+      "stretch": 0.93,
       "final_wpm": 155
     },
     {
       "chunk": 17,
-      "words": 40,
+      "words": 25,
       "takes": 4,
-      "raw_wpm": 194,
+      "raw_wpm": 200,
       "stretch": 0.9,
-      "final_wpm": 174
+      "final_wpm": 180
     },
     {
       "chunk": 18,
-      "words": 16,
-      "takes": 4,
-      "raw_wpm": 171,
-      "stretch": 0.908,
+      "words": 20,
+      "takes": 2,
+      "raw_wpm": 166,
+      "stretch": 0.934,
       "final_wpm": 155
     }
   ]
