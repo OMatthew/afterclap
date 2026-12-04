@@ -1,0 +1,2837 @@
+{
+ "style": {
+  "ink": 6.4,
+  "inner": 0.68,
+  "minLen": 5,
+  "boil": 0.35,
+  "boilFps": 4,
+  "reel": {
+   "on": true,
+   "start": {
+    "on": false
+   },
+   "brand": {
+    "x": 960,
+    "y": 520,
+    "height": 440
+   },
+   "end": {
+    "mode": "fade",
+    "hold": 1.6,
+    "fade": 1,
+    "brandDelay": 0
+   },
+   "sound": {
+    "end": null
+   }
+  },
+  "frame": "landscape",
+  "captions": false,
+  "loop": false
+ },
+ "cover": {
+  "words": [
+   "Why?"
+  ],
+  "art": "storm-field",
+  "at": [
+   0.5,
+   0.5
+  ]
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "art": [
+    {
+     "id": "storm-field",
+     "x": 780,
+     "y": 540,
+     "w": 1360,
+     "late": [
+      {
+       "at": 5.84,
+       "box": [
+        0.5973,
+        0.0531,
+        0.6945,
+        0.359
+       ]
+      }
+     ]
+    }
+   ],
+   "paint": [
+    {
+     "word": "pylon",
+     "t": 7,
+     "art": "storm-field",
+     "at": [
+      0.6152,
+      0.37
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "1955",
+     "at": 4.12,
+     "x": 1700,
+     "y": 480,
+     "size": 150
+    }
+   ],
+   "chapter": "The field that blew up"
+  },
+  {
+   "id": 2,
+   "art": [
+    {
+     "id": "field-blast",
+     "x": 960,
+     "y": 540,
+     "w": 1447
+    }
+   ],
+   "paint": [
+    {
+     "word": "blew",
+     "t": 10.74,
+     "art": "field-blast",
+     "at": [
+      0.4915,
+      0.4082
+     ],
+     "R": 40,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "windows",
+     "t": 15.82,
+     "art": "field-blast",
+     "at": [
+      0.8422,
+      0.7504
+     ],
+     "R": 20,
+     "exit": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "art": [
+    {
+     "id": "crater",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "crater",
+     "t": 19.5,
+     "art": "crater",
+     "at": [
+      0.5859,
+      0.7568
+     ],
+     "R": 46,
+     "swell": {
+      "at": 20.84,
+      "k": 1.35
+     },
+     "exit": "right",
+     "enter": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "40 m",
+     "at": 20.08,
+     "x": 470,
+     "y": 120,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "art": [
+    {
+     "id": "soil-section",
+     "x": 960,
+     "y": 540,
+     "w": 1539
+    }
+   ],
+   "paint": [
+    {
+     "word": "explosive",
+     "t": 22.36,
+     "art": "soil-section",
+     "at": [
+      0.6637,
+      0.8649
+     ],
+     "R": 30,
+     "enter": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "charges",
+     "t": 30,
+     "art": "soil-section",
+     "at": [
+      0.8353,
+      0.8649
+     ],
+     "R": 30,
+     "swell": {
+      "at": 31.9,
+      "k": 1.25
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "39",
+     "at": 24.24,
+     "x": 380,
+     "y": 150,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "art": [
+    {
+     "id": "europe-map",
+     "x": 1150,
+     "y": 540,
+     "w": 1148
+    }
+   ],
+   "paint": [
+    {
+     "word": "border",
+     "t": 34.8,
+     "art": "europe-map",
+     "at": [
+      0.6511,
+      0.3769
+     ],
+     "R": 24,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "Poland",
+     "t": 38.72,
+     "art": "europe-map",
+     "at": [
+      0.5233,
+      0.5252
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "Estonia",
+     "t": 39.82,
+     "art": "europe-map",
+     "at": [
+      0.6189,
+      0.3442
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "Lithuania",
+     "t": 41.38,
+     "art": "europe-map",
+     "at": [
+      0.59,
+      0.4451
+     ],
+     "R": 22,
+     "swell": {
+      "at": 46.06,
+      "k": 1.3
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "Finland",
+     "t": 48.46,
+     "art": "europe-map",
+     "at": [
+      0.6144,
+      0.2107
+     ],
+     "R": 30,
+     "swell": {
+      "at": 49.5,
+      "k": 1.35
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "1,000,000",
+     "at": 49.5,
+     "x": 300,
+     "y": 860,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "art": [
+    {
+     "id": "defence-belt",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "Anti-tank",
+     "t": 50.5,
+     "art": "defence-belt",
+     "at": [
+      0.1318,
+      0.4535
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "other",
+     "t": 53.18,
+     "art": "defence-belt",
+     "at": [
+      0.1367,
+      0.2868
+     ],
+     "R": 22,
+     "swell": {
+      "at": 55.58,
+      "k": 1.3
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "art": [
+    {
+     "id": "ukraine-map",
+     "x": 1110,
+     "y": 540,
+     "w": 1246
+    }
+   ],
+   "paint": [
+    {
+     "word": "minefields",
+     "t": 59.92,
+     "art": "ukraine-map",
+     "at": [
+      0.7135,
+      0.5717
+     ],
+     "R": 32,
+     "swell": {
+      "at": 64.32,
+      "k": 1.35
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "2023",
+     "at": 58.34,
+     "x": 260,
+     "y": 240,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "art": [
+    {
+     "id": "soil-section",
+     "x": 243,
+     "y": 419,
+     "w": 2034
+    }
+   ],
+   "paint": [
+    {
+     "word": "back",
+     "t": 69.06,
+     "art": "soil-section",
+     "at": [
+      0.8353,
+      0.8649
+     ],
+     "R": 34,
+     "swell": {
+      "at": 72.48,
+      "k": 1.4
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "art": [
+    {
+     "id": "trench-1914",
+     "x": 960,
+     "y": 590,
+     "w": 1580
+    }
+   ],
+   "paint": [
+    {
+     "word": "problem",
+     "t": 80.22,
+     "art": "trench-1914",
+     "at": [
+      0.5629,
+      0.499
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "easier",
+     "t": 84.4,
+     "art": "trench-1914",
+     "at": [
+      0.833,
+      0.3967
+     ],
+     "R": 26,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "1914",
+     "at": 76.1,
+     "x": 1640,
+     "y": 110,
+     "size": 120
+    }
+   ],
+   "chapter": "Why armies went underground"
+  },
+  {
+   "id": 10,
+   "art": [
+    {
+     "id": "ft-machine-gun",
+     "x": 520,
+     "y": 560,
+     "w": 820
+    },
+    {
+     "id": "ft-wire",
+     "x": 1420,
+     "y": 560,
+     "w": 780
+    }
+   ],
+   "paint": [
+    {
+     "word": "guns",
+     "t": 86.94,
+     "art": "ft-machine-gun",
+     "at": [
+      0.6374,
+      0.1494
+     ],
+     "R": 34,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "wire",
+     "t": 87.92,
+     "art": "ft-wire",
+     "at": [
+      0.4883,
+      0.4356
+     ],
+     "R": 34,
+     "swell": {
+      "at": 91.3,
+      "k": 1.3
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "art": [
+    {
+     "id": "ft-train",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "trains",
+     "t": 92.42,
+     "art": "ft-train",
+     "at": [
+      0.3305,
+      0.5101
+     ],
+     "R": 34,
+     "swell": {
+      "at": 93.74,
+      "k": 1.3
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "art": [
+    {
+     "id": "europe-map",
+     "x": 1332,
+     "y": 398,
+     "w": 2000
+    }
+   ],
+   "paint": [
+    {
+     "word": "trenches",
+     "t": 100.78,
+     "art": "europe-map",
+     "at": [
+      0.2811,
+      0.5371
+     ],
+     "R": 26,
+     "slide": {
+      "at": 101.66,
+      "dur": 1.3,
+      "hold": 0.9,
+      "to": [
+       0.3367,
+       0.6588
+      ]
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "art": [
+    {
+     "id": "tunnel-under",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "it",
+     "t": 107.38,
+     "art": "tunnel-under",
+     "at": [
+      0.5245,
+      0.7487
+     ],
+     "R": 26,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "art": [
+    {
+     "id": "tunnel-listeners",
+     "x": 960,
+     "y": 540,
+     "w": 1700,
+     "late": [
+      {
+       "at": 112.84,
+       "box": [
+        0.0061,
+        0.4881,
+        0.1481,
+        0.8661
+       ]
+      },
+      {
+       "at": 118.9,
+       "box": [
+        0.7465,
+        0.1012,
+        0.9899,
+        0.9196
+       ]
+      }
+     ]
+    }
+   ],
+   "paint": [
+    {
+     "word": "explosives",
+     "t": 114,
+     "art": "tunnel-listeners",
+     "at": [
+      0.0771,
+      0.7351
+     ],
+     "R": 28,
+     "exit": "left",
+     "enter": "left",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "art": [
+    {
+     "id": "ridge-long",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "ridge",
+     "t": 127.22,
+     "art": "ridge-long",
+     "at": [
+      0.458,
+      0.3525
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "lines",
+     "t": 129.06,
+     "art": "ridge-long",
+     "at": [
+      0.5339,
+      0.7625
+     ],
+     "R": 26,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "chapter": "Messines"
+  },
+  {
+   "id": 16,
+   "art": [
+    {
+     "id": "ridge-tunnels",
+     "x": 960,
+     "y": 540,
+     "w": 1700,
+     "late": [
+      {
+       "at": 135.08,
+       "box": [
+        0.0711,
+        0.4118,
+        0.7611,
+        0.958
+       ]
+      }
+     ]
+    }
+   ],
+   "paint": [
+    {
+     "word": "morning",
+     "t": 137.66,
+     "art": "ridge-tunnels",
+     "at": [
+      0.5913,
+      0.4958
+     ],
+     "R": 24,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "June",
+     "t": 139.08,
+     "art": "ridge-tunnels",
+     "at": [
+      0.6656,
+      0.5924
+     ],
+     "R": 24,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "nineteen",
+     "t": 141.7,
+     "art": "ridge-tunnels",
+     "at": [
+      0.7261,
+      0.7101
+     ],
+     "R": 26,
+     "swell": {
+      "at": 143.58,
+      "k": 1.4
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "3:10",
+     "at": 136.82,
+     "x": 330,
+     "y": 220,
+     "size": 150
+    },
+    {
+     "text": "1917",
+     "at": 139.66,
+     "x": 1560,
+     "y": 220,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "art": [
+    {
+     "id": "ridge-blast",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "explosives",
+     "t": 146.42,
+     "art": "ridge-blast",
+     "at": [
+      0.5517,
+      0.3776
+     ],
+     "R": 44,
+     "swell": {
+      "at": 148.5,
+      "k": 1.3
+     },
+     "exit": "left",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "1,000,000 lb",
+     "at": 145.22,
+     "x": 960,
+     "y": 975,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "art": [
+    {
+     "id": "seismograph",
+     "x": 960,
+     "y": 540,
+     "w": 1517
+    }
+   ],
+   "paint": [
+    {
+     "word": "Wight",
+     "t": 151.9,
+     "art": "seismograph",
+     "at": [
+      0.1305,
+      0.6015
+     ],
+     "R": 24,
+     "exit": "left",
+     "enter": "left",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "art": [
+    {
+     "id": "ridge-long",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "hands",
+     "t": 157.18,
+     "art": "ridge-long",
+     "at": [
+      0.458,
+      0.3525
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "art": [
+    {
+     "id": "army-records",
+     "x": 880,
+     "y": 540,
+     "w": 1290
+    }
+   ],
+   "paint": [
+    {
+     "word": "historian",
+     "t": 162.06,
+     "art": "army-records",
+     "at": [
+      0.6959,
+      0.2895
+     ],
+     "R": 22,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "records",
+     "t": 165.18,
+     "art": "army-records",
+     "at": [
+      0.7836,
+      0.4649
+     ],
+     "R": 22,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "six",
+     "t": 166.48,
+     "art": "army-records",
+     "at": [
+      0.8982,
+      0.5228
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "6",
+     "at": 166.48,
+     "x": 1760,
+     "y": 330,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "art": [
+    {
+     "id": "lost-mines",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "outside",
+     "t": 170.36,
+     "art": "lost-mines",
+     "at": [
+      0.8206,
+      0.7509
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "blast",
+     "t": 173.56,
+     "art": "lost-mines",
+     "at": [
+      0.5056,
+      0.5811
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "flooded",
+     "t": 176.46,
+     "art": "lost-mines",
+     "at": [
+      0.1845,
+      0.7132
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "art": [
+    {
+     "id": "soil-section",
+     "x": 960,
+     "y": 540,
+     "w": 1539
+    }
+   ],
+   "paint": [
+    {
+     "word": "Lightning",
+     "t": 177.64,
+     "art": "soil-section",
+     "at": [
+      0.6049,
+      0.1246
+     ],
+     "R": 24,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "five",
+     "t": 181.48,
+     "art": "soil-section",
+     "at": [
+      0.1294,
+      0.8649
+     ],
+     "R": 26,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "seventy",
+     "t": 183.42,
+     "art": "soil-section",
+     "at": [
+      0.2961,
+      0.8649
+     ],
+     "R": 26,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "believed",
+     "t": 186.14,
+     "art": "soil-section",
+     "at": [
+      0.4824,
+      0.8649
+     ],
+     "R": 26,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "fields",
+     "t": 187.7,
+     "art": "soil-section",
+     "at": [
+      0.6637,
+      0.8649
+     ],
+     "R": 26,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "Messines",
+     "t": 189.1,
+     "art": "soil-section",
+     "at": [
+      0.8353,
+      0.8649
+     ],
+     "R": 30,
+     "swell": {
+      "at": 193.18,
+      "k": 1.3
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "70 t",
+     "at": 183.42,
+     "x": 1650,
+     "y": 140,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "art": [
+    {
+     "id": "soil-section",
+     "x": 243,
+     "y": 419,
+     "w": 2034
+    }
+   ],
+   "paint": [
+    {
+     "word": "rebuilt",
+     "t": 196.28,
+     "art": "soil-section",
+     "at": [
+      0.8353,
+      0.8649
+     ],
+     "R": 34,
+     "swell": {
+      "at": 197.48,
+      "k": 1.35
+     },
+     "exit": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "art": [
+    {
+     "id": "plough-shells",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "shells",
+     "t": 202.28,
+     "art": "plough-shells",
+     "at": [
+      0.6462,
+      0.7658
+     ],
+     "R": 24,
+     "enter": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "harvest",
+     "t": 207.64,
+     "art": "plough-shells",
+     "at": [
+      0.7903,
+      0.7732
+     ],
+     "R": 24,
+     "exit": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "chapter": "The iron harvest"
+  },
+  {
+   "id": 25,
+   "art": [
+    {
+     "id": "shell-pile",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "collects",
+     "t": 211,
+     "art": "shell-pile",
+     "at": [
+      0.5111,
+      0.7868
+     ],
+     "R": 30,
+     "swell": {
+      "at": 212.75,
+      "k": 1.3
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "200 t",
+     "at": 212.02,
+     "x": 1640,
+     "y": 180,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "art": [
+    {
+     "id": "building-site",
+     "x": 960,
+     "y": 540,
+     "w": 1700,
+     "late": [
+      {
+       "at": 216.16,
+       "box": [
+        0.6184,
+        0.3586,
+        0.9429,
+        0.9737
+       ]
+      }
+     ]
+    }
+   ],
+   "paint": [
+    {
+     "word": "shell",
+     "t": 222.66,
+     "art": "building-site",
+     "at": [
+      0.7847,
+      0.5789
+     ],
+     "R": 24,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "2014",
+     "at": 220.36,
+     "x": 1620,
+     "y": 180,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "art": [
+    {
+     "id": "plunger-vs-mine",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "fired",
+     "t": 227.42,
+     "art": "plunger-vs-mine",
+     "at": [
+      0.3498,
+      0.6835
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "steps",
+     "t": 233.52,
+     "art": "plunger-vs-mine",
+     "at": [
+      0.8573,
+      0.5917
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "chapter": "Mines that wait"
+  },
+  {
+   "id": 28,
+   "art": [
+    {
+     "id": "stopped-vehicle",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "anti-tank",
+     "t": 236.3,
+     "art": "stopped-vehicle",
+     "at": [
+      0.7015,
+      0.8269
+     ],
+     "R": 26,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "anti-personnel",
+     "t": 240.16,
+     "art": "stopped-vehicle",
+     "at": [
+      0.7897,
+      0.9284
+     ],
+     "R": 22,
+     "swell": {
+      "at": 246.38,
+      "k": 1.4
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "long",
+     "t": 247.26,
+     "art": "stopped-vehicle",
+     "at": [
+      0.9221,
+      0.8776
+     ],
+     "R": 22,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "art": [
+    {
+     "id": "world-map",
+     "x": 960,
+     "y": 540,
+     "w": 1571
+    }
+   ],
+   "paint": [
+    {
+     "word": "Cambodia",
+     "t": 255.22,
+     "art": "world-map",
+     "at": [
+      0.7595,
+      0.5758
+     ],
+     "R": 32,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "Angola",
+     "t": 256.26,
+     "art": "world-map",
+     "at": [
+      0.4989,
+      0.7217
+     ],
+     "R": 32,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "Bosnia",
+     "t": 257.28,
+     "art": "world-map",
+     "at": [
+      0.5231,
+      0.357
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "Afghanistan",
+     "t": 257.92,
+     "art": "world-map",
+     "at": [
+      0.6586,
+      0.4299
+     ],
+     "R": 32,
+     "exit": "up",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "art": [
+    {
+     "id": "ten-figures",
+     "x": 960,
+     "y": 640,
+     "w": 1700,
+     "late": [
+      {
+       "at": 265.42,
+       "box": [
+        0.4791,
+        -0.19,
+        0.9797,
+        1.06
+       ]
+      }
+     ]
+    }
+   ],
+   "paint": [],
+   "letters": [
+    {
+     "text": "8 in 10",
+     "at": 269.48,
+     "x": 960,
+     "y": 260,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "art": [
+    {
+     "id": "walk-lane",
+     "x": 790,
+     "y": 540,
+     "w": 1500
+    }
+   ],
+   "paint": [
+    {
+     "word": "minefield",
+     "t": 275.36,
+     "art": "walk-lane",
+     "at": [
+      0.2481,
+      0.3069
+     ],
+     "R": 26,
+     "exit": "left",
+     "enter": "left",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "1997",
+     "at": 277.34,
+     "x": 1740,
+     "y": 300,
+     "size": 120
+    }
+   ],
+   "chapter": "Diana"
+  },
+  {
+   "id": 32,
+   "art": [
+    {
+     "id": "treaty-page",
+     "x": 1100,
+     "y": 540,
+     "w": 1401
+    }
+   ],
+   "paint": [
+    {
+     "word": "signed",
+     "t": 287,
+     "art": "treaty-page",
+     "at": [
+      0.6453,
+      0.6764
+     ],
+     "R": 34,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "joined",
+     "t": 292.92,
+     "art": "treaty-page",
+     "at": [
+      0.7295,
+      0.4022
+     ],
+     "R": 20,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "twenty-five",
+     "t": 296.1,
+     "art": "treaty-page",
+     "at": [
+      0.6453,
+      0.6764
+     ],
+     "R": 34,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "122",
+     "at": 286.03,
+     "x": 220,
+     "y": 950,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "art": [
+    {
+     "id": "ukraine-map",
+     "x": 1110,
+     "y": 540,
+     "w": 1246
+    }
+   ],
+   "paint": [
+    {
+     "word": "invasion",
+     "t": 302.56,
+     "art": "ukraine-map",
+     "at": [
+      0.9321,
+      0.4017
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "south",
+     "t": 310.16,
+     "art": "ukraine-map",
+     "at": [
+      0.6559,
+      0.6017
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "2022",
+     "at": 304.46,
+     "x": 260,
+     "y": 240,
+     "size": 140
+    },
+    {
+     "text": "2023",
+     "at": 312.14,
+     "x": 260,
+     "y": 860,
+     "size": 140
+    }
+   ],
+   "chapter": "Ukraine"
+  },
+  {
+   "id": 34,
+   "art": [
+    {
+     "id": "defence-belt",
+     "x": 960,
+     "y": 540,
+     "w": 1840
+    }
+   ],
+   "paint": [
+    {
+     "word": "minefields",
+     "t": 315.14,
+     "art": "defence-belt",
+     "at": [
+      0.0342,
+      0.4612
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "four",
+     "t": 318.34,
+     "art": "defence-belt",
+     "at": [
+      0.1807,
+      0.3566
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "football",
+     "t": 322.26,
+     "art": "defence-belt",
+     "at": [
+      0.2734,
+      0.3295
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "trenches",
+     "t": 325.52,
+     "art": "defence-belt",
+     "at": [
+      0.8691,
+      0.6628
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "ditches",
+     "t": 326.7,
+     "art": "defence-belt",
+     "at": [
+      0.3711,
+      0.7016
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "blocks",
+     "t": 327.94,
+     "art": "defence-belt",
+     "at": [
+      0.6299,
+      0.3411
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "500 m",
+     "at": 316.06,
+     "x": 1500,
+     "y": 170,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "art": [
+    {
+     "id": "drones",
+     "x": 960,
+     "y": 540,
+     "w": 1446
+    }
+   ],
+   "paint": [
+    {
+     "word": "watched",
+     "t": 330.3,
+     "art": "drones",
+     "at": [
+      0.7393,
+      0.7931
+     ],
+     "R": 34,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "art": [
+    {
+     "id": "stopped-vehicle",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "vehicle",
+     "t": 334.4,
+     "art": "stopped-vehicle",
+     "at": [
+      0.4554,
+      0.6388
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "drone",
+     "t": 336.52,
+     "art": "stopped-vehicle",
+     "at": [
+      0.4092,
+      0.0269
+     ],
+     "R": 22,
+     "exit": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "art": [
+    {
+     "id": "deminer-lane",
+     "x": 960,
+     "y": 540,
+     "w": 1618
+    }
+   ],
+   "paint": [
+    {
+     "word": "mines",
+     "t": 341.4,
+     "art": "deminer-lane",
+     "at": [
+      0.9151,
+      0.5448
+     ],
+     "R": 26,
+     "swell": {
+      "at": 345.58,
+      "k": 1.3
+     },
+     "exit": "right",
+     "enter": "right",
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "art": [
+    {
+     "id": "stopped-vehicle",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "fields",
+     "t": 351.52,
+     "art": "stopped-vehicle",
+     "at": [
+      0.9221,
+      0.8776
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "art": [
+    {
+     "id": "ukraine-map",
+     "x": 960,
+     "y": 540,
+     "w": 1246
+    }
+   ],
+   "paint": [
+    {
+     "word": "Robotyne",
+     "t": 356.96,
+     "art": "ukraine-map",
+     "at": [
+      0.725,
+      0.5883
+     ],
+     "R": 30,
+     "swell": {
+      "at": 362.6,
+      "k": 1.35
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "art": [
+    {
+     "id": "drones",
+     "x": 960,
+     "y": 540,
+     "w": 1446
+    }
+   ],
+   "paint": [
+    {
+     "word": "spot",
+     "t": 367.5,
+     "art": "drones",
+     "at": [
+      0.7393,
+      0.7931
+     ],
+     "R": 34,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "drop",
+     "t": 369.68,
+     "art": "drones",
+     "at": [
+      0.2461,
+      0.8062
+     ],
+     "R": 40,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "art": [
+    {
+     "id": "ukraine-map",
+     "x": 1110,
+     "y": 540,
+     "w": 1246
+    }
+   ],
+   "paint": [
+    {
+     "word": "area",
+     "t": 372.3,
+     "art": "ukraine-map",
+     "at": [
+      0.771,
+      0.535
+     ],
+     "R": 40,
+     "fill": {
+      "poly": [
+       [
+        0.968,
+        0.4744
+       ],
+       [
+        0.9695,
+        0.5019
+       ],
+       [
+        0.9661,
+        0.5302
+       ],
+       [
+        0.9579,
+        0.5587
+       ],
+       [
+        0.9451,
+        0.5866
+       ],
+       [
+        0.9281,
+        0.6132
+       ],
+       [
+        0.9071,
+        0.6378
+       ],
+       [
+        0.8828,
+        0.66
+       ],
+       [
+        0.8558,
+        0.6791
+       ],
+       [
+        0.8266,
+        0.6946
+       ],
+       [
+        0.7961,
+        0.7062
+       ],
+       [
+        0.765,
+        0.7136
+       ],
+       [
+        0.734,
+        0.7165
+       ],
+       [
+        0.704,
+        0.715
+       ],
+       [
+        0.6755,
+        0.7091
+       ],
+       [
+        0.6495,
+        0.6989
+       ],
+       [
+        0.6264,
+        0.6847
+       ],
+       [
+        0.6069,
+        0.6667
+       ],
+       [
+        0.5914,
+        0.6456
+       ],
+       [
+        0.5804,
+        0.6217
+       ],
+       [
+        0.574,
+        0.5956
+       ],
+       [
+        0.5725,
+        0.5681
+       ],
+       [
+        0.5759,
+        0.5398
+       ],
+       [
+        0.5841,
+        0.5113
+       ],
+       [
+        0.5969,
+        0.4834
+       ],
+       [
+        0.614,
+        0.4568
+       ],
+       [
+        0.6349,
+        0.4322
+       ],
+       [
+        0.6592,
+        0.41
+       ],
+       [
+        0.6862,
+        0.3909
+       ],
+       [
+        0.7154,
+        0.3754
+       ],
+       [
+        0.7459,
+        0.3638
+       ],
+       [
+        0.777,
+        0.3564
+       ],
+       [
+        0.808,
+        0.3535
+       ],
+       [
+        0.838,
+        0.355
+       ],
+       [
+        0.8665,
+        0.3609
+       ],
+       [
+        0.8925,
+        0.3711
+       ],
+       [
+        0.9156,
+        0.3853
+       ],
+       [
+        0.9351,
+        0.4033
+       ],
+       [
+        0.9506,
+        0.4244
+       ],
+       [
+        0.9616,
+        0.4483
+       ]
+      ],
+      "drain": [
+       382.6,
+       383.64
+      ],
+      "dripX": 0
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "$28 billion",
+     "at": 381.4,
+     "x": 380,
+     "y": 920,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "art": [
+    {
+     "id": "europe-map",
+     "x": 960,
+     "y": 540,
+     "w": 1148
+    }
+   ],
+   "paint": [
+    {
+     "word": "border",
+     "t": 386.12,
+     "art": "europe-map",
+     "at": [
+      0.6211,
+      0.3769
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "chapter": "Europe gets ready"
+  },
+  {
+   "id": 43,
+   "art": [
+    {
+     "id": "defence-belt",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "Anti-tank",
+     "t": 388.24,
+     "art": "defence-belt",
+     "at": [
+      0.0342,
+      0.4612
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "between",
+     "t": 394.82,
+     "art": "defence-belt",
+     "at": [
+      0.083,
+      0.4302
+     ],
+     "R": 22,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "Anti-personnel",
+     "t": 396.1,
+     "art": "defence-belt",
+     "at": [
+      0.2197,
+      0.2829
+     ],
+     "R": 24,
+     "swell": {
+      "at": 399.16,
+      "k": 1.35
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "art": [
+    {
+     "id": "world-map",
+     "x": 960,
+     "y": 560,
+     "w": 1560
+    }
+   ],
+   "paint": [
+    {
+     "word": "States",
+     "t": 400.56,
+     "art": "world-map",
+     "at": [
+      0.2048,
+      0.3954
+     ],
+     "R": 26,
+     "slide": {
+      "at": 401.1,
+      "dur": 0.8,
+      "hold": 0.9,
+      "to": [
+       0.5704,
+       0.2994
+      ]
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "2024",
+     "at": 403.28,
+     "x": 250,
+     "y": 900,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "art": [
+    {
+     "id": "europe-map",
+     "x": 1150,
+     "y": 540,
+     "w": 1148
+    }
+   ],
+   "paint": [
+    {
+     "word": "Poland",
+     "t": 410.32,
+     "art": "europe-map",
+     "at": [
+      0.5233,
+      0.5252
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "Baltic",
+     "t": 410.88,
+     "art": "europe-map",
+     "at": [
+      0.6122,
+      0.3932
+     ],
+     "R": 22,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "Finland",
+     "t": 413.6,
+     "art": "europe-map",
+     "at": [
+      0.6144,
+      0.2107
+     ],
+     "R": 30,
+     "swell": {
+      "at": 415.3,
+      "k": 1.3
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "2025",
+     "at": 408.78,
+     "x": 300,
+     "y": 240,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "art": [
+    {
+     "id": "treaty-page",
+     "x": 1100,
+     "y": 540,
+     "w": 1401
+    }
+   ],
+   "paint": [
+    {
+     "word": "warned",
+     "t": 421.52,
+     "art": "treaty-page",
+     "at": [
+      0.6453,
+      0.6764
+     ],
+     "R": 34,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "2026",
+     "at": 427.14,
+     "x": 220,
+     "y": 950,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "art": [
+    {
+     "id": "bunker-crates",
+     "x": 860,
+     "y": 540,
+     "w": 1487
+    }
+   ],
+   "paint": [
+    {
+     "word": "mines",
+     "t": 430.14,
+     "art": "bunker-crates",
+     "at": [
+      0.6761,
+      0.5206
+     ],
+     "R": 30,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "bunkers",
+     "t": 438.54,
+     "art": "bunker-crates",
+     "at": [
+      0.417,
+      0.4931
+     ],
+     "R": 26,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "mines",
+     "t": 442.08,
+     "art": "bunker-crates",
+     "at": [
+      0.6761,
+      0.5206
+     ],
+     "R": 30,
+     "swell": {
+      "at": 449.16,
+      "k": 1.35
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "2028",
+     "at": 432.86,
+     "x": 1700,
+     "y": 200,
+     "size": 130
+    },
+    {
+     "text": "600",
+     "at": 438,
+     "x": 1700,
+     "y": 420,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "art": [
+    {
+     "id": "trench-1914",
+     "x": 960,
+     "y": 590,
+     "w": 1580
+    }
+   ],
+   "paint": [
+    {
+     "word": "winning",
+     "t": 454.96,
+     "art": "trench-1914",
+     "at": [
+      0.4204,
+      0.1677
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "letters": [
+    {
+     "text": "1915",
+     "at": 455.36,
+     "x": 1640,
+     "y": 110,
+     "size": 120
+    }
+   ],
+   "chapter": "Is defense winning again?"
+  },
+  {
+   "id": 49,
+   "art": [
+    {
+     "id": "army-records",
+     "x": 960,
+     "y": 540,
+     "w": 1290
+    }
+   ],
+   "paint": [
+    {
+     "word": "argues",
+     "t": 462.3,
+     "art": "army-records",
+     "at": [
+      0.6959,
+      0.2895
+     ],
+     "R": 26,
+     "swell": {
+      "at": 464.12,
+      "k": 1.3
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "art": [
+    {
+     "id": "drones",
+     "x": 563,
+     "y": 498,
+     "w": 1640
+    }
+   ],
+   "paint": [
+    {
+     "word": "everything",
+     "t": 465.94,
+     "art": "drones",
+     "at": [
+      0.7393,
+      0.7931
+     ],
+     "R": 40,
+     "swell": {
+      "at": 470.3,
+      "k": 1.3
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "art": [
+    {
+     "id": "stopped-vehicle",
+     "x": 960,
+     "y": 540,
+     "w": 1700
+    }
+   ],
+   "paint": [
+    {
+     "word": "columns",
+     "t": 476.12,
+     "art": "stopped-vehicle",
+     "at": [
+      0.7015,
+      0.8269
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "groups",
+     "t": 478.28,
+     "art": "stopped-vehicle",
+     "at": [
+      0.9221,
+      0.8776
+     ],
+     "R": 26,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "drones",
+     "t": 482.62,
+     "art": "stopped-vehicle",
+     "at": [
+      0.4092,
+      0.0269
+     ],
+     "R": 24,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "art": [
+    {
+     "id": "soil-section",
+     "x": 960,
+     "y": 540,
+     "w": 1539
+    }
+   ],
+   "paint": [
+    {
+     "word": "five",
+     "t": 484.88,
+     "art": "soil-section",
+     "at": [
+      0.1294,
+      0.8649
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "century",
+     "t": 487.9,
+     "art": "soil-section",
+     "at": [
+      0.4824,
+      0.8649
+     ],
+     "R": 28,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    },
+    {
+     "word": "one",
+     "t": 490.02,
+     "art": "soil-section",
+     "at": [
+      0.8353,
+      0.8649
+     ],
+     "R": 32,
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ],
+   "chapter": "Still in the ground"
+  },
+  {
+   "id": 53,
+   "art": [
+    {
+     "id": "bunker-crates",
+     "x": 960,
+     "y": 560,
+     "w": 1383
+    }
+   ],
+   "paint": [
+    {
+     "word": "mines",
+     "t": 496.92,
+     "art": "bunker-crates",
+     "at": [
+      0.6761,
+      0.5206
+     ],
+     "R": 32,
+     "swell": {
+      "at": 499.32,
+      "k": 1.3
+     },
+     "splat": {
+      "nSpk": 0,
+      "nSat": 0,
+      "drip": 0
+     }
+    }
+   ]
+  }
+ ]
+}

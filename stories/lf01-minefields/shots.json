@@ -1,0 +1,1371 @@
+{
+  "story": "lf01-minefields",
+  "question": "Why does Finland want a million landmines?",
+  "audio": "voice.mp3",
+  "words": "words.json",
+  "duration": 500.7,
+  "notes": "Long-form 16:9. Narration v5. Times from words.json via shots.py.",
+  "scenes": [
+    {
+      "id": 1,
+      "key": 1,
+      "panel": 0,
+      "start": 0.0,
+      "end": 9.86,
+      "line": "Storm over Belgian farmland, 1955; lightning hits a pylon",
+      "art": [
+        {
+          "id": "storm-field",
+          "desc": "A thunderstorm over flat Belgian farmland: a power pylon, cows, rain, lightning"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the pylon top",
+          "word": "pylon",
+          "t": 7.0
+        }
+      ],
+      "chapter": "The field that blew up"
+    },
+    {
+      "id": 2,
+      "key": 2,
+      "panel": 1,
+      "start": 9.86,
+      "end": 17.1,
+      "line": "And the field blew up. Nobody hurt; a cow; windows.",
+      "art": [
+        {
+          "id": "field-blast",
+          "desc": "The field blows up under the pylon; the pylon tips; cows run; a farmhouse far off"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the plume of earth",
+          "word": "blew",
+          "t": 10.74
+        },
+        {
+          "on": "the farmhouse's windows",
+          "word": "windows",
+          "t": 15.82
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "key": 3,
+      "panel": 2,
+      "start": 17.1,
+      "end": 22.02,
+      "line": "A crater about forty metres wide",
+      "art": [
+        {
+          "id": "crater",
+          "desc": "A wide crater in a field, a farmer for scale, a farmhouse behind"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the middle of the crater",
+          "word": "crater",
+          "t": 19.5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "key": 4,
+      "panel": 3,
+      "start": 22.02,
+      "end": 33.02,
+      "line": "39 years in the ground; British; five more still down there",
+      "art": [
+        {
+          "id": "soil-section",
+          "desc": "Cross-section: farmland, a pylon and a farmhouse on top; five charges deep in the clay below"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the charge under the pylon",
+          "word": "explosive",
+          "t": 22.36
+        },
+        {
+          "on": "the charge under the farmhouse",
+          "word": "charges",
+          "t": 30.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "key": 5,
+      "panel": 4,
+      "start": 33.02,
+      "end": 50.38,
+      "line": "Five countries left the treaty; Finland wants a million",
+      "art": [
+        {
+          "id": "europe-map",
+          "desc": "Ink map of Europe"
+        }
+      ],
+      "paint": [
+        {
+          "on": "Russia's border",
+          "word": "border",
+          "t": 34.8
+        },
+        {
+          "on": "Poland",
+          "word": "Poland",
+          "t": 38.72
+        },
+        {
+          "on": "Estonia",
+          "word": "Estonia",
+          "t": 39.82
+        },
+        {
+          "on": "Lithuania",
+          "word": "Lithuania",
+          "t": 41.38
+        },
+        {
+          "on": "Finland",
+          "word": "Finland",
+          "t": 48.46
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "key": 6,
+      "panel": 5,
+      "start": 50.38,
+      "end": 56.3,
+      "line": "Anti-tank mines never banned; these stop soldiers on foot",
+      "art": [
+        {
+          "id": "defence-belt",
+          "desc": "Cross-section of a defence belt: a minefield, a tank ditch, concrete pyramids, a trench"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a big anti-tank mine",
+          "word": "Anti-tank",
+          "t": 50.5
+        },
+        {
+          "on": "a small mine",
+          "word": "other",
+          "t": 53.18
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "key": 7,
+      "panel": 6,
+      "start": 56.3,
+      "end": 66.98,
+      "line": "Ukraine 2023: minefields half a kilometre deep stopped the counteroffensive",
+      "art": [
+        {
+          "id": "ukraine-map",
+          "desc": "Ink map of Ukraine with the southern front line"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the southern front line",
+          "word": "minefields",
+          "t": 59.92
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "key": 8,
+      "panel": 8,
+      "start": 66.98,
+      "end": 75.14,
+      "line": "Why want them back? As old as the war that buried those charges",
+      "art": [
+        {
+          "id": "soil-section",
+          "desc": "Cross-section: farmland, a pylon and a farmhouse on top; five charges deep in the clay below"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the charge under the farmhouse (zoomed)",
+          "word": "back",
+          "t": 69.06
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "key": 9,
+      "panel": 9,
+      "start": 75.14,
+      "end": 86.7,
+      "line": "1914: defending easier than attacking",
+      "art": [
+        {
+          "id": "trench-1914",
+          "desc": "A 1914 trench: duckboards, sandbags, a machine gun on the parapet, barbed wire"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a sandbag on the parapet",
+          "word": "problem",
+          "t": 80.22
+        },
+        {
+          "on": "the wire",
+          "word": "easier",
+          "t": 84.4
+        }
+      ],
+      "chapter": "Why armies went underground"
+    },
+    {
+      "id": 10,
+      "key": 10,
+      "panel": 10,
+      "start": 86.7,
+      "end": 92.22,
+      "line": "Machine guns and barbed wire",
+      "art": [
+        {
+          "id": "ft-machine-gun",
+          "desc": "A water-cooled machine gun on a tripod"
+        },
+        {
+          "id": "ft-wire",
+          "desc": "Barbed wire coils between two posts"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the machine gun barrel",
+          "word": "guns",
+          "t": 86.94
+        },
+        {
+          "on": "the wire coil",
+          "word": "wire",
+          "t": 87.92
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "key": 11,
+      "panel": 11,
+      "start": 92.22,
+      "end": 96.44,
+      "line": "Trains rushed fresh troops",
+      "art": [
+        {
+          "id": "ft-train",
+          "desc": "A steam train with carriages"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the locomotive",
+          "word": "trains",
+          "t": 92.42
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "key": 12,
+      "panel": 13,
+      "start": 96.44,
+      "end": 103.96,
+      "line": "Trenches from the North Sea to Switzerland",
+      "art": [
+        {
+          "id": "europe-map",
+          "desc": "Ink map of Europe"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the North Sea coast",
+          "word": "trenches",
+          "t": 100.78
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "key": 13,
+      "panel": 15,
+      "start": 103.96,
+      "end": 108.12,
+      "line": "The armies went under it",
+      "art": [
+        {
+          "id": "tunnel-under",
+          "desc": "Cross-section: two trench lines, no-man's-land above, a tunnel dug underneath toward the enemy"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the tunnel end",
+          "word": "it",
+          "t": 107.38
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "key": 14,
+      "panel": 16,
+      "start": 108.12,
+      "end": 124.08,
+      "line": "Miners, tunnels, listening, fights underground",
+      "art": [
+        {
+          "id": "tunnel-listeners",
+          "desc": "A tunneller listening in a timbered tunnel; crates of explosive; another tunnel coming from the right"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the crates of explosive",
+          "word": "explosives",
+          "t": 114.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "key": 15,
+      "panel": 17,
+      "start": 124.08,
+      "end": 133.98,
+      "line": "The ridge south of Ypres, two years in German hands",
+      "art": [
+        {
+          "id": "ridge-long",
+          "desc": "A long low ridge with a ruined village on top; trench lines below"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the ridge crest",
+          "word": "ridge",
+          "t": 127.22
+        },
+        {
+          "on": "the British trench line",
+          "word": "lines",
+          "t": 129.06
+        }
+      ],
+      "chapter": "Messines"
+    },
+    {
+      "id": 16,
+      "key": 16,
+      "panel": 18,
+      "start": 133.98,
+      "end": 144.42,
+      "line": "The British dug underneath; 3:10, 7 June 1917, nineteen mines",
+      "art": [
+        {
+          "id": "ridge-tunnels",
+          "desc": "The ridge in cross-section: long tunnels running in under it, each ending in a charge"
+        }
+      ],
+      "paint": [
+        {
+          "on": "charge one",
+          "word": "morning",
+          "t": 137.66
+        },
+        {
+          "on": "charge two",
+          "word": "June",
+          "t": 139.08
+        },
+        {
+          "on": "charge three",
+          "word": "nineteen",
+          "t": 141.7
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "key": 17,
+      "panel": 19,
+      "start": 144.42,
+      "end": 150.74,
+      "line": "A million pounds within thirty seconds",
+      "art": [
+        {
+          "id": "ridge-blast",
+          "desc": "The ridge erupting at night: tall plumes of earth along its length"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the middle plume",
+          "word": "explosives",
+          "t": 146.42
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "key": 18,
+      "panel": 20,
+      "start": 150.74,
+      "end": 155.82,
+      "line": "Picked up on the Isle of Wight",
+      "art": [
+        {
+          "id": "seismograph",
+          "desc": "A man at a drum seismograph by a window on the Isle of Wight; the needle line jumps"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the drum's wheel, far side from the man",
+          "word": "Wight",
+          "t": 151.9
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "key": 19,
+      "panel": 21,
+      "start": 155.82,
+      "end": 159.14,
+      "line": "The ridge in British hands by the end of the day",
+      "art": [
+        {
+          "id": "ridge-long",
+          "desc": "A long low ridge with a ruined village on top; trench lines below"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the ridge crest",
+          "word": "hands",
+          "t": 157.18
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "key": 20,
+      "panel": 22,
+      "start": 159.14,
+      "end": 169.96,
+      "line": "Simon Jones and the army's records: six charges left",
+      "art": [
+        {
+          "id": "army-records",
+          "desc": "Hands turning the pages of an old army record book; a tunnel map and a magnifying glass"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a junction on the tunnel map",
+          "word": "historian",
+          "t": 162.06
+        },
+        {
+          "on": "another junction",
+          "word": "records",
+          "t": 165.18
+        },
+        {
+          "on": "the magnifying glass",
+          "word": "six",
+          "t": 166.48
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "key": 21,
+      "panel": 23,
+      "start": 169.96,
+      "end": 177.52,
+      "line": "Four outside the attack, one cut off, one flooded",
+      "art": [
+        {
+          "id": "lost-mines",
+          "desc": "Three lost charges: a flooded tunnel, a tunnel caved in by a blast, a charge left outside the attack"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the charge left outside the attack",
+          "word": "outside",
+          "t": 170.36
+        },
+        {
+          "on": "the caved-in tunnel",
+          "word": "blast",
+          "t": 173.56
+        },
+        {
+          "on": "the flooded tunnel",
+          "word": "flooded",
+          "t": 176.46
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "key": 22,
+      "panel": 24,
+      "start": 177.52,
+      "end": 194.38,
+      "line": "Lightning set one off in 1955; five left, seventy tons",
+      "art": [
+        {
+          "id": "soil-section",
+          "desc": "Cross-section: farmland, a pylon and a farmhouse on top; five charges deep in the clay below"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the pylon",
+          "word": "Lightning",
+          "t": 177.64
+        },
+        {
+          "on": "charge 1",
+          "word": "five",
+          "t": 181.48
+        },
+        {
+          "on": "charge 2",
+          "word": "seventy",
+          "t": 183.42
+        },
+        {
+          "on": "charge 3",
+          "word": "believed",
+          "t": 186.14
+        },
+        {
+          "on": "charge 4",
+          "word": "fields",
+          "t": 187.7
+        },
+        {
+          "on": "charge 5, under the farmhouse",
+          "word": "Messines",
+          "t": 189.1
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "key": 23,
+      "panel": 26,
+      "start": 194.38,
+      "end": 199.44,
+      "line": "One farm rebuilt right on top of one",
+      "art": [
+        {
+          "id": "soil-section",
+          "desc": "Cross-section: farmland, a pylon and a farmhouse on top; five charges deep in the clay below"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the charge under the farmhouse (zoomed)",
+          "word": "rebuilt",
+          "t": 196.28
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "key": 24,
+      "panel": 27,
+      "start": 199.44,
+      "end": 209.0,
+      "line": "Farmers plough up shells every year: the iron harvest",
+      "art": [
+        {
+          "id": "plough-shells",
+          "desc": "A farmer on a tractor ploughing; old shells turned up in the furrow"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a shell in the furrow",
+          "word": "shells",
+          "t": 202.28
+        },
+        {
+          "on": "the far shell",
+          "word": "harvest",
+          "t": 207.64
+        }
+      ],
+      "chapter": "The iron harvest"
+    },
+    {
+      "id": 25,
+      "key": 25,
+      "panel": 28,
+      "start": 209.0,
+      "end": 214.26,
+      "line": "The bomb squad collects 200 tons a year",
+      "art": [
+        {
+          "id": "shell-pile",
+          "desc": "A pile of old shells and grenades by a field gate"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the shell pile",
+          "word": "collects",
+          "t": 211.0
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "key": 26,
+      "panel": 29,
+      "start": 214.26,
+      "end": 226.0,
+      "line": "Ypres 2014: a shell on a building site",
+      "art": [
+        {
+          "id": "building-site",
+          "desc": "A quiet building site: half-built wall, mixer, an old shell taped off by the fence"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the taped-off shell",
+          "word": "shell",
+          "t": 222.66
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "key": 27,
+      "panel": 30,
+      "start": 226.0,
+      "end": 235.96,
+      "line": "Fired by men vs. set off by whoever steps on them",
+      "art": [
+        {
+          "id": "plunger-vs-mine",
+          "desc": "Split: a 1917 plunger box on a wire / a small mine hidden in grass by a footpath"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the plunger box",
+          "word": "fired",
+          "t": 227.42
+        },
+        {
+          "on": "the mine in the grass",
+          "word": "steps",
+          "t": 233.52
+        }
+      ],
+      "chapter": "Mines that wait"
+    },
+    {
+      "id": 28,
+      "key": 28,
+      "panel": 31,
+      "start": 235.96,
+      "end": 249.52,
+      "line": "Anti-tank vs anti-personnel; stays live",
+      "art": [
+        {
+          "id": "stopped-vehicle",
+          "desc": "A mine-clearing vehicle with rollers at the edge of a field of mines; a drone above"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a big anti-tank mine",
+          "word": "anti-tank",
+          "t": 236.3
+        },
+        {
+          "on": "a small mine",
+          "word": "anti-personnel",
+          "t": 240.16
+        },
+        {
+          "on": "another small mine",
+          "word": "long",
+          "t": 247.26
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "key": 29,
+      "panel": 32,
+      "start": 249.52,
+      "end": 260.8,
+      "line": "Laid by the millions",
+      "art": [
+        {
+          "id": "world-map",
+          "desc": "Ink map of the world"
+        }
+      ],
+      "paint": [
+        {
+          "on": "Cambodia",
+          "word": "Cambodia",
+          "t": 255.22
+        },
+        {
+          "on": "Angola",
+          "word": "Angola",
+          "t": 256.26
+        },
+        {
+          "on": "Bosnia",
+          "word": "Bosnia",
+          "t": 257.28
+        },
+        {
+          "on": "Afghanistan",
+          "word": "Afghanistan",
+          "t": 257.92
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "key": 30,
+      "panel": 33,
+      "start": 260.8,
+      "end": 272.0,
+      "line": "Nearly 7,000 killed or injured in 2025; eight in ten civilians",
+      "art": [
+        {
+          "id": "ten-figures",
+          "desc": "Ten small figures in a row: men, women, children, one soldier"
+        }
+      ],
+      "paint": []
+    },
+    {
+      "id": 31,
+      "key": 31,
+      "panel": 34,
+      "start": 272.0,
+      "end": 283.6,
+      "line": "Diana in Angola, January 1997",
+      "art": [
+        {
+          "id": "walk-lane",
+          "desc": "A walker in body armour and a face shield, seen from behind, on a cleared lane between stakes; a warning sign"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the warning sign",
+          "word": "minefield",
+          "t": 275.36
+        }
+      ],
+      "chapter": "Diana"
+    },
+    {
+      "id": 32,
+      "key": 32,
+      "panel": 35,
+      "start": 283.6,
+      "end": 300.18,
+      "line": "Ottawa: 122 countries; US, Russia, China never joined",
+      "art": [
+        {
+          "id": "treaty-page",
+          "desc": "A treaty page with a wax seal and a fountain pen"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the wax seal",
+          "word": "signed",
+          "t": 287.0
+        },
+        {
+          "on": "the pen nib",
+          "word": "joined",
+          "t": 292.92
+        },
+        {
+          "on": "the wax seal",
+          "word": "twenty-five",
+          "t": 296.1
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "key": 33,
+      "panel": 36,
+      "start": 300.18,
+      "end": 313.94,
+      "line": "Full-scale invasion 2022; counteroffensive 2023",
+      "art": [
+        {
+          "id": "ukraine-map",
+          "desc": "Ink map of Ukraine with the southern front line"
+        }
+      ],
+      "paint": [
+        {
+          "on": "Ukraine's eastern border",
+          "word": "invasion",
+          "t": 302.56
+        },
+        {
+          "on": "the south",
+          "word": "south",
+          "t": 310.16
+        }
+      ],
+      "chapter": "Ukraine"
+    },
+    {
+      "id": 34,
+      "key": 34,
+      "panel": 37,
+      "start": 313.94,
+      "end": 328.92,
+      "line": "Minefields 500 m deep; behind them trenches, ditches, blocks",
+      "art": [
+        {
+          "id": "defence-belt",
+          "desc": "Cross-section of a defence belt: a minefield, a tank ditch, concrete pyramids, a trench"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a mine",
+          "word": "minefields",
+          "t": 315.14
+        },
+        {
+          "on": "a mine further in",
+          "word": "four",
+          "t": 318.34
+        },
+        {
+          "on": "a mine at the back",
+          "word": "football",
+          "t": 322.26
+        },
+        {
+          "on": "the trench",
+          "word": "trenches",
+          "t": 325.52
+        },
+        {
+          "on": "the tank ditch",
+          "word": "ditches",
+          "t": 326.7
+        },
+        {
+          "on": "the concrete pyramids",
+          "word": "blocks",
+          "t": 327.94
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "key": 36,
+      "panel": 38,
+      "start": 328.92,
+      "end": 333.14,
+      "line": "Drones watched",
+      "art": [
+        {
+          "id": "drones",
+          "desc": "Two drones: one carries a hanging disc-shaped payload, one a camera"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the camera drone's lens",
+          "word": "watched",
+          "t": 330.3
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "key": 37,
+      "panel": 39,
+      "start": 333.14,
+      "end": 339.66,
+      "line": "Mine-clearing vehicle, drone, artillery",
+      "art": [
+        {
+          "id": "stopped-vehicle",
+          "desc": "A mine-clearing vehicle with rollers at the edge of a field of mines; a drone above"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the vehicle's roller",
+          "word": "vehicle",
+          "t": 334.4
+        },
+        {
+          "on": "the drone",
+          "word": "drone",
+          "t": 336.52
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "key": 38,
+      "panel": 40,
+      "start": 339.66,
+      "end": 347.36,
+      "line": "Clearing by hand among anti-personnel mines",
+      "art": [
+        {
+          "id": "deminer-lane",
+          "desc": "A deminer kneeling with a prodder in a marked lane; a warning sign"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the warning sign",
+          "word": "mines",
+          "t": 341.4
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "key": 39,
+      "panel": 41,
+      "start": 347.36,
+      "end": 354.76,
+      "line": "Tanks lost in fields like these",
+      "art": [
+        {
+          "id": "stopped-vehicle",
+          "desc": "A mine-clearing vehicle with rollers at the edge of a field of mines; a drone above"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a mine ahead of the stopped vehicle",
+          "word": "fields",
+          "t": 351.52
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "key": 40,
+      "panel": 42,
+      "start": 354.76,
+      "end": 364.1,
+      "line": "As far as Robotyne, no breakthrough",
+      "art": [
+        {
+          "id": "ukraine-map",
+          "desc": "Ink map of Ukraine with the southern front line"
+        }
+      ],
+      "paint": [
+        {
+          "on": "Robotyne on the front line",
+          "word": "Robotyne",
+          "t": 356.96
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "key": 41,
+      "panel": 43,
+      "start": 364.1,
+      "end": 371.26,
+      "line": "Drones spot mines and drop new ones",
+      "art": [
+        {
+          "id": "drones",
+          "desc": "Two drones: one carries a hanging disc-shaped payload, one a camera"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the camera drone's lens",
+          "word": "spot",
+          "t": 367.5
+        },
+        {
+          "on": "the hanging payload",
+          "word": "drop",
+          "t": 369.68
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "key": 42,
+      "panel": 44,
+      "start": 371.26,
+      "end": 384.46,
+      "line": "An area the size of Greece; nearly $28 billion",
+      "art": [
+        {
+          "id": "ukraine-map",
+          "desc": "Ink map of Ukraine with the southern front line"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the contaminated east and south",
+          "word": "area",
+          "t": 372.3
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "key": 43,
+      "panel": 45,
+      "start": 384.46,
+      "end": 388.12,
+      "line": "What the border countries have been watching",
+      "art": [
+        {
+          "id": "europe-map",
+          "desc": "Ink map of Europe"
+        }
+      ],
+      "paint": [
+        {
+          "on": "Russia's border countries",
+          "word": "border",
+          "t": 386.12
+        }
+      ],
+      "chapter": "Europe gets ready"
+    },
+    {
+      "id": 43,
+      "key": 44,
+      "panel": 46,
+      "start": 388.12,
+      "end": 400.08,
+      "line": "Anti-tank allowed; anti-personnel make it slow and deadly",
+      "art": [
+        {
+          "id": "defence-belt",
+          "desc": "Cross-section of a defence belt: a minefield, a tank ditch, concrete pyramids, a trench"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a big mine",
+          "word": "Anti-tank",
+          "t": 388.24
+        },
+        {
+          "on": "between the mines",
+          "word": "between",
+          "t": 394.82
+        },
+        {
+          "on": "a small mine",
+          "word": "Anti-personnel",
+          "t": 396.1
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "key": 45,
+      "panel": 47,
+      "start": 400.08,
+      "end": 408.04,
+      "line": "The US sent Ukraine anti-personnel mines in 2024",
+      "art": [
+        {
+          "id": "world-map",
+          "desc": "Ink map of the world"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the United States",
+          "word": "States",
+          "t": 400.56
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "key": 46,
+      "panel": 48,
+      "start": 408.04,
+      "end": 419.0,
+      "line": "Poland, the Baltic states, then Finland leave",
+      "art": [
+        {
+          "id": "europe-map",
+          "desc": "Ink map of Europe"
+        }
+      ],
+      "paint": [
+        {
+          "on": "Poland",
+          "word": "Poland",
+          "t": 410.32
+        },
+        {
+          "on": "Latvia",
+          "word": "Baltic",
+          "t": 410.88
+        },
+        {
+          "on": "Finland",
+          "word": "Finland",
+          "t": 413.6
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "key": 47,
+      "panel": 49,
+      "start": 419.0,
+      "end": 429.14,
+      "line": "Red Cross and UN warn; all five out by February 2026",
+      "art": [
+        {
+          "id": "treaty-page",
+          "desc": "A treaty page with a wax seal and a fountain pen"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the wax seal",
+          "word": "warned",
+          "t": 421.52
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "key": 48,
+      "panel": 50,
+      "start": 429.14,
+      "end": 453.74,
+      "line": "Finland makes mines from 2028; Estonia 600 bunkers; none in the ground, stored",
+      "art": [
+        {
+          "id": "bunker-crates",
+          "desc": "A concrete bunker by a pine wood; a shed of stacked crates; wire"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the crates",
+          "word": "mines",
+          "t": 430.14
+        },
+        {
+          "on": "the bunker",
+          "word": "bunkers",
+          "t": 438.54
+        },
+        {
+          "on": "the crates",
+          "word": "mines",
+          "t": 442.08
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "key": 49,
+      "panel": 51,
+      "start": 453.74,
+      "end": 458.5,
+      "line": "Is defense winning again, as in 1915?",
+      "art": [
+        {
+          "id": "trench-1914",
+          "desc": "A 1914 trench: duckboards, sandbags, a machine gun on the parapet, barbed wire"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the machine gun",
+          "word": "winning",
+          "t": 454.96
+        }
+      ],
+      "chapter": "Is defense winning again?"
+    },
+    {
+      "id": 49,
+      "key": "50a",
+      "panel": 52,
+      "start": 458.5,
+      "end": 464.9,
+      "line": "Watling (RUSI): defense is winning, for now",
+      "art": [
+        {
+          "id": "army-records",
+          "desc": "Hands turning the pages of an old army record book; a tunnel map and a magnifying glass"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the tunnel map",
+          "word": "argues",
+          "t": 462.3
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "key": "50b",
+      "panel": 54,
+      "start": 464.9,
+      "end": 472.3,
+      "line": "Drones that watch everything",
+      "art": [
+        {
+          "id": "drones",
+          "desc": "Two drones: one carries a hanging disc-shaped payload, one a camera"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the camera drone's lens (close)",
+          "word": "everything",
+          "t": 465.94
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "key": "50c",
+      "panel": 55,
+      "start": 472.3,
+      "end": 483.66,
+      "line": "Attackers changed: small groups slipping between the drones",
+      "art": [
+        {
+          "id": "stopped-vehicle",
+          "desc": "A mine-clearing vehicle with rollers at the edge of a field of mines; a drone above"
+        }
+      ],
+      "paint": [
+        {
+          "on": "a mine",
+          "word": "columns",
+          "t": 476.12
+        },
+        {
+          "on": "another mine",
+          "word": "groups",
+          "t": 478.28
+        },
+        {
+          "on": "the drone",
+          "word": "drones",
+          "t": 482.62
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "key": 51,
+      "panel": 56,
+      "start": 483.66,
+      "end": 492.11,
+      "line": "Five charges still under Messines, one under a farmhouse",
+      "art": [
+        {
+          "id": "soil-section",
+          "desc": "Cross-section: farmland, a pylon and a farmhouse on top; five charges deep in the clay below"
+        }
+      ],
+      "paint": [
+        {
+          "on": "charge 1",
+          "word": "five",
+          "t": 484.88
+        },
+        {
+          "on": "charge 3",
+          "word": "century",
+          "t": 487.9
+        },
+        {
+          "on": "charge 5, under the farmhouse",
+          "word": "one",
+          "t": 490.02
+        }
+      ],
+      "chapter": "Still in the ground"
+    },
+    {
+      "id": 53,
+      "key": 52,
+      "panel": 57,
+      "start": 492.11,
+      "end": 500.7,
+      "line": "Five countries getting ready to stock new mines",
+      "art": [
+        {
+          "id": "bunker-crates",
+          "desc": "A concrete bunker by a pine wood; a shed of stacked crates; wire"
+        }
+      ],
+      "paint": [
+        {
+          "on": "the crates",
+          "word": "mines",
+          "t": 496.92
+        }
+      ]
+    }
+  ]
+}

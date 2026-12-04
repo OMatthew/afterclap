@@ -1,0 +1,2295 @@
+[
+ {
+  "t": -0.25,
+  "type": "pen",
+  "dur": 1,
+  "art": "storm-field"
+ },
+ {
+  "t": 4.12,
+  "type": "pen",
+  "dur": 0.789,
+  "art": "letters:1955"
+ },
+ {
+  "t": 5.84,
+  "type": "pen",
+  "dur": 0.45,
+  "art": "storm-field+late0"
+ },
+ {
+  "t": 6.58,
+  "type": "drop",
+  "x": 982.6719999999999,
+  "gain": 0.6
+ },
+ {
+  "t": 7,
+  "type": "splat",
+  "size": 28,
+  "word": "pylon"
+ },
+ {
+  "t": 8.76,
+  "type": "gather"
+ },
+ {
+  "t": 9.11,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 9.16,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 9.735,
+  "type": "pen",
+  "dur": 0.878,
+  "art": "field-blast"
+ },
+ {
+  "t": 10.733333333333333,
+  "type": "splat",
+  "size": 40,
+  "word": "blew"
+ },
+ {
+  "t": 14.929,
+  "type": "gather"
+ },
+ {
+  "t": 15.249,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 15.833333333333334,
+  "type": "splat",
+  "size": 20,
+  "word": "windows"
+ },
+ {
+  "t": 16.4,
+  "type": "gather"
+ },
+ {
+  "t": 16.75,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 16.8,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 17.25,
+  "type": "pen",
+  "dur": 1,
+  "art": "crater"
+ },
+ {
+  "t": 19.5,
+  "type": "splat",
+  "size": 46,
+  "word": "crater"
+ },
+ {
+  "t": 20.08,
+  "type": "pen",
+  "dur": 0.62,
+  "art": "letters:40 m"
+ },
+ {
+  "t": 20.98,
+  "type": "gather"
+ },
+ {
+  "t": 21.33,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 21.38,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 21.83,
+  "type": "pen",
+  "dur": 0.417,
+  "art": "soil-section"
+ },
+ {
+  "t": 22.366666666666667,
+  "type": "splat",
+  "size": 30,
+  "word": "explosive"
+ },
+ {
+  "t": 24.24,
+  "type": "pen",
+  "dur": 0.516,
+  "art": "letters:39"
+ },
+ {
+  "t": 29.23,
+  "type": "gather"
+ },
+ {
+  "t": 29.55,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 30,
+  "type": "splat",
+  "size": 30,
+  "word": "charges"
+ },
+ {
+  "t": 32.04,
+  "type": "gather"
+ },
+ {
+  "t": 32.39,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 32.44,
+  "type": "scroll",
+  "dur": 1.03
+ },
+ {
+  "t": 32.955,
+  "type": "pen",
+  "dur": 1,
+  "art": "europe-map"
+ },
+ {
+  "t": 34.8,
+  "type": "splat",
+  "size": 24,
+  "word": "border"
+ },
+ {
+  "t": 37.992,
+  "type": "gather"
+ },
+ {
+  "t": 38.312,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 38.733333333333334,
+  "type": "splat",
+  "size": 30,
+  "word": "Poland"
+ },
+ {
+  "t": 39.094,
+  "type": "gather"
+ },
+ {
+  "t": 39.414,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 39.833333333333336,
+  "type": "splat",
+  "size": 28,
+  "word": "Estonia"
+ },
+ {
+  "t": 40.647,
+  "type": "gather"
+ },
+ {
+  "t": 40.967,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 41.36666666666667,
+  "type": "splat",
+  "size": 22,
+  "word": "Lithuania"
+ },
+ {
+  "t": 47.722,
+  "type": "gather"
+ },
+ {
+  "t": 48.042,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 48.46666666666667,
+  "type": "splat",
+  "size": 30,
+  "word": "Finland"
+ },
+ {
+  "t": 49.34,
+  "type": "gather"
+ },
+ {
+  "t": 49.5,
+  "type": "pen",
+  "dur": 1.105,
+  "art": "letters:1,000,000"
+ },
+ {
+  "t": 49.69,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 49.74,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 50.19,
+  "type": "pen",
+  "dur": 0.35,
+  "art": "defence-belt"
+ },
+ {
+  "t": 50.5,
+  "type": "splat",
+  "size": 30,
+  "word": "Anti-tank"
+ },
+ {
+  "t": 52.447,
+  "type": "gather"
+ },
+ {
+  "t": 52.767,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 53.166666666666664,
+  "type": "splat",
+  "size": 22,
+  "word": "other"
+ },
+ {
+  "t": 55.46,
+  "type": "gather"
+ },
+ {
+  "t": 55.81,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 55.86,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 56.31,
+  "type": "pen",
+  "dur": 1,
+  "art": "ukraine-map"
+ },
+ {
+  "t": 58.34,
+  "type": "pen",
+  "dur": 0.803,
+  "art": "letters:2023"
+ },
+ {
+  "t": 59.93333333333333,
+  "type": "splat",
+  "size": 32,
+  "word": "minefields"
+ },
+ {
+  "t": 65.94,
+  "type": "gather"
+ },
+ {
+  "t": 66.29,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 66.34,
+  "type": "scroll",
+  "dur": 1.09
+ },
+ {
+  "t": 66.885,
+  "type": "pen",
+  "dur": 1,
+  "art": "soil-section"
+ },
+ {
+  "t": 69.06666666666666,
+  "type": "splat",
+  "size": 34,
+  "word": "back"
+ },
+ {
+  "t": 74.04,
+  "type": "gather"
+ },
+ {
+  "t": 74.39,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 74.44,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 75.015,
+  "type": "pen",
+  "dur": 1,
+  "art": "trench-1914"
+ },
+ {
+  "t": 76.1,
+  "type": "pen",
+  "dur": 0.637,
+  "art": "letters:1914"
+ },
+ {
+  "t": 80.23333333333333,
+  "type": "splat",
+  "size": 30,
+  "word": "problem"
+ },
+ {
+  "t": 83.559,
+  "type": "gather"
+ },
+ {
+  "t": 83.879,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 84.4,
+  "type": "splat",
+  "size": 26,
+  "word": "easier"
+ },
+ {
+  "t": 85.42,
+  "type": "gather"
+ },
+ {
+  "t": 85.77,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 85.82,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 86.27,
+  "type": "pen",
+  "dur": 0.543,
+  "art": "ft-machine-gun"
+ },
+ {
+  "t": 86.583,
+  "type": "pen",
+  "dur": 1,
+  "art": "ft-wire"
+ },
+ {
+  "t": 86.93333333333334,
+  "type": "splat",
+  "size": 34,
+  "word": "guns"
+ },
+ {
+  "t": 87.153,
+  "type": "gather"
+ },
+ {
+  "t": 87.433,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 87.93333333333334,
+  "type": "splat",
+  "size": 34,
+  "word": "wire"
+ },
+ {
+  "t": 91.26,
+  "type": "gather"
+ },
+ {
+  "t": 91.61,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 91.66,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 92.11,
+  "type": "pen",
+  "dur": 0.35,
+  "art": "ft-train"
+ },
+ {
+  "t": 92.43333333333334,
+  "type": "splat",
+  "size": 34,
+  "word": "trains"
+ },
+ {
+  "t": 95.36,
+  "type": "gather"
+ },
+ {
+  "t": 95.71,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 95.76,
+  "type": "scroll",
+  "dur": 1.13
+ },
+ {
+  "t": 96.325,
+  "type": "pen",
+  "dur": 1,
+  "art": "europe-map"
+ },
+ {
+  "t": 100.76666666666667,
+  "type": "splat",
+  "size": 26,
+  "word": "trenches"
+ },
+ {
+  "t": 101.66,
+  "type": "slide",
+  "dur": 1.3
+ },
+ {
+  "t": 103.46,
+  "type": "gather"
+ },
+ {
+  "t": 103.81,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 103.86,
+  "type": "scroll",
+  "dur": 0.8
+ },
+ {
+  "t": 104.26,
+  "type": "pen",
+  "dur": 1,
+  "art": "tunnel-under"
+ },
+ {
+  "t": 107.36666666666666,
+  "type": "splat",
+  "size": 26,
+  "word": "it"
+ },
+ {
+  "t": 107.867,
+  "type": "gather"
+ },
+ {
+  "t": 108.167,
+  "type": "scroll",
+  "dur": 0.8
+ },
+ {
+  "t": 108.217,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 108.567,
+  "type": "pen",
+  "dur": 1,
+  "art": "tunnel-listeners"
+ },
+ {
+  "t": 112.84,
+  "type": "pen",
+  "dur": 0.45,
+  "art": "tunnel-listeners+late0"
+ },
+ {
+  "t": 114,
+  "type": "splat",
+  "size": 28,
+  "word": "explosives"
+ },
+ {
+  "t": 118.9,
+  "type": "pen",
+  "dur": 0.756,
+  "art": "tunnel-listeners+late1"
+ },
+ {
+  "t": 122.98,
+  "type": "gather"
+ },
+ {
+  "t": 123.33,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 123.38,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 123.955,
+  "type": "pen",
+  "dur": 1,
+  "art": "ridge-long"
+ },
+ {
+  "t": 127.23333333333333,
+  "type": "splat",
+  "size": 28,
+  "word": "ridge"
+ },
+ {
+  "t": 128.313,
+  "type": "gather"
+ },
+ {
+  "t": 128.633,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 129.06666666666666,
+  "type": "splat",
+  "size": 26,
+  "word": "lines"
+ },
+ {
+  "t": 132.98,
+  "type": "gather"
+ },
+ {
+  "t": 133.33,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 133.38,
+  "type": "scroll",
+  "dur": 1.05
+ },
+ {
+  "t": 133.905,
+  "type": "pen",
+  "dur": 0.572,
+  "art": "ridge-tunnels"
+ },
+ {
+  "t": 135.08,
+  "type": "pen",
+  "dur": 1,
+  "art": "ridge-tunnels+late0"
+ },
+ {
+  "t": 136.82,
+  "type": "pen",
+  "dur": 0.664,
+  "art": "letters:3:10"
+ },
+ {
+  "t": 137.66666666666666,
+  "type": "splat",
+  "size": 24,
+  "word": "morning"
+ },
+ {
+  "t": 138.347,
+  "type": "gather"
+ },
+ {
+  "t": 138.667,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 139.06666666666666,
+  "type": "splat",
+  "size": 24,
+  "word": "June"
+ },
+ {
+  "t": 139.66,
+  "type": "pen",
+  "dur": 0.704,
+  "art": "letters:1917"
+ },
+ {
+  "t": 140.98,
+  "type": "gather"
+ },
+ {
+  "t": 141.3,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 141.7,
+  "type": "splat",
+  "size": 26,
+  "word": "nineteen"
+ },
+ {
+  "t": 143.42,
+  "type": "gather"
+ },
+ {
+  "t": 143.77,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 143.82,
+  "type": "scroll",
+  "dur": 1.05
+ },
+ {
+  "t": 144.345,
+  "type": "pen",
+  "dur": 1,
+  "art": "ridge-blast"
+ },
+ {
+  "t": 145.22,
+  "type": "pen",
+  "dur": 1.178,
+  "art": "letters:1,000,000 lb"
+ },
+ {
+  "t": 146.43333333333334,
+  "type": "splat",
+  "size": 44,
+  "word": "explosives"
+ },
+ {
+  "t": 149.64,
+  "type": "gather"
+ },
+ {
+  "t": 149.99,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 150.04,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 150.615,
+  "type": "pen",
+  "dur": 1,
+  "art": "seismograph"
+ },
+ {
+  "t": 151.9,
+  "type": "splat",
+  "size": 24,
+  "word": "Wight"
+ },
+ {
+  "t": 154.96,
+  "type": "gather"
+ },
+ {
+  "t": 155.31,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 155.36,
+  "type": "scroll",
+  "dur": 0.91
+ },
+ {
+  "t": 155.815,
+  "type": "pen",
+  "dur": 1,
+  "art": "ridge-long"
+ },
+ {
+  "t": 157.16666666666666,
+  "type": "splat",
+  "size": 28,
+  "word": "hands"
+ },
+ {
+  "t": 158.32,
+  "type": "gather"
+ },
+ {
+  "t": 158.67,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 158.72,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 159.17,
+  "type": "pen",
+  "dur": 1,
+  "art": "army-records"
+ },
+ {
+  "t": 162.06666666666666,
+  "type": "splat",
+  "size": 22,
+  "word": "historian"
+ },
+ {
+  "t": 164.428,
+  "type": "gather"
+ },
+ {
+  "t": 164.748,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 165.16666666666666,
+  "type": "splat",
+  "size": 22,
+  "word": "records"
+ },
+ {
+  "t": 165.742,
+  "type": "gather"
+ },
+ {
+  "t": 166.062,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 166.46666666666667,
+  "type": "splat",
+  "size": 30,
+  "word": "six"
+ },
+ {
+  "t": 166.48,
+  "type": "pen",
+  "dur": 0.45,
+  "art": "letters:6"
+ },
+ {
+  "t": 168.62,
+  "type": "gather"
+ },
+ {
+  "t": 168.97,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 169.02,
+  "type": "scroll",
+  "dur": 0.947
+ },
+ {
+  "t": 169.494,
+  "type": "pen",
+  "dur": 0.753,
+  "art": "lost-mines"
+ },
+ {
+  "t": 170.36666666666667,
+  "type": "splat",
+  "size": 30,
+  "word": "outside"
+ },
+ {
+  "t": 172.681,
+  "type": "gather"
+ },
+ {
+  "t": 173.001,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 173.56666666666666,
+  "type": "splat",
+  "size": 30,
+  "word": "blast"
+ },
+ {
+  "t": 175.578,
+  "type": "gather"
+ },
+ {
+  "t": 175.898,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 176.46666666666667,
+  "type": "splat",
+  "size": 30,
+  "word": "flooded"
+ },
+ {
+  "t": 176.967,
+  "type": "gather"
+ },
+ {
+  "t": 177.267,
+  "type": "scroll",
+  "dur": 0.8
+ },
+ {
+  "t": 177.317,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 177.63333333333333,
+  "type": "splat",
+  "size": 24,
+  "word": "Lightning"
+ },
+ {
+  "t": 177.667,
+  "type": "pen",
+  "dur": 0.35,
+  "art": "soil-section"
+ },
+ {
+  "t": 180.427,
+  "type": "gather"
+ },
+ {
+  "t": 180.747,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 181.46666666666667,
+  "type": "splat",
+  "size": 26,
+  "word": "five"
+ },
+ {
+  "t": 182.666,
+  "type": "gather"
+ },
+ {
+  "t": 182.986,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 183.42,
+  "type": "pen",
+  "dur": 0.57,
+  "art": "letters:70 t"
+ },
+ {
+  "t": 183.43333333333334,
+  "type": "splat",
+  "size": 26,
+  "word": "seventy"
+ },
+ {
+  "t": 185.354,
+  "type": "gather"
+ },
+ {
+  "t": 185.674,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 186.13333333333333,
+  "type": "splat",
+  "size": 26,
+  "word": "believed"
+ },
+ {
+  "t": 186.924,
+  "type": "gather"
+ },
+ {
+  "t": 187.244,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 187.7,
+  "type": "splat",
+  "size": 26,
+  "word": "fields"
+ },
+ {
+  "t": 188.33,
+  "type": "gather"
+ },
+ {
+  "t": 188.65,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 189.1,
+  "type": "splat",
+  "size": 30,
+  "word": "Messines"
+ },
+ {
+  "t": 193.6,
+  "type": "gather"
+ },
+ {
+  "t": 193.95,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 194,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 194.45,
+  "type": "pen",
+  "dur": 1,
+  "art": "soil-section"
+ },
+ {
+  "t": 196.26666666666668,
+  "type": "splat",
+  "size": 34,
+  "word": "rebuilt"
+ },
+ {
+  "t": 198.34,
+  "type": "gather"
+ },
+ {
+  "t": 198.69,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 198.74,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 199.315,
+  "type": "pen",
+  "dur": 1,
+  "art": "plough-shells"
+ },
+ {
+  "t": 202.26666666666668,
+  "type": "splat",
+  "size": 24,
+  "word": "shells"
+ },
+ {
+  "t": 206.871,
+  "type": "gather"
+ },
+ {
+  "t": 207.191,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 207.63333333333333,
+  "type": "splat",
+  "size": 24,
+  "word": "harvest"
+ },
+ {
+  "t": 208.133,
+  "type": "gather"
+ },
+ {
+  "t": 208.433,
+  "type": "scroll",
+  "dur": 1.017
+ },
+ {
+  "t": 208.483,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 208.941,
+  "type": "pen",
+  "dur": 1,
+  "art": "shell-pile"
+ },
+ {
+  "t": 211,
+  "type": "splat",
+  "size": 30,
+  "word": "collects"
+ },
+ {
+  "t": 212.02,
+  "type": "pen",
+  "dur": 0.765,
+  "art": "letters:200 t"
+ },
+ {
+  "t": 213.32,
+  "type": "gather"
+ },
+ {
+  "t": 213.67,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 213.72,
+  "type": "scroll",
+  "dur": 0.99
+ },
+ {
+  "t": 214.215,
+  "type": "pen",
+  "dur": 1,
+  "art": "building-site"
+ },
+ {
+  "t": 216.16,
+  "type": "pen",
+  "dur": 0.864,
+  "art": "building-site+late0"
+ },
+ {
+  "t": 220.36,
+  "type": "pen",
+  "dur": 0.729,
+  "art": "letters:2014"
+ },
+ {
+  "t": 222.66666666666666,
+  "type": "splat",
+  "size": 24,
+  "word": "shell"
+ },
+ {
+  "t": 224.9,
+  "type": "gather"
+ },
+ {
+  "t": 225.25,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 225.3,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 225.875,
+  "type": "pen",
+  "dur": 0.884,
+  "art": "plunger-vs-mine"
+ },
+ {
+  "t": 227.43333333333334,
+  "type": "splat",
+  "size": 30,
+  "word": "fired"
+ },
+ {
+  "t": 232.513,
+  "type": "gather"
+ },
+ {
+  "t": 232.833,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 233.53333333333333,
+  "type": "splat",
+  "size": 30,
+  "word": "steps"
+ },
+ {
+  "t": 235.28,
+  "type": "gather"
+ },
+ {
+  "t": 235.63,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 235.68,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 236.13,
+  "type": "pen",
+  "dur": 0.35,
+  "art": "stopped-vehicle"
+ },
+ {
+  "t": 236.3,
+  "type": "splat",
+  "size": 26,
+  "word": "anti-tank"
+ },
+ {
+  "t": 239.439,
+  "type": "gather"
+ },
+ {
+  "t": 239.759,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 240.16666666666666,
+  "type": "splat",
+  "size": 22,
+  "word": "anti-personnel"
+ },
+ {
+  "t": 246.512,
+  "type": "gather"
+ },
+ {
+  "t": 246.832,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 247.26666666666668,
+  "type": "splat",
+  "size": 22,
+  "word": "long"
+ },
+ {
+  "t": 248.52,
+  "type": "gather"
+ },
+ {
+  "t": 248.87,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 248.92,
+  "type": "scroll",
+  "dur": 1.05
+ },
+ {
+  "t": 249.445,
+  "type": "pen",
+  "dur": 1,
+  "art": "world-map"
+ },
+ {
+  "t": 255.23333333333332,
+  "type": "splat",
+  "size": 32,
+  "word": "Cambodia"
+ },
+ {
+  "t": 255.461,
+  "type": "gather"
+ },
+ {
+  "t": 255.75,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 256.26666666666665,
+  "type": "splat",
+  "size": 32,
+  "word": "Angola"
+ },
+ {
+  "t": 256.487,
+  "type": "gather"
+ },
+ {
+  "t": 256.767,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 257.26666666666665,
+  "type": "splat",
+  "size": 28,
+  "word": "Bosnia"
+ },
+ {
+  "t": 257.413,
+  "type": "gather"
+ },
+ {
+  "t": 257.6,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 257.93333333333334,
+  "type": "splat",
+  "size": 32,
+  "word": "Afghanistan"
+ },
+ {
+  "t": 260.1,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 260.675,
+  "type": "pen",
+  "dur": 1,
+  "art": "ten-figures"
+ },
+ {
+  "t": 265.42,
+  "type": "pen",
+  "dur": 1,
+  "art": "ten-figures+late0"
+ },
+ {
+  "t": 269.48,
+  "type": "pen",
+  "dur": 0.815,
+  "art": "letters:8 in 10"
+ },
+ {
+  "t": 270.9,
+  "type": "gather"
+ },
+ {
+  "t": 271.25,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 271.3,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 271.875,
+  "type": "pen",
+  "dur": 1,
+  "art": "walk-lane"
+ },
+ {
+  "t": 275.3666666666667,
+  "type": "splat",
+  "size": 26,
+  "word": "minefield"
+ },
+ {
+  "t": 277.34,
+  "type": "pen",
+  "dur": 0.657,
+  "art": "letters:1997"
+ },
+ {
+  "t": 282.56,
+  "type": "gather"
+ },
+ {
+  "t": 282.91,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 282.96,
+  "type": "scroll",
+  "dur": 1.09
+ },
+ {
+  "t": 283.505,
+  "type": "pen",
+  "dur": 1,
+  "art": "treaty-page"
+ },
+ {
+  "t": 286.03,
+  "type": "pen",
+  "dur": 0.585,
+  "art": "letters:122"
+ },
+ {
+  "t": 287,
+  "type": "splat",
+  "size": 34,
+  "word": "signed"
+ },
+ {
+  "t": 292.163,
+  "type": "gather"
+ },
+ {
+  "t": 292.483,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 292.93333333333334,
+  "type": "splat",
+  "size": 20,
+  "word": "joined"
+ },
+ {
+  "t": 295.33,
+  "type": "gather"
+ },
+ {
+  "t": 295.65,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 296.1,
+  "type": "splat",
+  "size": 34,
+  "word": "twenty-five"
+ },
+ {
+  "t": 299.08,
+  "type": "gather"
+ },
+ {
+  "t": 299.43,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 299.48,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 300.055,
+  "type": "pen",
+  "dur": 1,
+  "art": "ukraine-map"
+ },
+ {
+  "t": 302.56666666666666,
+  "type": "splat",
+  "size": 30,
+  "word": "invasion"
+ },
+ {
+  "t": 304.46,
+  "type": "pen",
+  "dur": 0.815,
+  "art": "letters:2022"
+ },
+ {
+  "t": 309.346,
+  "type": "gather"
+ },
+ {
+  "t": 309.666,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 310.1666666666667,
+  "type": "splat",
+  "size": 30,
+  "word": "south"
+ },
+ {
+  "t": 312.14,
+  "type": "pen",
+  "dur": 0.803,
+  "art": "letters:2023"
+ },
+ {
+  "t": 312.84,
+  "type": "gather"
+ },
+ {
+  "t": 313.19,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 313.24,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 313.815,
+  "type": "pen",
+  "dur": 1,
+  "art": "defence-belt"
+ },
+ {
+  "t": 315.1333333333333,
+  "type": "splat",
+  "size": 28,
+  "word": "minefields"
+ },
+ {
+  "t": 316.06,
+  "type": "pen",
+  "dur": 0.809,
+  "art": "letters:500 m"
+ },
+ {
+  "t": 317.559,
+  "type": "gather"
+ },
+ {
+  "t": 317.879,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 318.3333333333333,
+  "type": "splat",
+  "size": 28,
+  "word": "four"
+ },
+ {
+  "t": 321.535,
+  "type": "gather"
+ },
+ {
+  "t": 321.855,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 322.26666666666665,
+  "type": "splat",
+  "size": 28,
+  "word": "football"
+ },
+ {
+  "t": 324.493,
+  "type": "gather"
+ },
+ {
+  "t": 324.813,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 325.53333333333336,
+  "type": "splat",
+  "size": 30,
+  "word": "trenches"
+ },
+ {
+  "t": 325.79,
+  "type": "gather"
+ },
+ {
+  "t": 326.117,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 326.7,
+  "type": "splat",
+  "size": 30,
+  "word": "ditches"
+ },
+ {
+  "t": 327.063,
+  "type": "gather"
+ },
+ {
+  "t": 327.383,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 327.93333333333334,
+  "type": "splat",
+  "size": 30,
+  "word": "blocks"
+ },
+ {
+  "t": 328.64,
+  "type": "gather"
+ },
+ {
+  "t": 328.99,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 329.04,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 329.49,
+  "type": "pen",
+  "dur": 0.69,
+  "art": "drones"
+ },
+ {
+  "t": 330.3,
+  "type": "splat",
+  "size": 34,
+  "word": "watched"
+ },
+ {
+  "t": 332.04,
+  "type": "gather"
+ },
+ {
+  "t": 332.39,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 332.44,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 333.015,
+  "type": "pen",
+  "dur": 1,
+  "art": "stopped-vehicle"
+ },
+ {
+  "t": 334.4,
+  "type": "splat",
+  "size": 30,
+  "word": "vehicle"
+ },
+ {
+  "t": 335.721,
+  "type": "gather"
+ },
+ {
+  "t": 336.041,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 336.53333333333336,
+  "type": "splat",
+  "size": 22,
+  "word": "drone"
+ },
+ {
+  "t": 338.76,
+  "type": "gather"
+ },
+ {
+  "t": 339.11,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 339.16,
+  "type": "scroll",
+  "dur": 0.95
+ },
+ {
+  "t": 339.635,
+  "type": "pen",
+  "dur": 1,
+  "art": "deminer-lane"
+ },
+ {
+  "t": 341.4,
+  "type": "splat",
+  "size": 26,
+  "word": "mines"
+ },
+ {
+  "t": 346.4,
+  "type": "gather"
+ },
+ {
+  "t": 346.75,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 346.8,
+  "type": "scroll",
+  "dur": 1.01
+ },
+ {
+  "t": 347.305,
+  "type": "pen",
+  "dur": 1,
+  "art": "stopped-vehicle"
+ },
+ {
+  "t": 351.53333333333336,
+  "type": "splat",
+  "size": 30,
+  "word": "fields"
+ },
+ {
+  "t": 353.82,
+  "type": "gather"
+ },
+ {
+  "t": 354.17,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 354.22,
+  "type": "scroll",
+  "dur": 0.99
+ },
+ {
+  "t": 354.715,
+  "type": "pen",
+  "dur": 1,
+  "art": "ukraine-map"
+ },
+ {
+  "t": 356.96666666666664,
+  "type": "splat",
+  "size": 30,
+  "word": "Robotyne"
+ },
+ {
+  "t": 363,
+  "type": "gather"
+ },
+ {
+  "t": 363.35,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 363.4,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 363.975,
+  "type": "pen",
+  "dur": 1,
+  "art": "drones"
+ },
+ {
+  "t": 367.5,
+  "type": "splat",
+  "size": 34,
+  "word": "spot"
+ },
+ {
+  "t": 368.709,
+  "type": "gather"
+ },
+ {
+  "t": 369.029,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 369.6666666666667,
+  "type": "splat",
+  "size": 40,
+  "word": "drop"
+ },
+ {
+  "t": 370.167,
+  "type": "gather"
+ },
+ {
+  "t": 370.517,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 370.56,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 371.135,
+  "type": "pen",
+  "dur": 1,
+  "art": "ukraine-map"
+ },
+ {
+  "t": 372.3,
+  "type": "splat",
+  "size": 40,
+  "word": "area"
+ },
+ {
+  "t": 381.4,
+  "type": "pen",
+  "dur": 1.007,
+  "art": "letters:$28 billion"
+ },
+ {
+  "t": 382.6,
+  "type": "drain",
+  "dur": 1.04
+ },
+ {
+  "t": 383.64,
+  "type": "gather"
+ },
+ {
+  "t": 383.79,
+  "type": "lift",
+  "mode": "drip"
+ },
+ {
+  "t": 383.79,
+  "type": "scroll",
+  "dur": 1.12
+ },
+ {
+  "t": 384.35,
+  "type": "pen",
+  "dur": 1,
+  "art": "europe-map"
+ },
+ {
+  "t": 386.1333333333333,
+  "type": "splat",
+  "size": 28,
+  "word": "border"
+ },
+ {
+  "t": 387.02,
+  "type": "gather"
+ },
+ {
+  "t": 387.37,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 387.42,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 387.87,
+  "type": "pen",
+  "dur": 0.35,
+  "art": "defence-belt"
+ },
+ {
+  "t": 388.23333333333335,
+  "type": "splat",
+  "size": 30,
+  "word": "Anti-tank"
+ },
+ {
+  "t": 394.113,
+  "type": "gather"
+ },
+ {
+  "t": 394.433,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 394.8333333333333,
+  "type": "splat",
+  "size": 22,
+  "word": "between"
+ },
+ {
+  "t": 395.34,
+  "type": "gather"
+ },
+ {
+  "t": 395.66,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 396.1,
+  "type": "splat",
+  "size": 24,
+  "word": "Anti-personnel"
+ },
+ {
+  "t": 399.16,
+  "type": "gather"
+ },
+ {
+  "t": 399.51,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 399.56,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 400.01,
+  "type": "pen",
+  "dur": 0.437,
+  "art": "world-map"
+ },
+ {
+  "t": 400.56666666666666,
+  "type": "splat",
+  "size": 26,
+  "word": "States"
+ },
+ {
+  "t": 401.1,
+  "type": "slide",
+  "dur": 0.8
+ },
+ {
+  "t": 403.28,
+  "type": "pen",
+  "dur": 0.739,
+  "art": "letters:2024"
+ },
+ {
+  "t": 407.06,
+  "type": "gather"
+ },
+ {
+  "t": 407.41,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 407.46,
+  "type": "scroll",
+  "dur": 1.03
+ },
+ {
+  "t": 407.975,
+  "type": "pen",
+  "dur": 1,
+  "art": "europe-map"
+ },
+ {
+  "t": 408.78,
+  "type": "pen",
+  "dur": 0.818,
+  "art": "letters:2025"
+ },
+ {
+  "t": 410.3333333333333,
+  "type": "splat",
+  "size": 28,
+  "word": "Poland"
+ },
+ {
+  "t": 410.417,
+  "type": "gather"
+ },
+ {
+  "t": 410.567,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 410.8666666666667,
+  "type": "splat",
+  "size": 22,
+  "word": "Baltic"
+ },
+ {
+  "t": 412.875,
+  "type": "gather"
+ },
+ {
+  "t": 413.195,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 413.6,
+  "type": "splat",
+  "size": 30,
+  "word": "Finland"
+ },
+ {
+  "t": 418.1,
+  "type": "gather"
+ },
+ {
+  "t": 418.45,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 418.5,
+  "type": "scroll",
+  "dur": 0.95
+ },
+ {
+  "t": 418.975,
+  "type": "pen",
+  "dur": 1,
+  "art": "treaty-page"
+ },
+ {
+  "t": 421.53333333333336,
+  "type": "splat",
+  "size": 34,
+  "word": "warned"
+ },
+ {
+  "t": 427.14,
+  "type": "pen",
+  "dur": 0.783,
+  "art": "letters:2026"
+ },
+ {
+  "t": 428.04,
+  "type": "gather"
+ },
+ {
+  "t": 428.39,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 428.44,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 429.015,
+  "type": "pen",
+  "dur": 0.998,
+  "art": "bunker-crates"
+ },
+ {
+  "t": 430.1333333333333,
+  "type": "splat",
+  "size": 30,
+  "word": "mines"
+ },
+ {
+  "t": 432.86,
+  "type": "pen",
+  "dur": 0.817,
+  "art": "letters:2028"
+ },
+ {
+  "t": 437.712,
+  "type": "gather"
+ },
+ {
+  "t": 438,
+  "type": "pen",
+  "dur": 0.681,
+  "art": "letters:600"
+ },
+ {
+  "t": 438.032,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 438.53333333333336,
+  "type": "splat",
+  "size": 26,
+  "word": "bunkers"
+ },
+ {
+  "t": 441.246,
+  "type": "gather"
+ },
+ {
+  "t": 441.566,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 442.06666666666666,
+  "type": "splat",
+  "size": 30,
+  "word": "mines"
+ },
+ {
+  "t": 452.64,
+  "type": "gather"
+ },
+ {
+  "t": 452.99,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 453.04,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 453.615,
+  "type": "pen",
+  "dur": 1,
+  "art": "trench-1914"
+ },
+ {
+  "t": 454.96666666666664,
+  "type": "splat",
+  "size": 28,
+  "word": "winning"
+ },
+ {
+  "t": 455.36,
+  "type": "pen",
+  "dur": 0.64,
+  "art": "letters:1915"
+ },
+ {
+  "t": 457.4,
+  "type": "gather"
+ },
+ {
+  "t": 457.75,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 457.8,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 458.375,
+  "type": "pen",
+  "dur": 1,
+  "art": "army-records"
+ },
+ {
+  "t": 462.3,
+  "type": "splat",
+  "size": 26,
+  "word": "argues"
+ },
+ {
+  "t": 464.02,
+  "type": "gather"
+ },
+ {
+  "t": 464.37,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 464.42,
+  "type": "scroll",
+  "dur": 0.93
+ },
+ {
+  "t": 464.885,
+  "type": "pen",
+  "dur": 0.928,
+  "art": "drones"
+ },
+ {
+  "t": 465.93333333333334,
+  "type": "splat",
+  "size": 40,
+  "word": "everything"
+ },
+ {
+  "t": 471.2,
+  "type": "gather"
+ },
+ {
+  "t": 471.55,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 471.6,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 472.175,
+  "type": "pen",
+  "dur": 1,
+  "art": "stopped-vehicle"
+ },
+ {
+  "t": 476.1333333333333,
+  "type": "splat",
+  "size": 28,
+  "word": "columns"
+ },
+ {
+  "t": 477.45,
+  "type": "gather"
+ },
+ {
+  "t": 477.77,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 478.26666666666665,
+  "type": "splat",
+  "size": 26,
+  "word": "groups"
+ },
+ {
+  "t": 481.593,
+  "type": "gather"
+ },
+ {
+  "t": 481.913,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 482.6333333333333,
+  "type": "splat",
+  "size": 24,
+  "word": "drones"
+ },
+ {
+  "t": 483.133,
+  "type": "gather"
+ },
+ {
+  "t": 483.433,
+  "type": "scroll",
+  "dur": 0.8
+ },
+ {
+  "t": 483.483,
+  "type": "lift",
+  "mode": "ride"
+ },
+ {
+  "t": 483.833,
+  "type": "pen",
+  "dur": 0.914,
+  "art": "soil-section"
+ },
+ {
+  "t": 484.8666666666667,
+  "type": "splat",
+  "size": 28,
+  "word": "five"
+ },
+ {
+  "t": 487.014,
+  "type": "gather"
+ },
+ {
+  "t": 487.334,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 487.9,
+  "type": "splat",
+  "size": 28,
+  "word": "century"
+ },
+ {
+  "t": 489.147,
+  "type": "gather"
+ },
+ {
+  "t": 489.467,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 490.03333333333336,
+  "type": "splat",
+  "size": 32,
+  "word": "one"
+ },
+ {
+  "t": 491.36,
+  "type": "gather"
+ },
+ {
+  "t": 491.71,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 491.76,
+  "type": "scroll",
+  "dur": 0.9
+ },
+ {
+  "t": 492.21,
+  "type": "pen",
+  "dur": 1,
+  "art": "bunker-crates"
+ },
+ {
+  "t": 496.93333333333334,
+  "type": "splat",
+  "size": 32,
+  "word": "mines"
+ },
+ {
+  "t": 502.933,
+  "type": "brand-splat",
+  "gain": 1
+ }
+]
