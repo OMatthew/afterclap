@@ -84,7 +84,7 @@
       "line": "39 years in the ground; British; five more still down there",
       "art": [
         {
-          "id": "soil-section",
+          "id": "soil-section-v2",
           "desc": "Cross-section: farmland, a pylon and a farmhouse on top; five charges deep in the clay below"
         }
       ],
@@ -198,7 +198,7 @@
       "line": "Why want them back? As old as the war that buried those charges",
       "art": [
         {
-          "id": "soil-section",
+          "id": "soil-section-v2",
           "desc": "Cross-section: farmland, a pylon and a farmhouse on top; five charges deep in the clay below"
         }
       ],
@@ -360,7 +360,7 @@
       "line": "The ridge south of Ypres, two years in German hands",
       "art": [
         {
-          "id": "ridge-long",
+          "id": "ridge-long-v2",
           "desc": "A long low ridge with a ruined village on top; trench lines below"
         }
       ],
@@ -387,7 +387,7 @@
       "line": "The British dug underneath; 3:10, 7 June 1917, nineteen mines",
       "art": [
         {
-          "id": "ridge-tunnels",
+          "id": "ridge-tunnels-v2",
           "desc": "The ridge in cross-section: long tunnels running in under it, each ending in a charge"
         }
       ],
@@ -418,7 +418,7 @@
       "line": "A million pounds within thirty seconds",
       "art": [
         {
-          "id": "ridge-blast",
+          "id": "ridge-blast-v2",
           "desc": "The ridge erupting at night: tall plumes of earth along its length"
         }
       ],
@@ -460,7 +460,7 @@
       "line": "The ridge in British hands by the end of the day",
       "art": [
         {
-          "id": "ridge-long",
+          "id": "ridge-long-v2",
           "desc": "A long low ridge with a ruined village on top; trench lines below"
         }
       ],
@@ -543,7 +543,7 @@
       "line": "Lightning set one off in 1955; five left, seventy tons",
       "art": [
         {
-          "id": "soil-section",
+          "id": "soil-section-v2",
           "desc": "Cross-section: farmland, a pylon and a farmhouse on top; five charges deep in the clay below"
         }
       ],
@@ -589,7 +589,7 @@
       "line": "One farm rebuilt right on top of one",
       "art": [
         {
-          "id": "soil-section",
+          "id": "soil-section-v2",
           "desc": "Cross-section: farmland, a pylon and a farmhouse on top; five charges deep in the clay below"
         }
       ],
@@ -1292,25 +1292,32 @@
       "line": "Attackers changed: small groups slipping between the drones",
       "art": [
         {
-          "id": "stopped-vehicle",
-          "desc": "A mine-clearing vehicle with rollers at the edge of a field of mines; a drone above"
+          "id": "gap-soldiers",
+          "desc": "Two drones with view cones over a field edge (walkers erased; added as gs-walker)"
+        },
+        {
+          "id": "gs-walker",
+          "desc": "One small walking soldier with a pack, hand-stroked (walker.py)"
+        },
+        {
+          "id": "gs-walker2",
+          "desc": "One small walking soldier with a pack, hand-stroked (walker.py)"
+        },
+        {
+          "id": "gs-walker3",
+          "desc": "One small walking soldier with a pack, hand-stroked (walker.py)"
         }
       ],
       "paint": [
         {
-          "on": "a mine",
-          "word": "columns",
-          "t": 476.12
+          "on": "a view cone",
+          "word": "changed",
+          "t": 474.36
         },
         {
-          "on": "another mine",
-          "word": "groups",
-          "t": 478.28
-        },
-        {
-          "on": "the drone",
-          "word": "drones",
-          "t": 482.62
+          "on": "the other view cone",
+          "word": "gaps",
+          "t": 481.56
         }
       ]
     },
@@ -1323,7 +1330,7 @@
       "line": "Five charges still under Messines, one under a farmhouse",
       "art": [
         {
-          "id": "soil-section",
+          "id": "soil-section-v2",
           "desc": "Cross-section: farmland, a pylon and a farmhouse on top; five charges deep in the clay below"
         }
       ],

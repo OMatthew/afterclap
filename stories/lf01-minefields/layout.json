@@ -180,20 +180,20 @@
    "id": 4,
    "art": [
     {
-     "id": "soil-section",
+     "id": "soil-section-v2",
      "x": 960,
      "y": 540,
-     "w": 1539
+     "w": 1700
     }
    ],
    "paint": [
     {
      "word": "explosive",
      "t": 22.36,
-     "art": "soil-section",
+     "art": "soil-section-v2",
      "at": [
-      0.6637,
-      0.8649
+      0.1742,
+      0.4239
      ],
      "R": 30,
      "enter": "right",
@@ -206,10 +206,10 @@
     {
      "word": "charges",
      "t": 30,
-     "art": "soil-section",
+     "art": "soil-section-v2",
      "at": [
-      0.8353,
-      0.8649
+      0.5953,
+      0.6172
      ],
      "R": 30,
      "swell": {
@@ -430,20 +430,20 @@
    "id": 8,
    "art": [
     {
-     "id": "soil-section",
-     "x": 243,
-     "y": 419,
-     "w": 2034
+     "id": "soil-section-v2",
+     "x": 745,
+     "y": 570,
+     "w": 3300
     }
    ],
    "paint": [
     {
      "word": "back",
      "t": 69.06,
-     "art": "soil-section",
+     "art": "soil-section-v2",
      "at": [
-      0.8353,
-      0.8649
+      0.5953,
+      0.6172
      ],
      "R": 34,
      "swell": {
@@ -715,7 +715,7 @@
    "id": 15,
    "art": [
     {
-     "id": "ridge-long",
+     "id": "ridge-long-v2",
      "x": 960,
      "y": 540,
      "w": 1700
@@ -725,10 +725,10 @@
     {
      "word": "ridge",
      "t": 127.22,
-     "art": "ridge-long",
+     "art": "ridge-long-v2",
      "at": [
-      0.458,
-      0.3525
+      0.5793,
+      0.297
      ],
      "R": 28,
      "splat": {
@@ -740,10 +740,10 @@
     {
      "word": "lines",
      "t": 129.06,
-     "art": "ridge-long",
+     "art": "ridge-long-v2",
      "at": [
-      0.5339,
-      0.7625
+      0.3772,
+      0.5798
      ],
      "R": 26,
      "splat": {
@@ -759,7 +759,7 @@
    "id": 16,
    "art": [
     {
-     "id": "ridge-tunnels",
+     "id": "ridge-tunnels-v2",
      "x": 960,
      "y": 540,
      "w": 1700,
@@ -767,10 +767,10 @@
       {
        "at": 135.08,
        "box": [
-        0.0711,
-        0.4118,
-        0.7611,
-        0.958
+        0.0586,
+        0.3144,
+        0.7646,
+        0.9939
        ]
       }
      ]
@@ -780,10 +780,10 @@
     {
      "word": "morning",
      "t": 137.66,
-     "art": "ridge-tunnels",
+     "art": "ridge-tunnels-v2",
      "at": [
-      0.5913,
-      0.4958
+      0.5659,
+      0.6045
      ],
      "R": 24,
      "splat": {
@@ -795,10 +795,10 @@
     {
      "word": "June",
      "t": 139.08,
-     "art": "ridge-tunnels",
+     "art": "ridge-tunnels-v2",
      "at": [
-      0.6656,
-      0.5924
+      0.6653,
+      0.6795
      ],
      "R": 24,
      "splat": {
@@ -810,10 +810,10 @@
     {
      "word": "nineteen",
      "t": 141.7,
-     "art": "ridge-tunnels",
+     "art": "ridge-tunnels-v2",
      "at": [
-      0.7261,
-      0.7101
+      0.749,
+      0.7302
      ],
      "R": 26,
      "swell": {
@@ -848,7 +848,7 @@
    "id": 17,
    "art": [
     {
-     "id": "ridge-blast",
+     "id": "ridge-blast-v2",
      "x": 960,
      "y": 540,
      "w": 1700
@@ -858,10 +858,10 @@
     {
      "word": "explosives",
      "t": 146.42,
-     "art": "ridge-blast",
+     "art": "ridge-blast-v2",
      "at": [
-      0.5517,
-      0.3776
+      0.4841,
+      0.2921
      ],
      "R": 44,
      "swell": {
@@ -920,7 +920,7 @@
    "id": 19,
    "art": [
     {
-     "id": "ridge-long",
+     "id": "ridge-long-v2",
      "x": 960,
      "y": 540,
      "w": 1700
@@ -930,10 +930,10 @@
     {
      "word": "hands",
      "t": 157.18,
-     "art": "ridge-long",
+     "art": "ridge-long-v2",
      "at": [
-      0.458,
-      0.3525
+      0.5793,
+      0.297
      ],
      "R": 28,
      "splat": {
@@ -1073,20 +1073,20 @@
    "id": 22,
    "art": [
     {
-     "id": "soil-section",
+     "id": "soil-section-v2",
      "x": 960,
      "y": 540,
-     "w": 1539
+     "w": 1700
     }
    ],
    "paint": [
     {
      "word": "Lightning",
      "t": 177.64,
-     "art": "soil-section",
+     "art": "soil-section-v2",
      "at": [
-      0.6049,
-      0.1246
+      0.8202,
+      0.0686
      ],
      "R": 24,
      "splat": {
@@ -1098,10 +1098,10 @@
     {
      "word": "five",
      "t": 181.48,
-     "art": "soil-section",
+     "art": "soil-section-v2",
      "at": [
-      0.1294,
-      0.8649
+      0.3266,
+      0.6172
      ],
      "R": 26,
      "splat": {
@@ -1113,10 +1113,10 @@
     {
      "word": "seventy",
      "t": 183.42,
-     "art": "soil-section",
+     "art": "soil-section-v2",
      "at": [
-      0.2961,
-      0.8649
+      0.4636,
+      0.6172
      ],
      "R": 26,
      "splat": {
@@ -1128,10 +1128,10 @@
     {
      "word": "believed",
      "t": 186.14,
-     "art": "soil-section",
+     "art": "soil-section-v2",
      "at": [
-      0.4824,
-      0.8649
+      0.7323,
+      0.6172
      ],
      "R": 26,
      "splat": {
@@ -1143,10 +1143,10 @@
     {
      "word": "fields",
      "t": 187.7,
-     "art": "soil-section",
+     "art": "soil-section-v2",
      "at": [
-      0.6637,
-      0.8649
+      0.8667,
+      0.6172
      ],
      "R": 26,
      "splat": {
@@ -1158,10 +1158,10 @@
     {
      "word": "Messines",
      "t": 189.1,
-     "art": "soil-section",
+     "art": "soil-section-v2",
      "at": [
-      0.8353,
-      0.8649
+      0.5953,
+      0.6172
      ],
      "R": 30,
      "swell": {
@@ -1189,20 +1189,20 @@
    "id": 23,
    "art": [
     {
-     "id": "soil-section",
-     "x": 243,
-     "y": 419,
-     "w": 2034
+     "id": "soil-section-v2",
+     "x": 745,
+     "y": 570,
+     "w": 3300
     }
    ],
    "paint": [
     {
      "word": "rebuilt",
      "t": 196.28,
-     "art": "soil-section",
+     "art": "soil-section-v2",
      "at": [
-      0.8353,
-      0.8649
+      0.5953,
+      0.6172
      ],
      "R": 34,
      "swell": {
@@ -2688,22 +2688,64 @@
    "id": 51,
    "art": [
     {
-     "id": "stopped-vehicle",
+     "id": "gap-soldiers",
      "x": 960,
      "y": 540,
      "w": 1700
+    },
+    {
+     "id": "gs-walker",
+     "x": 890,
+     "y": 765,
+     "w": 74,
+     "nudge": [
+      {
+       "at": 474.36,
+       "dur": 9,
+       "dx": 70,
+       "stay": true
+      }
+     ]
+    },
+    {
+     "id": "gs-walker2",
+     "x": 1005,
+     "y": 795,
+     "w": 78,
+     "nudge": [
+      {
+       "at": 474.36,
+       "dur": 9,
+       "dx": 70,
+       "stay": true
+      }
+     ]
+    },
+    {
+     "id": "gs-walker3",
+     "x": 1115,
+     "y": 770,
+     "w": 74,
+     "nudge": [
+      {
+       "at": 474.36,
+       "dur": 9,
+       "dx": 70,
+       "stay": true
+      }
+     ]
     }
    ],
    "paint": [
     {
-     "word": "columns",
-     "t": 476.12,
-     "art": "stopped-vehicle",
+     "word": "changed",
+     "t": 474.36,
+     "art": "gap-soldiers",
      "at": [
-      0.7015,
-      0.8269
+      0.172,
+      0.5972
      ],
-     "R": 28,
+     "R": 30,
      "splat": {
       "nSpk": 0,
       "nSat": 0,
@@ -2711,29 +2753,14 @@
      }
     },
     {
-     "word": "groups",
-     "t": 478.28,
-     "art": "stopped-vehicle",
+     "word": "gaps",
+     "t": 481.56,
+     "art": "gap-soldiers",
      "at": [
-      0.9221,
-      0.8776
+      0.8158,
+      0.5972
      ],
-     "R": 26,
-     "splat": {
-      "nSpk": 0,
-      "nSat": 0,
-      "drip": 0
-     }
-    },
-    {
-     "word": "drones",
-     "t": 482.62,
-     "art": "stopped-vehicle",
-     "at": [
-      0.4092,
-      0.0269
-     ],
-     "R": 24,
+     "R": 30,
      "splat": {
       "nSpk": 0,
       "nSat": 0,
@@ -2746,20 +2773,20 @@
    "id": 52,
    "art": [
     {
-     "id": "soil-section",
+     "id": "soil-section-v2",
      "x": 960,
      "y": 540,
-     "w": 1539
+     "w": 1700
     }
    ],
    "paint": [
     {
      "word": "five",
      "t": 484.88,
-     "art": "soil-section",
+     "art": "soil-section-v2",
      "at": [
-      0.1294,
-      0.8649
+      0.3266,
+      0.6172
      ],
      "R": 28,
      "splat": {
@@ -2771,10 +2798,10 @@
     {
      "word": "century",
      "t": 487.9,
-     "art": "soil-section",
+     "art": "soil-section-v2",
      "at": [
-      0.4824,
-      0.8649
+      0.7323,
+      0.6172
      ],
      "R": 28,
      "splat": {
@@ -2786,10 +2813,10 @@
     {
      "word": "one",
      "t": 490.02,
-     "art": "soil-section",
+     "art": "soil-section-v2",
      "at": [
-      0.8353,
-      0.8649
+      0.5953,
+      0.6172
      ],
      "R": 32,
      "splat": {

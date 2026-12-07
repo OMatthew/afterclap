@@ -181,6 +181,39 @@ PAINT = {
     (52, 'mines'): ('bunker-crates', [690, 350], 32, ex(swell=('storage', 1, 1.3))),
 }
 
+# v2 art (2026-12-07): bold redraws traced at 2x, so these spots are in 2048-px source coords.
+# soil-section-v2: crater (the 1955 charge) at the left, five chambers c1-c5; the farmhouse sits over c3.
+SS, RT, RL, RB = 'soil-section-v2', 'ridge-tunnels-v2', 'ridge-long-v2', 'ridge-blast-v2'
+C1, C2, C3, C4, C5 = [695, 700], [960, 700], [1215, 700], [1480, 700], [1740, 700]
+PAINT.update({
+    (4, 'explosive'): (SS, [400, 545], 30, ex(enter='right')),
+    (4, 'charges'): (SS, C3, 30, ex(swell=('there', 1, 1.25))),
+    (8, 'back'): (SS, C3, 34, ex(swell=('buried', 1, 1.4))),
+    (15, 'ridge'): (RL, [1180, 420], 28, ex()),
+    (15, 'lines'): (RL, [790, 560], 26, ex()),
+    (16, 'morning'): (RT, [1150, 568], 24, ex()),
+    (16, 'June'): (RT, [1340, 605], 24, ex()),
+    (16, 'nineteen'): (RT, [1500, 630], 26, ex(swell=('ridge', 1, 1.4))),
+    (17, 'explosives'): (RB, [1000, 260], 44, ex(swell=('thirty', 1, 1.3), exit='left')),
+    (19, 'hands'): (RL, [1180, 420], 28, ex()),
+    (22, 'Lightning'): (SS, [1650, 260], 24, ex()),
+    (22, 'five'): (SS, C1, 26, ex()),
+    (22, 'seventy'): (SS, C2, 26, ex()),
+    (22, 'believed'): (SS, C4, 26, ex()),
+    (22, 'fields'): (SS, C5, 26, ex()),
+    (22, 'Messines'): (SS, C3, 30, ex(swell=('state', 1, 1.3))),
+    (23, 'rebuilt'): (SS, C3, 34, ex(swell=('top', 1, 1.35), exit='right')),
+    (51, 'five'): (SS, C1, 28, ex()),
+    (51, 'century'): (SS, C4, 28, ex()),
+    (51, 'one'): (SS, C3, 32, ex()),
+    # gap-soldiers: paint on the two view cones, never on the walkers
+    ('50c', 'changed'): ('gap-soldiers', [420, 600], 30, ex()),
+    ('50c', 'gaps'): ('gap-soldiers', [1640, 600], 30, ex()),
+})
+ART[8] = ART[23] = [(SS, 745, 570, 3300)]   # zoomed onto the farmhouse and its charge (c3)
+# walkers in the gap between the cones (frame px; drawing at default fit, scale 0.944)
+ART['50c'] = [fit('gap-soldiers'), ('gs-walker', 890, 765, 74), ('gs-walker2', 1005, 795, 78), ('gs-walker3', 1115, 770, 74)]
+
 # hand-written numbers (scene.letters): (text, word, ~time, x, y, size), scene px
 LET = {
     1: [('1955', '1955', 4.1, 1700, 480, 150)],
@@ -212,7 +245,7 @@ LET = {
 LATE = {
     1: [('storm-field', (598, 95, 690, 262), 'lightning', 5.8)],
     14: [('tunnel-listeners', (25, 325, 165, 452), 'packed', 112.8), ('tunnel-listeners', (755, 195, 995, 470), 'Sometimes', 118.9)],
-    16: [('ridge-tunnels', (95, 325, 745, 455), 'dug', 135.1)],
+    16: [('ridge-tunnels-v2', (180, 425, 1530, 760), 'dug', 135.1)],
     26: [('building-site', (622, 318, 940, 505), 'still', 216.2)],
     30: [('ten-figures', (492, 220, 960, 470), 'people', 265.4)],
 }
@@ -224,6 +257,9 @@ for sc in shots['scenes']:
     # a redrawn (-v2) or new drawing replaces the planned one: default placement, paint spots from V2_AT (centre until set)
     spec_art = ART[sid] if all(a in ids for a, *_ in ART[sid]) else [fit(i) for i in ids]
     art = [{'id': a, 'x': x, 'y': y, 'w': w} for a, x, y, w in spec_art]
+    if sid == '50c':   # the walkers slip slowly right, through the gap between the cones
+        for a in art:
+            if a['id'].startswith('gs-walker'): a['nudge'] = [{'at': wt('changed', 474.4), 'dur': 9.0, 'dx': 70, 'stay': True}]
     for aid, bx, wd, ap in LATE.get(sid, []):
         A_ = next(a for a in art if a['id'] == aid)
         A_.setdefault('late', []).append({'at': wt(wd, ap), 'box': box(aid, *bx)})

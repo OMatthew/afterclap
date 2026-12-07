@@ -120,7 +120,7 @@
   "t": 21.83,
   "type": "pen",
   "dur": 0.417,
-  "art": "soil-section"
+  "art": "soil-section-v2"
  },
  {
   "t": 22.366666666666667,
@@ -135,11 +135,11 @@
   "art": "letters:39"
  },
  {
-  "t": 29.23,
+  "t": 29.036,
   "type": "gather"
  },
  {
-  "t": 29.55,
+  "t": 29.356,
   "type": "lift",
   "mode": "hop"
  },
@@ -332,7 +332,7 @@
   "t": 66.885,
   "type": "pen",
   "dur": 1,
-  "art": "soil-section"
+  "art": "soil-section-v2"
  },
  {
   "t": 69.06666666666666,
@@ -573,7 +573,7 @@
   "t": 123.955,
   "type": "pen",
   "dur": 1,
-  "art": "ridge-long"
+  "art": "ridge-long-v2"
  },
  {
   "t": 127.23333333333333,
@@ -582,11 +582,11 @@
   "word": "ridge"
  },
  {
-  "t": 128.313,
+  "t": 128.255,
   "type": "gather"
  },
  {
-  "t": 128.633,
+  "t": 128.575,
   "type": "lift",
   "mode": "hop"
  },
@@ -613,14 +613,14 @@
  {
   "t": 133.905,
   "type": "pen",
-  "dur": 0.572,
-  "art": "ridge-tunnels"
+  "dur": 1,
+  "art": "ridge-tunnels-v2"
  },
  {
   "t": 135.08,
   "type": "pen",
   "dur": 1,
-  "art": "ridge-tunnels+late0"
+  "art": "ridge-tunnels-v2+late0"
  },
  {
   "t": 136.82,
@@ -635,11 +635,11 @@
   "word": "morning"
  },
  {
-  "t": 138.347,
+  "t": 138.335,
   "type": "gather"
  },
  {
-  "t": 138.667,
+  "t": 138.655,
   "type": "lift",
   "mode": "hop"
  },
@@ -688,7 +688,7 @@
   "t": 144.345,
   "type": "pen",
   "dur": 1,
-  "art": "ridge-blast"
+  "art": "ridge-blast-v2"
  },
  {
   "t": 145.22,
@@ -746,7 +746,7 @@
   "t": 155.815,
   "type": "pen",
   "dur": 1,
-  "art": "ridge-long"
+  "art": "ridge-long-v2"
  },
  {
   "t": 157.16666666666666,
@@ -896,7 +896,7 @@
   "t": 177.667,
   "type": "pen",
   "dur": 0.35,
-  "art": "soil-section"
+  "art": "soil-section-v2"
  },
  {
   "t": 180.427,
@@ -914,11 +914,11 @@
   "word": "five"
  },
  {
-  "t": 182.666,
+  "t": 182.676,
   "type": "gather"
  },
  {
-  "t": 182.986,
+  "t": 182.996,
   "type": "lift",
   "mode": "hop"
  },
@@ -935,11 +935,11 @@
   "word": "seventy"
  },
  {
-  "t": 185.354,
+  "t": 185.283,
   "type": "gather"
  },
  {
-  "t": 185.674,
+  "t": 185.603,
   "type": "lift",
   "mode": "hop"
  },
@@ -950,11 +950,11 @@
   "word": "believed"
  },
  {
-  "t": 186.924,
+  "t": 186.945,
   "type": "gather"
  },
  {
-  "t": 187.244,
+  "t": 187.265,
   "type": "lift",
   "mode": "hop"
  },
@@ -965,11 +965,11 @@
   "word": "fields"
  },
  {
-  "t": 188.33,
+  "t": 188.248,
   "type": "gather"
  },
  {
-  "t": 188.65,
+  "t": 188.568,
   "type": "lift",
   "mode": "hop"
  },
@@ -997,7 +997,7 @@
   "t": 194.45,
   "type": "pen",
   "dur": 1,
-  "art": "soil-section"
+  "art": "soil-section-v2"
  },
  {
   "t": 196.26666666666668,
@@ -2167,63 +2167,66 @@
   "t": 472.175,
   "type": "pen",
   "dur": 1,
-  "art": "stopped-vehicle"
+  "art": "gap-soldiers"
  },
  {
-  "t": 476.1333333333333,
-  "type": "splat",
-  "size": 28,
-  "word": "columns"
- },
- {
-  "t": 477.45,
-  "type": "gather"
- },
- {
-  "t": 477.77,
-  "type": "lift",
-  "mode": "hop"
- },
- {
-  "t": 478.26666666666665,
-  "type": "splat",
-  "size": 26,
-  "word": "groups"
- },
- {
-  "t": 481.593,
-  "type": "gather"
- },
- {
-  "t": 481.913,
-  "type": "lift",
-  "mode": "hop"
- },
- {
-  "t": 482.6333333333333,
-  "type": "splat",
-  "size": 24,
-  "word": "drones"
- },
- {
-  "t": 483.133,
-  "type": "gather"
- },
- {
-  "t": 483.433,
-  "type": "scroll",
-  "dur": 0.8
- },
- {
-  "t": 483.483,
-  "type": "lift",
-  "mode": "ride"
- },
- {
-  "t": 483.833,
+  "t": 472.375,
   "type": "pen",
-  "dur": 0.914,
-  "art": "soil-section"
+  "dur": 0.55,
+  "art": "gs-walker"
+ },
+ {
+  "t": 472.575,
+  "type": "pen",
+  "dur": 0.55,
+  "art": "gs-walker2"
+ },
+ {
+  "t": 472.775,
+  "type": "pen",
+  "dur": 0.55,
+  "art": "gs-walker3"
+ },
+ {
+  "t": 474.3666666666667,
+  "type": "splat",
+  "size": 30,
+  "word": "changed"
+ },
+ {
+  "t": 480.527,
+  "type": "gather"
+ },
+ {
+  "t": 480.847,
+  "type": "lift",
+  "mode": "hop"
+ },
+ {
+  "t": 481.56666666666666,
+  "type": "splat",
+  "size": 30,
+  "word": "gaps"
+ },
+ {
+  "t": 482.56,
+  "type": "gather"
+ },
+ {
+  "t": 482.91,
+  "type": "lift",
+  "mode": "toss"
+ },
+ {
+  "t": 482.96,
+  "type": "scroll",
+  "dur": 1.15
+ },
+ {
+  "t": 483.535,
+  "type": "pen",
+  "dur": 1,
+  "art": "soil-section-v2"
  },
  {
   "t": 484.8666666666667,
@@ -2232,11 +2235,11 @@
   "word": "five"
  },
  {
-  "t": 487.014,
+  "t": 486.953,
   "type": "gather"
  },
  {
-  "t": 487.334,
+  "t": 487.273,
   "type": "lift",
   "mode": "hop"
  },
@@ -2247,11 +2250,11 @@
   "word": "century"
  },
  {
-  "t": 489.147,
+  "t": 489.276,
   "type": "gather"
  },
  {
-  "t": 489.467,
+  "t": 489.596,
   "type": "lift",
   "mode": "hop"
  },

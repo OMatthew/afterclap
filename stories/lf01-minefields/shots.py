@@ -57,12 +57,13 @@ A = {
     'bunker-crates': 'A concrete bunker by a pine wood; a shed of stacked crates; wire',
     'three-views': 'Three small panels: a drone over a field / small groups slipping between trees / a book and notes',
 }
-USE_V2 = False   # the lead flips this when the redrawn art is traced
+USE_V2 = True   # flipped 2026-12-07: v2 art traced (2x upscale)
 V2 = {'ridge-long': 'ridge-long-v2', 'ridge-tunnels': 'ridge-tunnels-v2', 'ridge-blast': 'ridge-blast-v2', 'soil-section': 'soil-section-v2'}
 has = lambda i: os.path.exists(os.path.join(HERE, 'art', 'traced', i + '.json'))
 pick = lambda i: V2[i] if USE_V2 and i in V2 and has(V2[i]) else i
 for i, j in V2.items(): A[j] = A[i] + ' (bold redraw)'
-A['gap-soldiers'] = 'Three or four small soldiers passing between two drone view cones'
+A['gap-soldiers'] = 'Two drones with view cones over a field edge (walkers erased; added as gs-walker)'
+A['gs-walker'] = A['gs-walker2'] = A['gs-walker3'] = 'One small walking soldier with a pack, hand-stroked (walker.py)'
 art = lambda *ids: [{'id': pick(i), 'desc': A[i]} for i in ids]
 # B3: until gap-soldiers exists, the last 11 s of the 'is defense winning' beat sit on the stopped vehicle among mines
 GAP = 'gap-soldiers' if USE_V2 and has('gap-soldiers') else 'stopped-vehicle'
@@ -129,7 +130,7 @@ S = [
     ('So', 453.9, art('trench-1914'), [('the machine gun', 'winning', 455.0)], 'Is defense winning again?', 'Is defense winning again, as in 1915?'),
     ('Jack', 458.6, art('army-records'), [('the tunnel map', 'argues', 462.3)], None, 'Watling (RUSI): defense is winning, for now'),
     ('Drones', 465.0, art('drones'), [("the camera drone's lens (close)", 'everything', 465.9)], None, 'Drones that watch everything'),
-    ('Others', 472.4, art(GAP), GAP_PAINT, None, 'Attackers changed: small groups slipping between the drones'),
+    ('Others', 472.4, art(GAP, 'gs-walker', 'gs-walker2', 'gs-walker3') if GAP == 'gap-soldiers' else art(GAP), GAP_PAINT, None, 'Attackers changed: small groups slipping between the drones'),
     # Ending
     ('Near', 483.8, art('soil-section'), [('charge 1', 'five', 484.9), ('charge 3', 'century', 487.9), ('charge 5, under the farmhouse', 'one', 490.0)], 'Still in the ground', 'Five charges still under Messines, one under a farmhouse'),
     ('And', 492.2, art('bunker-crates'), [('the crates', 'mines', 496.9)], None, 'Five countries getting ready to stock new mines'),
