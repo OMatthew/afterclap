@@ -1,135 +1,151 @@
 1
-00:00:00,000 --> 00:00:01,950
-This exit's locked.
+00:00:00,100 --> 00:00:01,140
+How do you lock
 
 2
-00:00:02,030 --> 00:00:03,140
-So how can I open it
+00:00:01,140 --> 00:00:02,580
+a theatre door
 
 3
-00:00:03,140 --> 00:00:04,510
-with my elbow?
+00:00:02,580 --> 00:00:03,310
+without trapping
 
 4
-00:00:05,510 --> 00:00:06,980
-In 1883,
+00:00:03,310 --> 00:00:05,010
+a crowd inside?
 
 5
-00:00:06,980 --> 00:00:08,470
-children rushed downstairs
+00:00:05,570 --> 00:00:07,100
+In 1883,
 
 6
-00:00:08,470 --> 00:00:09,880
-to collect prizes at a show
+00:00:07,100 --> 00:00:08,510
+children rushed downstairs
 
 7
-00:00:09,880 --> 00:00:11,710
-in Sunderland, England.
+00:00:08,510 --> 00:00:09,940
+to collect prizes at a show
 
 8
-00:00:11,860 --> 00:00:12,680
-The door at the bottom
+00:00:09,940 --> 00:00:11,860
+in Sunderland, England.
 
 9
-00:00:12,680 --> 00:00:14,080
-was partly open,
+00:00:11,880 --> 00:00:12,750
+The door at the bottom
 
 10
-00:00:14,080 --> 00:00:14,740
-but someone had
+00:00:12,750 --> 00:00:14,040
+was partly open,
 
 11
-00:00:14,740 --> 00:00:16,570
-bolted it in that position.
+00:00:14,040 --> 00:00:14,770
+but someone had
 
 12
-00:00:16,640 --> 00:00:17,640
-There was room for one
+00:00:14,770 --> 00:00:16,530
+bolted it in that position.
 
 13
-00:00:17,640 --> 00:00:19,190
-child at a time.
+00:00:16,550 --> 00:00:17,590
+There was room for one
 
 14
-00:00:19,440 --> 00:00:20,860
-A hundred and eighty-three
+00:00:17,590 --> 00:00:19,100
+child at a time.
 
 15
-00:00:20,860 --> 00:00:21,750
-children died
+00:00:19,230 --> 00:00:20,480
+A hundred and eighty-three
 
 16
-00:00:21,750 --> 00:00:22,940
-in the crush.
+00:00:20,480 --> 00:00:21,370
+children died
 
 17
-00:00:23,920 --> 00:00:25,170
-Nine years later,
+00:00:21,370 --> 00:00:22,610
+in the crush.
 
 18
-00:00:25,170 --> 00:00:26,000
-an engineer called
+00:00:23,980 --> 00:00:25,170
+Nine years later,
 
 19
-00:00:26,000 --> 00:00:26,840
-Robert Briggs
+00:00:25,170 --> 00:00:26,040
+an engineer called
 
 20
-00:00:26,840 --> 00:00:28,040
-patented a new bolt
+00:00:26,040 --> 00:00:26,910
+Robert Briggs
 
 21
-00:00:28,040 --> 00:00:29,630
-for theatre doors.
+00:00:26,910 --> 00:00:28,040
+patented a new bolt
 
 22
-00:00:29,680 --> 00:00:30,740
-His daughter later wrote
+00:00:28,040 --> 00:00:29,410
+for theatre doors.
 
 23
-00:00:30,740 --> 00:00:32,180
-that the Sunderland disaster
+00:00:29,410 --> 00:00:30,540
+His daughter later wrote
 
 24
-00:00:32,180 --> 00:00:33,610
-gave him the idea.
+00:00:30,540 --> 00:00:31,900
+that the Sunderland disaster
 
 25
-00:00:34,050 --> 00:00:35,310
-On Briggs's door,
+00:00:31,900 --> 00:00:33,320
+gave him the idea.
 
 26
-00:00:35,310 --> 00:00:36,640
-one push against a rod
+00:00:33,410 --> 00:00:34,580
+On Briggs's door,
 
 27
-00:00:36,640 --> 00:00:37,710
-on the inside
+00:00:34,580 --> 00:00:35,790
+one push against a rod
 
 28
-00:00:37,710 --> 00:00:38,740
-drew back the bolts
+00:00:35,790 --> 00:00:36,680
+on the inside
 
 29
-00:00:38,740 --> 00:00:40,260
-at the top and bottom.
+00:00:36,680 --> 00:00:37,630
+drew back the bolts
 
 30
-00:00:40,420 --> 00:00:41,660
-Today's push bar
+00:00:37,630 --> 00:00:39,200
+at the top and bottom.
 
 31
-00:00:41,660 --> 00:00:42,260
-lets a theatre
+00:00:39,200 --> 00:00:40,200
+From the street,
 
 32
-00:00:42,260 --> 00:00:43,520
-lock people out
+00:00:40,200 --> 00:00:42,020
+this theatre door is locked.
 
 33
-00:00:43,520 --> 00:00:44,220
-without locking
+00:00:42,020 --> 00:00:42,850
+Inside,
 
 34
-00:00:44,220 --> 00:00:45,560
-the audience in.
+00:00:42,850 --> 00:00:44,430
+you don't have to find a handle.
+
+35
+00:00:44,430 --> 00:00:45,120
+Press anywhere
+
+36
+00:00:45,120 --> 00:00:46,030
+along the bar,
+
+37
+00:00:46,030 --> 00:00:47,200
+even with your elbow,
+
+38
+00:00:47,200 --> 00:00:48,670
+and the door opens.

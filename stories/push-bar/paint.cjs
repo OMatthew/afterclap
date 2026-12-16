@@ -20,14 +20,14 @@ const calm={nSat:0,nSpk:0,drip:0};
 const frames=Math.ceil((dur+0.45)*fps), duration=frames/fps;
 const specs=[
  // first token, art, center height, scale, word anchor and landing coordinates
- [1,'locked',850,1.036,[[1,223,353,22],[3,477,393,34]]],
+ [1,'locked',850,1.036,[[1,223,353,22],[4,477,393,34]]],
  [13,'prizes',764,1.02,[[20,400,340,44]]],
  [27,'stairs',768,1.01,[]],
  [35,'gap',782,1.037,[]],
  [61,'patent',756,1.03,[[72,516,380,24]]],
  [76,'letter',790,1.01,[[82,416,549,32]]],
  [88,'rod',769,1.016,[[95,304,415,30]]],
- [108,'locked',850,1.036,[[114,223,353,22],[118,477,393,34]]]
+ [108,'locked',850,1.036,[[115,223,353,22],[124,414,395,23]]]
 ];
 const scenes=specs.map(([first,id,y,scale,marks],i)=>{
  const last=(specs[i+1]?.[0]||tokens.length+1)-1;
@@ -35,20 +35,20 @@ const scenes=specs.map(([first,id,y,scale,marks],i)=>{
   y,scale,paint:marks.map(([n,x,y,r])=>({word:tokens[n-1],at:t(n),x,y,r}))};
 });
 // Preserve phrase breaks and the complete printed sentence across timed groups.
-const breaks=[3,9,12,14,17,23,26,31,34,37,42,47,51,55,57,60,63,66,68,72,75,79,83,87,90,95,98,102,107,110,113,116,118,121];
+const breaks=[4,7,9,12,14,17,23,26,31,34,37,42,47,51,55,57,60,63,66,68,72,75,79,83,87,90,95,98,102,107,110,115,116,123,125,128,132,136];
 const caps=breaks.map((b,i)=>{
  const a=(breaks[i-1]||0)+1;
- return {t0:Math.max(0,t(a)-.06),t1:Math.min(end(b)+.46,b===121?duration:t(b+1)-.06),text:tokens.slice(a-1,b).join(' ')};
+ return {t0:Math.max(0,t(a)-.06),t1:Math.min(end(b)+.46,b===tokens.length?duration:t(b+1)-.06),text:tokens.slice(a-1,b).join(' ')};
 });
 assert.strictEqual(caps.map(c=>c.text).join(' '),tokens.join(' '));
 function pose(sc,q,cover){
  const id=sc.id, base=tr[id];
  if(id!=='locked' && id!=='rod')return base;
  const door=id==='locked', goal=door?tr.opened:tr.released;
- const at=sc.first===1?1.21:t(119)-.02;
+ const at=sc.first===1?1.21:t(132)-.04;
  const a=cover?0:door?ease(q,at,at+.52):ease(q,t(99)-.10,t(102)-.02);
  const sleeve=59/87*ease(q,at-.48,at)+(28/87)*a;
- const attempt=cover?0:Math.sin(Math.PI*ease(q,sc.first===1?.09:t(114)-.03,sc.first===1?.65:t(116)+.18))*.065;
+ const attempt=cover?0:Math.sin(Math.PI*ease(q,sc.first===1?.09:t(113),sc.first===1?.65:end(115)))*.065;
  const strokes=base.strokes.map((s,i)=>{
    const u=door && i>=43 && i<56?sleeve:a;
    const g=goal.strokes[i];
@@ -83,11 +83,15 @@ function pigment(g,sc,q,cover){
  const appear=m.at-.42;
  if(q<appear)return;
  const focus=ease(q,appear,m.at);
- const lift=sc.last===121?1:1-ease(q,sc.end-.8,sc.end-.4);
+ const lift=sc.last===tokens.length?1:1-ease(q,sc.end-.8,sc.end-.4);
  let x=m.x,y=m.y-(1-focus)*215,r=m.r;
  if(n){
    const u=ease(q,n.at-.47,n.at+.025);
    x=lerp(x,n.x,u);y=lerp(y,n.y,u)-Math.sin(Math.PI*u)*76;r=lerp(r,n.r,u);
+ }
+ // Follow the active strip, staying clear of the fixed ends and the approaching sleeve.
+ if(sc.first===108 && q>=t(125)){
+   x+=146*ease(q,t(125),t(128)+.16); x-=72*ease(q,t(129),t(132)+.35);
  }
  if(sc.id==='rod'){const u=ease(q,t(99)-.1,t(102)-.02);x+=52*u;y-=38*u}
  dot(g,x,y,r,q-(n&&q>n.at?n.at:m.at)+.04,lift*(.68+.32*focus),sc.first);
@@ -134,16 +138,16 @@ async function painter(){
   g.drawImage(paper,0,0);
   if(cover){
    ink(g,{...scenes[0],y:1110,scale:1.02},0,true);
-   text(g,'Without',480,367,167,835,1.3);text(g,'a key?',480,544,167,835,1.3);
+   text(g,'A locked',480,367,167,835,1.3);text(g,'exit?',480,544,167,835,1.3);
    dot(g,104,176,24,1);return canvas;
   }
   for(const s of scenes){
     if(q<s.start-.36||q>=s.end+.36)continue;
     const into=s.first===1?1:ease(q,s.start-.35,s.start+.35);
-    const out=s.last===121?0:ease(q,s.end-.35,s.end+.35);
+    const out=s.last===tokens.length?0:ease(q,s.end-.35,s.end+.35);
     g.save();g.translate(0,1920*(1-into-out));ink(g,s,q);g.restore();
   }
-  if(q<4.6){g.save();g.globalAlpha=1-ease(q,4.05,4.6);text(g,'Locked?',520,298,153,865,1.2);g.restore()}
+  if(q<4.6){g.save();g.globalAlpha=1-ease(q,4.05,4.6);text(g,'A locked exit?',520,298,143,865,1.2);g.restore()}
   const c=caps.find(c=>c.t0<=q&&q<c.t1);
   if(c)text(g,c.text,491,1415,80,867,1.0);
   return canvas;
@@ -153,7 +157,7 @@ async function painter(){
 async function proof(dir){
  fs.mkdirSync(dir,{recursive:true});
  const frame=await painter();
- for(const q of ['cover',0,.6,1.15,1.82,3.55,6.6,9.24,12.75,15.48,19.8,22.3,27.99,31.5,35.8,36.9,38.1,38.84,40,42.36,43.91,44.33,44.83]){
+ for(const q of ['cover',0,.6,1.15,1.82,3.55,6.6,9.24,12.75,15.48,19.8,22.3,27.99,31.5,35.8,36.9,38.1,38.84,39.9,41.3,42.3,43.6,44.6,45.32,45.96,46.8,47.4,48.4]){
    const f=frame(q==='cover'?0:q,q==='cover');
    fs.writeFileSync(path.join(dir,q+'.jpg'),f.toBuffer('image/jpeg',92));
  }
