@@ -27,3 +27,13 @@
 ## Later decisions, 6:24–7:33 · Finland
 
 **5. Finnish Government, Decree 1210/2025, Helsinki, 11 December 2025.** Credit Statutes of Finland, Ministry of Justice, published 17 December 2025. [Original decree, p. 1, §1](https://www.finlex.fi/api/media/statute/897424/mainPdf/main.pdf?timestamp=2025-12-17T06%3A00%3A15.860Z) dates the domestic repeal to **10 January 2026**. The [Foreign Ministry](https://um.fi/press-releases/-/asset_publisher/ued5t2wDmr1C/content/ottawan-jalkavakimiinasopimuksen-irtisanominen-tulee-voimaan/35732) separately confirms that date for treaty withdrawal after notice on 10 July 2025. Use only the statutory line. [Finnish Copyright Act §9(1)(1) and §9(2)](https://www.finlex.fi/api/media/statute-foreign-language-translation/689238/mainPdf/main.pdf?timestamp=1961-07-07T22%3A00%3A00.000Z#page=3) excludes decrees while preserving rights in independent works embedded in them. Exclude site design, logos and press-page imagery.
+
+## Follow-up verification · Dec 15
+
+The initial access limitations above describe the first pass. Three candidates now have specific selections.
+
+- **Item 4 · ready for placement review.** The original WHCA file is on the Mac. The [listening report](archive-audio-2026-12-15.md) gives the exact passage, times, qualification and credit. Use this once. Omit item 3.
+- **Item 1 · source text checked.** The [official PDF](https://eli.gov.pl/api/acts/DU/2025/1514/text.pdf#page=2) has the operative date on the last line above the minister’s signature on page 2. I confirmed 20 February 2026 and the official-document exclusion in the linked Polish act, article 4(2). Frame the ministry’s own date line without the signature, national symbols or the preceding quotation. Use the date in English under the paper.
+- **Item 5 · source text checked.** Section 1 of the [official decree](https://www.finlex.fi/api/media/statute/897424/mainPdf/main.pdf?timestamp=2025-12-17T06%3A00%3A15.860Z) names Act 844/2025 and 10 January 2026. Section 2 repeats the date for the decree. Use the end of section 1, not the masthead. I verified the Finnish act, section 9, including its exception for independent works inside documents. The domestic decree proves its own effective date. Keep the separate foreign ministry confirmation for the international claim.
+
+Both printed sources still need original page captures, visual inspection at final scale and a placement check against the narration. Do not recreate government pages from a transcription. The photo remains on hold. These selections do not release the film.
