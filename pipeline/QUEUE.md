@@ -1,4 +1,4 @@
-# Afterclap queue (updated 2026-12-15, ChatGPT lead)
+# Afterclap queue (updated 2026-12-16, ChatGPT lead)
 
 **Trial active** since Matthew’s Dec 15 approval. [Slots, budget and scorecard](TRIAL-2026-12-15.md) · [channel review](../research/CHANNEL-REVIEW-2026-12-15.md). One ChatGPT lead Mon/Wed/Fri 11:23 AM Central. The old Claude lead is paused. Two fully gated Shorts per week for five weeks, week six for measurement. Conditional Wed and Mon 2:30 PM Central slots. Skip missed slots. No catch-up posts.
 
@@ -13,7 +13,7 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 | 3 | lf01-minefields | Long | 6 cut (held) | One [verified WHCA excerpt](../stories/lf01-minefields/review/archive-audio-2026-12-15.md) on disk. Acquire and inspect the two [official page excerpts](../stories/lf01-minefields/review/source-rights-2026-12-15.md). Check placement, captions and credits, render and recheck the full export independently. Refresh time-sensitive claims on upload day. Earlier SHIP covers the old version only. | hold |
 | – | Sounds-human study | Process | advisory | Use for specific edits. Blind authorship guesses and sentence counts do not decide release. | ongoing |
 | – | 25b-cia-vaccine | Short | 2 parked | Matthew approved parking after [two fact failures](../stories/25b-cia-vaccine/LOG.md). No voice or new work. | – |
-| 1 | push-bar | Short | 7 blocked before upload | [Master SHIP](../stories/push-bar/review/cut-v1.md). [Two helpers blocked](../stories/push-bar/review/release-v2.md). Matthew alerted. Neither selected a file. First job Dec 16 at 11:23 AM CT — fresh helper checks Studio account, flags and duplicates, then [schedules only this master](../stories/push-bar/publish.md) if clear. Verify saved date and zone. Skip if missed. | Dec 16, 2:30 PM CT |
+| 1 | push-bar | Short | 3 revision · HOLD | Dec 16 owner requested a stronger opening. The Dec 15 master and both release attempts are retired. Do not upload v2 or start a parallel run. Wait for the new script, voice, art, cut and release record. | Dec 16 conditional |
 | 2 | oregon-picnic | Short | 3 script | [Research passed for historical reporting](../stories/oregon-picnic/LOG.md). Write around the picnic blanket, keep rights and ownership distinct. | Mon Dec 21 |
 | 4 | samoa-payday | Short | 3 script | [Research passed](../stories/samoa-payday/LOG.md). Keep the different rules for lost work and daily interest. | Wed Dec 23 |
 | 4a | australian-cash | Short | 3 script | [Research passed](../stories/australian-cash/LOG.md). Credit the joint campaign separately from the RBA wash test. | Mon Dec 28 |
