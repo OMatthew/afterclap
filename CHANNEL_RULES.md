@@ -102,7 +102,7 @@ No music or obligatory sting. Let the last image and narration finish the Short.
 2. Channel name
 3. First 3 finished Shorts
 4. **Standing approvals (Matthew, 2026-11-20), so the channel runs on its own:** videos (Shorts and long-form) that pass every gate in research/AUTONOMY-PLAN.md are published or scheduled without a per-upload yes; Matthew gets a weekly digest instead. Downloading the drawings for Afterclap videos needs no per-Short OK. One recurring scheduled lead run is approved. Deleting videos stays Matthew's. Anything that fails a gate twice, or where the lead and reviewers disagree, goes to him as a short written choice.
-Only Matthew handles accounts, terms, passwords, deleting videos and comment replies.
+Only Matthew handles accounts, passwords, deleting videos and comment replies. On Dec 16, 2026 he approved YouTube’s standard submission acknowledgment for this and all future Afterclap uploads. All other terms remain his to accept.
 
 ## Cadence and success bar
 Matthew approved the [trial and scorecard](pipeline/TRIAL-2026-12-15.md) on Dec 15. Two Shorts per week for five weeks, then measure in week six. One long pilot subject to the existing source-media hold. No daily posting, catch-up batches or second film.

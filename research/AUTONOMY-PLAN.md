@@ -45,4 +45,4 @@ Matthew approved this exception on Dec 15, 2026. Record the raw detector output,
 
 ## Standing decisions
 
-Matthew approved downloading project drawings, one recurring lead, and publishing fully gated work via a fresh helper. Comments, deleting videos and accepting terms remain his. Park 25b. The source-media hold on lf01 stays until verified public-domain material is incorporated and reviewed. Send one short Friday digest and contact him otherwise only when needed.
+Matthew approved downloading project drawings, one recurring lead, and publishing fully gated work via a fresh helper. Comments and deleting videos remain his. Matthew approved YouTube’s standard submission acknowledgment for this and all future Afterclap uploads on Dec 16, 2026. Any other acceptance of terms remains his. Park 25b. The source-media hold on lf01 stays until verified public-domain material is incorporated and reviewed. Send one short Friday digest and contact him otherwise only when needed.
