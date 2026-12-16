@@ -1,5 +1,7 @@
 # Push bar · script v4 · second export · 16 December 2026
 
+**Already scheduled. Do not upload again.** [Saved schedule and settings](review/release-v4.md) · [Short](https://youtube.com/shorts/-JOMYYPkGus) · Dec 16, 2026 at 2:30 PM Central.
+
 **Submission hold cleared Dec 16.** Matthew explicitly authorized YouTube’s standard submission acknowledgment for this and all future Afterclap uploads. No separate agreement is authorized. See [the earlier check](review/release-v3.md) and [current queue](../../pipeline/QUEUE.md) before proceeding.
 
 Check for a signed [gate 6 SHIP](review/cut-v2.md) for the exact master before any upload. Check for an existing draft or scheduled item with this title first. Never duplicate an existing upload.
