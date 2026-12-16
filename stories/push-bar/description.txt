@@ -19,4 +19,7 @@ https://assets.publishing.service.gov.uk/media/5a758e9fed915d6faf2b3e9c/fsra-the
 ASSA ABLOY, panic and emergency exit hardware
 https://www.assaabloy.com/uk/en/knowledge-centre/panic-and-emergency-exit-hardware/panic-and-emergency-escape-hardware
 
+EN 1125:2008, section 4.1.2, on the moving part of a panic bar
+https://cdn.standards.iteh.ai/samples/22563/0128fe8722274d839e93284251e2f996/SIST-EN-1125-2008.pdf#page=14
+
 Made with the help of AI tools.

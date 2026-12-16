@@ -1,5 +1,4 @@
-This exit's locked.
-So how can I open it with my elbow?
+How do you lock a theatre door without trapping a crowd inside?
 
 In 1883, children rushed downstairs to collect prizes at a show in Sunderland, England.
 The door at the bottom was partly open, but someone had bolted it in that position.
@@ -10,4 +9,6 @@ Nine years later, an engineer called Robert Briggs patented a new bolt for theat
 His daughter later wrote that the Sunderland disaster gave him the idea.
 
 On Briggs's door, one push against a rod on the inside drew back the bolts at the top and bottom.
-Today's push bar lets a theatre lock people out without locking the audience in.
+From the street, this theatre door is locked.
+Inside, you don't have to find a handle.
+Press anywhere along the bar, even with your elbow, and the door opens.

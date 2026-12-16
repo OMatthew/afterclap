@@ -5,18 +5,18 @@
   "stability": 0.5,
   "tempo": 1.0,
   "pitch_semitones": 0.0,
-  "duration_sec": 45.244063,
-  "source": "Signed-in ElevenLabs web editor, Darren, unedited MP3. API unavailable on Mac.",
-  "take": "B1",
-  "sha256": "2d8d57dbf228067e1b96542c98f82f4ad507ea0eb2d5a19ab732b96de93661bf",
+  "duration_sec": 48.4,
+  "source": "ElevenLabs project API, Darren, unedited MP3.",
+  "take": "v4-A",
+  "sha256": "d55a58a2c443f5bbc68884d22e89a3b02146e38a208c7b8013034e07d0186a86",
   "native_directions": {
     "start": "slowly",
     "short pause": [
-      "locked.",
-      "bottom."
+      "bottom.",
+      "locked."
     ],
     "pause": [
-      "elbow?",
+      "inside?",
       "time.",
       "idea."
     ],
@@ -24,31 +24,21 @@
       "crush."
     ]
   },
-  "alignment": "OpenAI Whisper local",
-  "match": 0.979,
+  "alignment": "Local OpenAI Whisper small.en with audited word boundaries. See review/timing-v4.md.",
+  "match": 0.974,
   "detector": [
-    "blip 13.98-13.98 s (0 ms)",
+    "blip 16.26-16.32 s (57 ms)",
     "blips: 1"
   ],
   "flag_seconds": [
     [
-      13.979002,
-      13.979161
+      16.260476,
+      16.31771
     ]
   ],
   "clearance": [
-    "review/voice-v2-B1.md",
-    "review/voice-v2-B1-second.md"
+    "review/voice-v4-A-first.md",
+    "review/voice-v4-A-second.md"
   ],
-  "unresolved": 0,
-  "unused_take": {
-    "take": "C2",
-    "duration_sec": 46.524063,
-    "match": 0.979,
-    "detector": [
-      "blip 12.05-12.17 s (123 ms)",
-      "blip 41.73-41.76 s (36 ms)",
-      "blips: 2"
-    ]
-  }
+  "unresolved": 0
 }
