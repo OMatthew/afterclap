@@ -1,0 +1,27 @@
+# Push bar · Gate 6 · cut v2 · 16 December 2026
+
+**SHIP** for the exact master below, with the current v4 brief, narration and description. Independent review of the finished export. No production or publishing changes.
+
+## Evidence
+
+- I computed SHA-256 on `out/push-bar-master.mp4` before and after inspection. Both matched `5b40883988b72f75d847efbb1ffdc01421719daf1aa11dabe7f4e1fae0b12022`. The cover and SRT also matched `out/checksums.json`. H.264, 1080 × 1920, 30 fps, 1,466 frames, 48.867 s.
+- I reviewed frames 0–1465 in sequence on decoded sheets, then checked larger views at roughly quarter-second intervals and magnified transition and pressure-bar crops. I heard the entire embedded 44.1 kHz mono AAC separately at 1×, decoded to 24 kHz WAV in overlapping intervals 0–11, 10–21, 20–31, 30–41 and 40–48.4 s. I replayed 44 s through the end. No missing words, distracting blips, music or sting. There is space after “crush.” “Sunderland,” both numbers, “Nine years later,” “Robert Briggs” and “Briggs’s” are distinct. “Opens” finishes cleanly before the picture holds.
+- All 136 whitespace-separated words in the 38 SRT cues match `narration.txt` exactly, including punctuation. I read all the burned-in cues in order against the script and heard the same words, including the spoken year rendered as 1883. The rendered apostrophes are typographic. The last cue holds to 48.67 s, then the picture finishes alone.
+
+## Screen and sound
+
+- Frame 0 already shows the outside lock symbol and lever, door edge, inside pressure bar and bent sleeve under “A locked exit?” Red moves from edge to bar by “lock.” The sleeve reaches it and daylight appears in the first two seconds. The lock symbol serves as a callout to the keyhole, with no physical padlock across the door.
+- The stage and prizes enter at about 5.6 s. The mark falls onto the large bow and leaves before the empty staircase at 11.9 s. At 14.1 s the closer angle makes the narrow opening and floor bolt legible. The unpainted door holds through the death toll and pause. No victims, wounds, faces or mouths appear.
+- Around 24 s the drawing board replaces the door. The mark lands on the fitting, then on the envelope after the 29.5 s scroll. The letter is illustrative, with no invented readable testimony. The rod diagram enters at 33.5 s. On “drew back” the top bolt moves down and the bottom one up. Both visibly clear the recesses. The modern door returns at 39.3 s and stays shut on the street side until pressure is applied inside.
+- I checked all seven scrolls at caption height. Ink briefly passes behind several cues, particularly the bow behind “In 1883,” at frame 170 and the door behind “The door at the bottom” at 359. The pale outline keeps the letters distinct, and both cues settle cleanly. No missed or obscured words at reading speed.
+- On the return the mark travels from the door edge to the moving pad. At frames 1333, 1352 and 1380 it moves across the face within its edges, clear of the fixed hardware. At 1398 and 1417 the sleeve contacts the pad, the mark stays clear of the arm and the gap widens. Red reads as paint throughout.
+
+## Sources and wording
+
+I opened all six links in `description.txt` and checked them against the [research table](../../../research/push-bar.md).
+
+- Sunderland Local Studies sheet 5, p. 1, and the University of Sunderland agree on the 1883 show, prizes, rush down the gallery stairs, partly open door bolted for one child at a time, and 183 deaths in the crush. The script assigns no culprit or motive for the bolt.
+- Lovell reports Briggs’s engineering occupation, November 1891 application and 13 August 1892 acceptance. “Nine years later” correctly refers to acceptance. The quoted patent describes inside pressure on a rod withdrawing bolts at head and sill. I checked Lovell’s transcription. The separate Dictionary of Scottish Architects link in the brief was inaccessible here. The family letter reproduced by Lovell supports precisely “His daughter later wrote that the Sunderland disaster gave him the idea.” Her account is the only evidence used for motive. The description makes that distinction explicit. No first-invention, legal mandate or universal origin claim.
+- UK theatre guide PDF pp. 99 and 141 support access control with ready interior release. ASSA ABLOY describes the pressure bar releasing the door. EN 1125:2008 §4.1.2 covers hand or body pressure along the effective length, including when exterior access is controlled. “This theatre door” and the paint path keep “anywhere along the bar” specific to the illustrated moving surface.
+- The 36-character title “Why put a bar across a theatre exit?” and the three-word cover “A locked exit?” pose the puzzle together. I inspected the JPEG. The brand mark is upper left and the bar alone is highlighted. The description ends with “Made with the help of AI tools.” No on-screen disclosure.
+- A crowd blocked at a narrow opening establishes the stakes. The patent and the daughter’s letter add new information at the turn. The rod explains the release and the elbow demonstrates why the bar helps. “It” is the partly open door, “that position” is the fixed gap, and “his” and “him” refer to Briggs. The opening and close address the viewer. No unexplained terminology, unearned pivot, stacked fragments, forced reframe, repeated question, personification, idle fact or callback to flag. The closing demonstration answers the question.
