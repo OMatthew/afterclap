@@ -15,3 +15,5 @@
 7. **Handoff.** [Release packet](publish.md) and exact master sent to a new upload helper. The target is Dec 16 at 2:30 p.m. Central, only after all release checks.
 
 [Studio connection attempt](review/release-v1.md) stopped at a blank page before any file selection. The upload helper confirmed no upload or saved time. A fresh helper will use Chrome's normal controls. This connectivity failure leaves the editorial gates unchanged.
+
+[Second release helper](review/release-v2.md) confirmed the master and description hashes. Chrome interrupted control during other activity. Neither helper selected a file or created a draft. **Unscheduled.** Matthew alerted. Leave the active browser alone. At the normal Dec 16 11:23 a.m. Central run, a fresh helper should first check channel identity, live flags, duplicates and the available release window. Schedule only the approved file and verify the saved date, time, zone, settings and video ID. Skip a missed slot.
