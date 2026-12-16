@@ -1,5 +1,7 @@
 # Push bar · script v4 · second export · 16 December 2026
 
+**HOLD at gate 7.** [Submission acknowledgment](review/release-v3.md) requires Matthew’s explicit decision. No upload or draft.
+
 Check for a signed [gate 6 SHIP](review/cut-v2.md) for the exact master before any upload. Check for an existing draft or scheduled item with this title first. Never duplicate an existing upload.
 
 - **Channel** — Afterclap @afterclapstories, UCYfyFL3eQ9JbGIqsFAbvhDg. Use only that channel.
