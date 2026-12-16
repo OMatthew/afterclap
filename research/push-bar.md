@@ -112,3 +112,9 @@ Never: children in a crush, bodies, fire, smoke over people. Red never on people
 - The Bangkok inquiry's findings (time-sensitive).
 
 **GATE 2: PASS** (on condition that the answer line is "the bar lets a locked door open with one push", the inventor's motive is credited to his daughter's later account, and no 1883 "outward doors" law is claimed; the law beat is Paisley 1929).
+
+## Dec 16, 2026 · Where the audience can press
+
+| Claim | Primary evidence | Scope |
+|---|---|---|
+| On the illustrated modern pressure bar the usable pushing surface works along its length. A person inside can open the door without having to find or grip a handle. Body pressure can operate the bar. | [EN 1125:2008, section 4.1.2, release function](https://cdn.standards.iteh.ai/samples/22563/0128fe8722274d839e93284251e2f996/SIST-EN-1125-2008.pdf#page=14). [UCL Estates, p. 40](https://www.ucl.ac.uk/estates/media/1762/download?inline=#page=40) quotes that provision, so count them together. See also the independent [ASSA ABLOY description of physical operation](https://www.assaabloy.com/uk/en/knowledge-centre/panic-and-emergency-exit-hardware/panic-and-emergency-escape-hardware) and the [UK theatre guide](https://assets.publishing.service.gov.uk/media/5a758e9fed915d6faf2b3e9c/fsra-theatre-cinema.pdf#page=99) for the broader interior release and exterior security claim. | Only the active bar. Do not include fixed end caps, the entire door, or every exit. The elbow is an illustration of pressure. No assertion about mandatory law, code compliance at a real venue or the historic installation. Use original diagram and cite the standard. |

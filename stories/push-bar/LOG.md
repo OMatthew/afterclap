@@ -21,3 +21,8 @@
 ## 2026-12-16 · Reopened at script
 
 Matthew approved another pass for stronger stakes in the first seconds. Withdraw the Dec 15 packet. No earlier approval carries to a changed export.
+
+- [Five opening angles](review/hook-comparison.md) produced a three-way tie in the independent cold rankings. Chose the locked-theatre problem because it brings in the crowd without turning the loss into the pitch. Keep the elbow in the first image.
+- **v3** [Factual PASS](review/facts-v3.md), [cold clarity PASS](review/v3-dana.md), five new readers. Only Tyler named the patent introduction as his first exit. Four readers wanted a more explicit reason for the width. The draft passed, but the title deserved a better answer. No recording.
+- **Additional research PASS.** [Dec 16 evidence](../../research/push-bar.md#dec-16-2026--where-the-audience-can-press) and [fresh independent review](review/width-research.md). The moving strip can be pressed along its working length. Keep the mark off the end fittings. The standard describes a modern example, separate from the historic patent.
+- **v4 script PASS.** [Independent fact check](review/facts-v4.md) covers the full narration, title, cover, opening, closing and description. [Dana](review/v4-dana.md) passed the cold retell. [Jake](review/v4-jake.md), [Marcus](review/v4-marcus.md), [Priya](review/v4-priya.md) and [Tyler](review/v4-tyler.md) checked the complete script separately. Tyler alone would leave on the patent introduction. No shared exit of three. Show the new door clearly on “From the street” and keep the earlier partial opening visible. One question, one illustrated example and no claim about how many lives a door has saved.

@@ -90,6 +90,7 @@ Keep the existing Darren voice and settings from LEAD.md. Never retime, pitch-sh
 No music or obligatory sting. Let the last image and narration finish the Short. Keep source audio in longer films brief, clearly attributed and captioned.
 
 ## Hook and packaging
+- **Compare the openings before committing to one (Matthew, Dec 16).** Try distinct ways into the actual evidence, such as a familiar action, human stakes, a historical puzzle, a design constraint or a surprising consequence. Give independent cold readers the alternatives in different orders. Ask what they picture, why they would stay and what the film owes them. Choose the strongest honest promise. Log the tradeoff separately from the final script gate. Preferences are hypotheses to check against actual viewing and retention. See [push-bar](stories/push-bar/review/hook-comparison.md).
 - Give the viewer one recognizable image and a surprising relationship in the first two seconds. Let the red paint point to a clue. Spoken and visible questions may complement each other. Keep opening type short and legible on a phone.
 - Make stakes clear in the first ten seconds. End on the answer. The earlier #18–22 experiment is evaluated in the [channel review](research/CHANNEL-REVIEW-2026-12-15.md).
 - Titles ≤70 chars, no numbers or series names, never give away the payoff.

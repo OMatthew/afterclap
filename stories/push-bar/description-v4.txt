@@ -1,0 +1,25 @@
+A theatre can lock a door from the street and still let an audience out. How does the push bar do it?
+
+Robert Briggs’s daughter wrote that the 1883 disaster at Victoria Hall in Sunderland gave her father the idea for his theatre bolt. That link comes from her account. The patent records the invention. The drawings here illustrate how it worked.
+
+Sources
+
+Sunderland Local Studies, The Victoria Hall Disaster
+https://www.sunderland.gov.uk/media/6964/5-Victoria-Hall-Disaster/pdf/5_Victoria_Hall_disaster.pdf
+
+University of Sunderland, The Victoria Hall Disaster
+https://wp.sunderland.ac.uk/seagullcity/victoria-hall-disaster/
+
+Patricia Lovell, Robert Briggs, including the patent wording and his daughter’s letter
+https://www.arthurlloyd.co.uk/RobertBriggsPanicBolts.htm
+
+UK fire safety guide for theatres and cinemas, PDF pages 99 and 141
+https://assets.publishing.service.gov.uk/media/5a758e9fed915d6faf2b3e9c/fsra-theatre-cinema.pdf
+
+ASSA ABLOY, panic and emergency exit hardware
+https://www.assaabloy.com/uk/en/knowledge-centre/panic-and-emergency-exit-hardware/panic-and-emergency-escape-hardware
+
+EN 1125:2008, section 4.1.2, on the moving part of a panic bar
+https://cdn.standards.iteh.ai/samples/22563/0128fe8722274d839e93284251e2f996/SIST-EN-1125-2008.pdf#page=14
+
+Made with the help of AI tools.
