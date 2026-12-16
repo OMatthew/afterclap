@@ -1,0 +1,333 @@
+{
+  "story": "push-bar",
+  "question": "Why put a bar across a theatre exit?",
+  "audio": "voice.mp3",
+  "fps": 30,
+  "frames": 1371,
+  "duration": 45.7,
+  "scenes": [
+    {
+      "id": "locked",
+      "first": 1,
+      "last": 12,
+      "line": "This exit's locked. So how can I open it with my elbow?",
+      "start": 0,
+      "end": 5.57,
+      "y": 850,
+      "scale": 1.036,
+      "paint": [
+        {
+          "word": "This",
+          "at": 0.06,
+          "x": 223,
+          "y": 353,
+          "r": 22
+        },
+        {
+          "word": "locked.",
+          "at": 0.9,
+          "x": 477,
+          "y": 393,
+          "r": 34
+        }
+      ]
+    },
+    {
+      "id": "prizes",
+      "first": 13,
+      "last": 26,
+      "line": "In 1883, children rushed downstairs to collect prizes at a show in Sunderland, England.",
+      "start": 5.57,
+      "end": 11.92,
+      "y": 764,
+      "scale": 1.02,
+      "paint": [
+        {
+          "word": "prizes",
+          "at": 8.96,
+          "x": 400,
+          "y": 340,
+          "r": 44
+        }
+      ]
+    },
+    {
+      "id": "stairs",
+      "first": 27,
+      "last": 34,
+      "line": "The door at the bottom was partly open,",
+      "start": 11.92,
+      "end": 14.14,
+      "y": 768,
+      "scale": 1.01,
+      "paint": []
+    },
+    {
+      "id": "gap",
+      "first": 35,
+      "last": 60,
+      "line": "but someone had bolted it in that position. There was room for one child at a time. A hundred and eighty-three children died in the crush.",
+      "start": 14.14,
+      "end": 23.98,
+      "y": 782,
+      "scale": 1.037,
+      "paint": []
+    },
+    {
+      "id": "patent",
+      "first": 61,
+      "last": 75,
+      "line": "Nine years later, an engineer called Robert Briggs patented a new bolt for theatre doors.",
+      "start": 23.98,
+      "end": 29.74,
+      "y": 756,
+      "scale": 1.03,
+      "paint": [
+        {
+          "word": "bolt",
+          "at": 27.82,
+          "x": 516,
+          "y": 380,
+          "r": 24
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "first": 76,
+      "last": 87,
+      "line": "His daughter later wrote that the Sunderland disaster gave him the idea.",
+      "start": 29.74,
+      "end": 34.11,
+      "y": 790,
+      "scale": 1.01,
+      "paint": [
+        {
+          "word": "Sunderland",
+          "at": 31.06,
+          "x": 416,
+          "y": 549,
+          "r": 32
+        }
+      ]
+    },
+    {
+      "id": "rod",
+      "first": 88,
+      "last": 107,
+      "line": "On Briggs's door, one push against a rod on the inside drew back the bolts at the top and bottom.",
+      "start": 34.11,
+      "end": 40.48,
+      "y": 769,
+      "scale": 1.016,
+      "paint": [
+        {
+          "word": "rod",
+          "at": 36.43,
+          "x": 304,
+          "y": 415,
+          "r": 30
+        }
+      ]
+    },
+    {
+      "id": "locked",
+      "first": 108,
+      "last": 121,
+      "line": "Today's push bar lets a theatre lock people out without locking the audience in.",
+      "start": 40.48,
+      "end": 45.7,
+      "y": 850,
+      "scale": 1.036,
+      "paint": [
+        {
+          "word": "lock",
+          "at": 42.32,
+          "x": 223,
+          "y": 353,
+          "r": 22
+        },
+        {
+          "word": "locking",
+          "at": 43.94,
+          "x": 477,
+          "y": 393,
+          "r": 34
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "t0": 0,
+      "t1": 1.95,
+      "text": "This exit's locked."
+    },
+    {
+      "t0": 2.03,
+      "t1": 3.14,
+      "text": "So how can I open it"
+    },
+    {
+      "t0": 3.14,
+      "t1": 4.51,
+      "text": "with my elbow?"
+    },
+    {
+      "t0": 5.510000000000001,
+      "t1": 6.98,
+      "text": "In 1883,"
+    },
+    {
+      "t0": 6.98,
+      "t1": 8.469999999999999,
+      "text": "children rushed downstairs"
+    },
+    {
+      "t0": 8.469999999999999,
+      "t1": 9.879999999999999,
+      "text": "to collect prizes at a show"
+    },
+    {
+      "t0": 9.879999999999999,
+      "t1": 11.71,
+      "text": "in Sunderland, England."
+    },
+    {
+      "t0": 11.86,
+      "t1": 12.68,
+      "text": "The door at the bottom"
+    },
+    {
+      "t0": 12.68,
+      "t1": 14.08,
+      "text": "was partly open,"
+    },
+    {
+      "t0": 14.08,
+      "t1": 14.74,
+      "text": "but someone had"
+    },
+    {
+      "t0": 14.74,
+      "t1": 16.57,
+      "text": "bolted it in that position."
+    },
+    {
+      "t0": 16.64,
+      "t1": 17.64,
+      "text": "There was room for one"
+    },
+    {
+      "t0": 17.64,
+      "t1": 19.19,
+      "text": "child at a time."
+    },
+    {
+      "t0": 19.44,
+      "t1": 20.860000000000003,
+      "text": "A hundred and eighty-three"
+    },
+    {
+      "t0": 20.860000000000003,
+      "t1": 21.75,
+      "text": "children died"
+    },
+    {
+      "t0": 21.75,
+      "t1": 22.94,
+      "text": "in the crush."
+    },
+    {
+      "t0": 23.92,
+      "t1": 25.17,
+      "text": "Nine years later,"
+    },
+    {
+      "t0": 25.17,
+      "t1": 26,
+      "text": "an engineer called"
+    },
+    {
+      "t0": 26,
+      "t1": 26.84,
+      "text": "Robert Briggs"
+    },
+    {
+      "t0": 26.84,
+      "t1": 28.040000000000003,
+      "text": "patented a new bolt"
+    },
+    {
+      "t0": 28.040000000000003,
+      "t1": 29.630000000000003,
+      "text": "for theatre doors."
+    },
+    {
+      "t0": 29.68,
+      "t1": 30.740000000000002,
+      "text": "His daughter later wrote"
+    },
+    {
+      "t0": 30.740000000000002,
+      "t1": 32.18,
+      "text": "that the Sunderland disaster"
+    },
+    {
+      "t0": 32.18,
+      "t1": 33.61,
+      "text": "gave him the idea."
+    },
+    {
+      "t0": 34.05,
+      "t1": 35.309999999999995,
+      "text": "On Briggs's door,"
+    },
+    {
+      "t0": 35.309999999999995,
+      "t1": 36.64,
+      "text": "one push against a rod"
+    },
+    {
+      "t0": 36.64,
+      "t1": 37.71,
+      "text": "on the inside"
+    },
+    {
+      "t0": 37.71,
+      "t1": 38.739999999999995,
+      "text": "drew back the bolts"
+    },
+    {
+      "t0": 38.739999999999995,
+      "t1": 40.26,
+      "text": "at the top and bottom."
+    },
+    {
+      "t0": 40.419999999999995,
+      "t1": 41.66,
+      "text": "Today's push bar"
+    },
+    {
+      "t0": 41.66,
+      "t1": 42.26,
+      "text": "lets a theatre"
+    },
+    {
+      "t0": 42.26,
+      "t1": 43.519999999999996,
+      "text": "lock people out"
+    },
+    {
+      "t0": 43.519999999999996,
+      "t1": 44.22,
+      "text": "without locking"
+    },
+    {
+      "t0": 44.22,
+      "t1": 45.56,
+      "text": "the audience in."
+    }
+  ],
+  "chapters": []
+}
