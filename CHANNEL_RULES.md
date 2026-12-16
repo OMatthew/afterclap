@@ -1,10 +1,10 @@
 # Channel rules (Afterclap)
 
-Owner: Claude and its agent team. Matthew gives a human eye/ear at the gates below.
+Matthew owns Afterclap. ChatGPT/Codex leads with independent reviewers. The [six-week trial](pipeline/TRIAL-2026-12-15.md) was approved Dec 15, 2026.
 Started 2026-10-05.
 
 ## What the channel is
-Vertical Shorts (60–75 s). Each one answers a real question about an everyday thing with a TRUE chain of cause and effect that lands somewhere nobody expects. Wonder plus dry wit. No morals.
+Vertical Shorts (45–60 s) and one long pilot. Answer an everyday question or a question about a consequential decision with a true chain of cause and effect. Wonder and dry wit. No morals.
 
 ## The groove check (Matthew's rule)
 At every key decision (story, angle, hook, title, visual, music, name), ask: **"Is this what most AI would choose?"** If yes, choose something less obvious.
@@ -13,7 +13,7 @@ At every key decision (story, angle, hook, title, visual, music, name), ask: **"
 - Cross-check: if ChatGPT and Claude both give the same story when asked cold, it's taken.
 
 ## The thread (Matthew's rule, 2026-10-06)
-Every Short's last line teases the next Short, so the Shorts form one continuous thread. **Loosened (Matthew, 2026-10-22):** the thread is a planning aid, not a hard rule. Aim for it, but seasonal specials (e.g. a Halloween Short), a Short with no tease, a gap before a tease is paid off, or starting a fresh chain are all fine when timing or the story calls for it. A tease must still be paid off eventually.
+Each story stands alone. Plan connections when they are real and pay off any tease. Prefer ending on the original object with the question answered. No compulsory next-story line.
 - **Verify before teasing.** The next story is chosen and deep-verified (central link with two sources) before the current Short's voice is recorded. Short 02 teased purple glass before the research, and the research then found the popular explanation was a myth. The topic survived, but it might not have.
 - **Write backward.** Pick the next story first, then plant its object on screen earlier in the current Short, so the tease feels earned (the window tax put glass on screen before the purple-glass tease).
 - **Real bridges only.** The link is a shared thing (an object, material, place or person), never a pun. Best when it's also a shared idea (02 to 03: hand-made giving way to machines). Show the shared thing in the last scene, alongside the next story's object (02 ends on a bottle on a windowsill).
@@ -31,7 +31,7 @@ Every Short's last line teases the next Short, so the Shorts form one continuous
 - Sources go in every description.
 
 ## Openness about AI (Matthew approved 2026-10-05)
-About section: short, true stories, fact-checked, sources in every description. AI disclosure stays quiet: platform AI labels, one footer line in the YouTube description ("Made with the help of AI tools.") and the bios ("Made with the help of AI tools", Matthew's wording, 2026-10-18); never in captions, covers or on screen. Keep visuals stylized; never a photoreal face of a real person (this also keeps us outside YouTube's AI-label requirement).
+About section: short, true stories, fact-checked, sources in every description. AI disclosure stays quiet: platform AI labels, one footer line in the YouTube description ("Made with the help of AI tools.") and the bios ("Made with the help of AI tools", Matthew's wording, 2026-10-18); never in captions, covers or on screen. Keep illustrations stylized. Select accurate platform labels for the actual video and audio, including realistic generated narration. Disclose conservatively if unclear. Put hashtags before the footer.
 
 ## Script clarity check (every draft and every edit)
 Added 2026-10-06 after the dime Short's v3 edit cut the line that explained the goblin, and nobody re-checked it.
@@ -55,11 +55,11 @@ Viewers hear the script once, at Darren's pace, with an accent. After Short 05's
 - **Pre-send script check (Matthew, 2026-10-14, after 08 v3 slipped).** Before any script goes to Matthew or to voice, the lead runs this list line by line, and every reviewer prompt includes it: (1) Insider words are allowed, but not in passing. If more than about half of viewers probably won't know a word, and it matters to following the story, explain it in a few words (or let the drawing show it, e.g. the wheel labeled while we say "Emmentaler, the original Swiss cheese"). If it adds nothing, use the everyday word. (2) Clever or indirect phrasing is judged case by case. For each one ask: why does this need to be said indirectly? Is it actually funny or ironic? Does it foreshadow or create curiosity that the video pays off? If the only reason is that it sounds clever, say the plain thing. (3) Does the hook promise something the video doesn't pay off? A hook detail that sounds like the topic (holes) must be the topic. (4) If the story turns on a specific thing (a salt, a dye), name it once, in plain words. (5) Every fact does work; nothing restates the hook as the ending.
 - **Name the thing, with context (Matthew, 2026-10-20).** A real name or term (Ragamuffin Day, sodium phosphate) is not the problem; dropping it in cold is. When a story has a name people would search or remember, keep it and build up to it so it makes sense where it lands ("They looked like little ragamuffins, so people called it Ragamuffin Day"). Cutting the name to avoid explaining it is the wrong fix.
 - **Say it; don't announce it (Matthew, 2026-12-01).** Never tell the viewer that something is coming, strange, important or worth noticing; say the thing. Out: "here's what everyone gets wrong", "this is where it gets strange", "think about that", "picture what that means", "now look at...", "what we do know is this", "it's the same story", "and it wasn't the only one" (say the fact instead: "Five more are still down there"). A mid-Short re-hook (Story engine) must itself be a new fact, never a promise of one. Related bot tells from the same counter-example (research/REFERENCE-lewisville-2026-12-01.md): no stacks of verbless fragments ("The British army. On purpose. Nearly forty years earlier."; one fragment per Short at most); no "not X, not Y, but Z" or "X, not Y" reframes unless the script is correcting a real myth; no giving things intentions to sound writerly ("the lightning found one", "the mines wait", "the clock lied"); no back-to-back questions; and don't end every Short on a wry callback line. Every script reviewer gets this list and quotes any line that breaks it.
-- **Sound like a person (lead, 2026-12-02, from Matthew's Dec 1 ask; study: research/SOUNDS-HUMAN-2026-12-02.md).** Our last ten scripts read as AI to blind readers not because of announcers but because of rhythm and absence: every sentence short and even, facts lined up without cause words, one in five opening on a date, and no narrator in the room. Before review, count: (1) at least one sentence over 20 words, under 30, one thought (fewer than 60% at 6-14 words); (2) at least 4 joining words inside sentences (which, who, because, when, if, while, until); (3) at most 2 sentences opening on a year or time marker, never two in a row; (4) at least one "you/we" that carries a fact; (5) one reaction or aside in the narrator's voice, after the fact it reacts to (never before: that is an announcer); (6) at least 2 contractions, no "did not / it is / would have"; (7) one everyday comparison for a bare number (advice); (8) opening, mid-turn and ending shapes not matching two of the last three Shorts. "Clear beats clever" and the numbers rule still win any clash. Then the blind cold-reader test (the study's protocol: our opening among three human ones, three fresh readers); advisory until the human bank has about 20 lesser-known excerpts, after which it gates.
-- Matthew reviews the voice before drawings start; cold reads are done as a listener, not a reader.
+- **Sound like a person.** The [study](research/SOUNDS-HUMAN-2026-12-02.md) is diagnostic. Vary rhythm, make causal links audible and give the narrator an observation worth making. Skip forced pronouns, asides, contractions, sentence quotas and obligatory questions. Never invent memories or testimony. Compare the last five openings and endings. An authorship guess is not a gate.
+- A fresh listener checks actual audio before drawings. Escalate disputed judgments to Matthew. Check comprehension cold after every substantive change.
 
 ## Story engine (from Kallaway's storytelling videos, 2026-10-19)
-Matthew pointed us to Kallaway (stakes, question, head fake, re-hook; "but/therefore"; rhythm). Most of it we already do: the question opens every Short, the surprising cause is the head fake, the closing tease is the re-hook. What we add, as checks on every script:
+Open on the puzzle, make the cause clear and give the viewer a reason to remember the answer. Use these checks on every script.
 - **Stakes in the first ~10 s.** Not just a question: someone who wanted something or stood to lose something (the gangs vs the householder; the city vs the kids). One plain clause is enough. No invented drama.
 - **But / so between beats, never "and then".** Read the beats in order and join them with "but" or "so" (South Park's rule). A beat that only joins with "and then" is a list item: cut it, or find the real turn and say it ("But the kids didn't stop.").
 - **A mid-Short re-hook.** Around the middle (25-40 s), where attention drops, close one small question and open the next in the same line ("The men gave up their parades. The kids didn't."). Never leave a beat where the viewer feels finished before the end.
@@ -84,21 +84,14 @@ Long videos (not Shorts) keep the hand-inked style but may drop in real source m
 - **Red paint must not read as blood (2026-10-19).** On 08 a red splat at the foot of the laxative bottle drew "why are we bleeding?" (5+ likes). On beats about the body, medicine, injury or danger (poison, blades, laxatives, wounds), don't land red on skin, cut food, blades or anything that could bleed; skip that landing or put it on a neutral object, and use a calm splat there (`'splat': {'nSpk': 0, 'nSat': 0, 'drip': 0}` in the layout's PAINT extras). Check every cut for this along with the color check. Red stays the signature.
 
 ## Voice
-ElevenLabs v4, "Darren – Calm Irish Storyteller" (9TYDukkUVpJPDSIuv3ir), stability 0.5, no pitch change. Rushed lines get re-rendered, and slow-down is capped at 10%. To quicken a whole read slightly, re-run the voice tool with `--tempo` (Short 03: 1.05, pitch kept, same takes), then re-run words.py and shots.py. The render never edits voice.mp3.
+Keep the existing Darren voice and settings from LEAD.md. Never retime, pitch-shift or edit narration. Regenerate a flawed chunk at natural speed and repeat alignment and listening checks. A false detector alert needs two independent listening reports under [gate 4](research/AUTONOMY-PLAN.md#voice-detector-decisions).
 
 ## Sound
-No music. The only sounds besides the voice are the film-reel projector at the end and the brand plink: one small water-drop sound as the red drop lands in the "a" (Matthew picked it, 2026-10-08). Both are ours or licensed (the plink is synthesized by tools/brand_plink.py into sfx/brand-splat.wav). Long thread videos end the same way.
+No music or obligatory sting. Let the last image and narration finish the Short. Keep source audio in longer films brief, clearly attributed and captioned.
 
 ## Hook and packaging
-- **Test for Shorts 18-22 (Matthew, 2026-11-10, from the Fable review in research/REVIEW-fable-2026-11-10.md):**
-  - Open on the strangest true fact of the story, not the mild question ("In 1939, America had two Thanksgivings"). The question follows in the first few seconds.
-  - Show the question in big cover-style type on screen for the first ~1.5 s, with the paint already landing. (This is the one on-screen title; no branding at the start.)
-  - Aim for 45-55 s (about 110-130 words), at least one character with a face in the first scene, and bigger paint (fill whole shapes) where it doesn't read as blood.
-  - Premise test before research: would the title alone make someone say "wait, what?" Favor people in conflict and upcoming holidays, posted 1-2 weeks ahead.
-  - Endings (2026-11-10): no film-reel outro or brand sting; end clean and short with the paint fading out. Seamless loops (first frame = last) are paused, since the on-screen question makes the first frame differ; revisit if Short 17's retention shows rewatching.
-  - Judge on the run of five, mainly stayed-to-watch (goal: 70%+ on 3 of 5) and avg % viewed, not on one Short.
-- Open on the question itself, asked directly. No "Have you ever wondered." (Paused for the test above.)
-- Then name the unexpected other end within the first ~10 s (the promise).
+- Give the viewer one recognizable image and a surprising relationship in the first two seconds. Let the red paint point to a clue. Spoken and visible questions may complement each other. Keep opening type short and legible on a phone.
+- Make stakes clear in the first ten seconds. End on the answer. The earlier #18–22 experiment is evaluated in the [channel review](research/CHANNEL-REVIEW-2026-12-15.md).
 - Titles ≤70 chars, no numbers or series names, never give away the payoff.
 - Cover frame: 2–4 big words plus a brand mark in a fixed spot.
 - **The title and cover never answer the question (Matthew, 2026-10-09).** Seen together, they should make the question bigger, not settle it. "Why are maraschino cherries so red? It's not the cherry" with "Bleached. Then dyed." gives the answer away, so a viewer can skip the Short. Better: a cover that adds a second puzzle (05: "Why are oranges orange? It went to the Supreme Court" with "Ripe. Still green.").
@@ -108,15 +101,13 @@ No music. The only sounds besides the voice are the film-reel projector at the e
 2. Channel name
 3. First 3 finished Shorts
 4. **Standing approvals (Matthew, 2026-11-20), so the channel runs on its own:** videos (Shorts and long-form) that pass every gate in research/AUTONOMY-PLAN.md are published or scheduled without a per-upload yes; Matthew gets a weekly digest instead. Downloading the drawings for Afterclap videos needs no per-Short OK. One recurring scheduled lead run is approved. Deleting videos stays Matthew's. Anything that fails a gate twice, or where the lead and reviewers disagree, goes to him as a short written choice.
-Matthew creates the YouTube channel itself (Claude doesn't create accounts).
+Only Matthew handles accounts, terms, passwords, deleting videos and comment replies.
 
 ## Cadence and success bar
-Target for now: about 3 a week, with a leaner process (one research pass with a fact table, one script review, one cut review, 8-10 drawings, reuse drawings) (2026-11-10). Earlier: daily except Sunday at noon CT (Matthew, 2026-10-08; was 2–3 a week), craft over volume: a Short that isn't ready moves back a day. 90-day bar: one Short past 100K views, or 1,000 subscribers.
+Matthew approved the [trial and scorecard](pipeline/TRIAL-2026-12-15.md) on Dec 15. Two Shorts per week for five weeks, then measure in week six. One long pilot subject to the existing source-media hold. No daily posting, catch-up batches or second film.
 
-
-## Review before Matthew (standard, 2026-10-19)
-Every Short and long video gets reviewed in its entirety by independent reviewers/persona agents before Matthew's final review (script reviews alone don't count for a cut). For now use ChatGPT (Sol 6.1) in the desktop app to save Claude usage. The lead may disagree with reviewers; log what was taken and what was rejected, with a reason.
-**Review gate (2026-11-10), so Matthew doesn't have to watch:** (1) a Codex cut review of the whole video, (2) the lead applies fixes with judgement and re-renders, (3) a fresh Fable 5.2 agent reviews the final cut end to end (frames, captions vs. narration, facts against sources, time-sensitive lines checked again) and writes VERDICT: SHIP or FIX. Only SHIP goes out. Reposts of an already-published Short skip the gate. Matthew hears about a Short only for the upload OK, or when the lead and reviewers are unsure or disagree.
+## Independent review
+Follow the [current gate table](research/AUTONOMY-PLAN.md). Each maker is separate from the reviewer for that work. Require fresh script and listening reviews and an independent SHIP on the exact finished export, with sound and frames. Rerun every affected check after edits. A writer or prior version cannot supply sign-off.
 
 ## Interesting first (Matthew, 2026-11-20)
 100% accurate, and never dry. The risk of a fact-first channel is drifting into minor details few people care about. Every topic must matter to someone living today: evergreen curiosities about everyday life, or history that sheds light on now (tech and AI, war and geopolitics, money, health, how we live). Parallels between past and present are a strength. Cut any detail that's true but doesn't move the story or the stakes; it goes in the description.

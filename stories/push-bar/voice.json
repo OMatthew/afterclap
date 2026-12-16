@@ -1,0 +1,54 @@
+{
+  "script": "narration.txt",
+  "voice_id": "9TYDukkUVpJPDSIuv3ir",
+  "model_id": "eleven_v4",
+  "stability": 0.5,
+  "tempo": 1.0,
+  "pitch_semitones": 0.0,
+  "duration_sec": 45.244063,
+  "source": "Signed-in ElevenLabs web editor, Darren, unedited MP3. API unavailable on Mac.",
+  "take": "B1",
+  "sha256": "2d8d57dbf228067e1b96542c98f82f4ad507ea0eb2d5a19ab732b96de93661bf",
+  "native_directions": {
+    "start": "slowly",
+    "short pause": [
+      "locked.",
+      "bottom."
+    ],
+    "pause": [
+      "elbow?",
+      "time.",
+      "idea."
+    ],
+    "long pause": [
+      "crush."
+    ]
+  },
+  "alignment": "OpenAI Whisper local",
+  "match": 0.979,
+  "detector": [
+    "blip 13.98-13.98 s (0 ms)",
+    "blips: 1"
+  ],
+  "flag_seconds": [
+    [
+      13.979002,
+      13.979161
+    ]
+  ],
+  "clearance": [
+    "review/voice-v2-B1.md",
+    "review/voice-v2-B1-second.md"
+  ],
+  "unresolved": 0,
+  "unused_take": {
+    "take": "C2",
+    "duration_sec": 46.524063,
+    "match": 0.979,
+    "detector": [
+      "blip 12.05-12.17 s (123 ms)",
+      "blip 41.73-41.76 s (36 ms)",
+      "blips: 2"
+    ]
+  }
+}

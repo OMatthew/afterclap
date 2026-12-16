@@ -10,7 +10,9 @@ The transcript is then lined up with narration.txt:
 The match printed is Whisper's own transcript against the script, before any renaming
 (expect 1.000, or know why not).
 
-Usage: python3 tools/words.py stories/02-ridges [voice.mp3] [--model small.en]
+Usage: python3 tools/words.py stories/02-ridges [voice.mp3] [--model small.en] [--openai-local]
+--openai-local uses an already cached OpenAI Whisper checkpoint with the same
+alignment and scoring code. Run with the Python interpreter that owns whisper.
 """
 import difflib, json, os, re, subprocess, sys
 
@@ -48,15 +50,35 @@ def transcribe(audio, model_name):
     return [w for w in out if norm(w['w'])]
 
 
+def transcribe_local(audio, model_name):
+    """Use an existing local checkpoint only. Do not send audio or download weights."""
+    import whisper
+    checkpoint = os.path.expanduser(os.path.join('~/.cache/whisper', model_name + '.pt'))
+    if not os.path.isfile(checkpoint):
+        raise FileNotFoundError(checkpoint)
+    model = whisper.load_model(checkpoint, device='cpu')
+    result = model.transcribe(audio, language='en', word_timestamps=True,
+                              fp16=False, beam_size=5, temperature=0.0)
+    out = []
+    for segment in result['segments']:
+        for w in segment['words']:
+            for part in w['word'].strip().split():
+                out.append(dict(w=part.strip('.,!?;:"'), s=round(w['start'], 2), e=round(w['end'], 2)))
+    return [w for w in out if norm(w['w'])]
+
+
 def main():
     args = sys.argv[1:]
+    local = '--openai-local' in args
+    if local:
+        args.remove('--openai-local')
     model = 'small.en'
     if '--model' in args:
         i = args.index('--model'); model = args[i + 1]; del args[i:i + 2]
     story = args[0]
     audio = args[1] if len(args) > 1 else os.path.join(story, 'voice.mp3')
     script = script_tokens(os.path.join(story, 'narration.txt'))
-    heard = transcribe(audio, model)
+    heard = (transcribe_local if local else transcribe)(audio, model)
     a, b = [norm(w['w']) for w in heard], [norm(t) for t in script]
     sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
     print(f'whisper vs script: {sm.ratio():.3f} ({len(heard)} heard, {len(script)} in script)')

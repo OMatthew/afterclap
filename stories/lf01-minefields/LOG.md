@@ -44,3 +44,9 @@ Script draft 4 after panel-v1, panel-v2 and the Fable review (review-script-fabl
 
 - **Stage 6 held.** The new lead listened through the 8:23.8 rough and inspected sampled frames for the [channel review](../../research/CHANNEL-REVIEW-2026-12-15.md). This is not a full-cut gate. The existing export predates the Dec 15 layout correction.
 - The owner’s public-domain source requirement remains open. No clips cleared or inserted, no new render and no upload. After approval, document item-level rights, check revised claims and captions, rebuild the master and obtain a fresh independent SHIP on the actual export. Refresh time-sensitive claims on upload day.
+
+## 2026-12-15 · Source media hold continues
+
+Five [source leads](review/source-rights-2026-12-15.md) include two records of one event. Verified the WHCA audio provenance, public-domain collection policy and unrestricted access and use in [NARA 192123783](https://catalog.archives.gov/id/192123783). The 1,095.608-second original is at `~/Movies/Afterclap/work/lf01-minefields/source-media/PP_ROTP_Landmines_17Sep1997.mp3`. SHA-256 `a779d9c88f3ee72a56a09cb602e3bffa02beb44602f7a752b1b0e4864c22d8e2`.
+
+A separate listener verified [02:40.400–02:46.250](review/archive-audio-2026-12-15.md), a 5.85-second statement about signing by President Clinton in 1997. Keep his qualification about the draft, date, credit and subtitles together. No insert or change to the cut yet. The source list is a shortlist only. Review the other records individually and require a fresh full-cut verdict and upload-day check.
