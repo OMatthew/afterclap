@@ -196,7 +196,7 @@ PAINT.update({
     (16, 'nineteen'): (RT, [1500, 630], 26, ex(swell=('ridge', 1, 1.4))),
     (17, 'explosives'): (RB, [1000, 260], 44, ex(swell=('thirty', 1, 1.3), exit='left')),
     (19, 'hands'): (RL, [1180, 420], 28, ex()),
-    (22, 'Lightning'): (SS, [1650, 260], 24, ex()),
+    (22, 'Lightning'): (SS, [400, 545], 28, ex()),   # the 1955 crater (opus-cut-v2 note 1)
     (22, 'five'): (SS, C1, 26, ex()),
     (22, 'seventy'): (SS, C2, 26, ex()),
     (22, 'believed'): (SS, C4, 26, ex()),

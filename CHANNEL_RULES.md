@@ -68,6 +68,13 @@ Matthew pointed us to Kallaway (stakes, question, head fake, re-hook; "but/there
 - **Show while you tell.** The first frame shows the thing the question is about, before the first word lands.
 We don't take the casino framing literally: no fake cliffhangers, no withheld answers, no manufactured outrage. Calm and honest beats compulsive.
 
+## Source media in long videos (Matthew, 2026-12-15)
+Long videos (not Shorts) keep the hand-inked style but may drop in real source media, audio or video, where it is relevant and adds proof or a second voice: archive news audio, a veteran or witness, official footage, a document.
+- It sits on the paper: a taped-on photo, a small inked TV, projector or radio frame, with captions for any speech. The paper strip and the paint stay; no full-screen stock-footage cuts.
+- Short and sparing: about 3-10 s each, roughly one every 1-2 minutes, only where it proves or adds what the narration can't. It also breaks up the single-narrator rhythm (see "Sound like a person").
+- Rights first: prefer public-domain and government sources (US military/DoD, National Archives, Library of Congress, NASA, other public-domain archives); credit every clip in the description. Licensed news footage (BBC, AP, Pathé, etc.) only as short commented excerpts after a Content ID risk check, or not at all.
+- Shorts stay as they are for now. First use: lf01-minefields (held for it, 2026-12-15).
+
 ## Look
 - Black-and-white line art on warm paper, lots of empty space.
 - One accent color appears as **real paint**. It splashes onto the thing that matters, then lifts off and jumps to the next thing as the scene changes. The paint carries the chain, so the narration never needs to say "chain."

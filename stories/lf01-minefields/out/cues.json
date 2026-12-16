@@ -889,7 +889,7 @@
  {
   "t": 177.63333333333333,
   "type": "splat",
-  "size": 24,
+  "size": 28,
   "word": "Lightning"
  },
  {
@@ -899,11 +899,11 @@
   "art": "soil-section-v2"
  },
  {
-  "t": 180.427,
+  "t": 180.685,
   "type": "gather"
  },
  {
-  "t": 180.747,
+  "t": 181.005,
   "type": "lift",
   "mode": "hop"
  },
