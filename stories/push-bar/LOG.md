@@ -42,3 +42,7 @@ Matthew approved another pass for stronger stakes in the first seconds. Withdraw
 Independent signed-out check at 11:28 AM CT. The [channel](https://www.youtube.com/@afterclapstories/shorts) listed the [Short](https://www.youtube.com/shorts/-JOMYYPkGus) first. Matching title and ID, Dec 16 publication date, 27 public views, 0 likes and 0 comments. Channel showed 60 subscribers. Public player buffered. Actual publication clock time, playback, current notices, exposure and engagement unverified. No Studio connection. No upload or changes.
 
 Recover the first 24 hours in Studio if available. Keep the Dec 18 observation separate. Read day seven Dec 23 after the actual release time or retrieve the exact window later. Day 28 falls Jan 13. Use the [planned retention points](../../pipeline/TRIAL-2026-12-15.md#opening-to-check-on-push-bar). No conclusion about the opening from public views.
+
+## Dec 21 · Measurement outstanding
+
+No signed-in channel verification. No new observation or clearance. A read-only helper on the Mac should verify the exact channel, notices and release time, recover the first 24 hours if possible and collect Dec 14–20 privately. Keep viewing, sharing, subscriptions and returning viewers separate. Day seven after actual release time Dec 23 or exact window later.

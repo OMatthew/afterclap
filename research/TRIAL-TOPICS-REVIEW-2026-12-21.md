@@ -1,0 +1,7 @@
+# Everyday selection · Jan 11 opposite Alaska checks
+
+A scout and a separate fresh selector compared two everyday frustrations. Indexed YouTube coverage only. Refresh before scripting.
+
+**Tim Hortons · PASS.** An app can be closed and still yield a clue about a stop near a competing coffee shop. The same phone could later show the two settlement items. Send to the friend who closes every app. [November discussion](https://www.reddit.com/r/CanadaRoom/comments/1xvc7q1/) is a lead only. [Global News](https://www.youtube.com/watch?v=Y9ZqhLnPnuA) and [Yahoo Finance](https://www.youtube.com/watch?v=E8p4uiQKRbA) covered the proposal. Use the rival stop, historical outcome and actual delivery. Alaska's equal checks and the Canadian credit both turn on who qualified. [Evidence](tim-hortons.md).
+
+**HP Instant Ink · PARK.** A return label waits while the calendar turns. The cartridge still has ink. [HP's US FAQ](https://www.hp.com/us-en/subscriptions/instant-ink/faq.html) confirms subscription cartridges stop working at the end of the cancellation billing cycle. Compatible retail replacements still print. [July conversation](https://www.reddit.com/r/mildlyinfuriating/comments/1v9usj1/) and [December question](https://www.reddit.com/r/printers/comments/1ybhxzv/) show the frustration. [Direct coverage](https://www.youtube.com/watch?v=PjuN6HOT6bM) and [broader explainer](https://www.youtube.com/watch?v=JnP0pahxRt8) already use that surprise. No claim the printer is bricked.

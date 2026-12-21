@@ -11,3 +11,7 @@
 [Three opening reads](review/hook-comparison.md) favored the logs. [First draft](review/script-v1.md) cleared facts and comprehension. Revised the sequence of barriers and moved lunch into the court’s reasoning. [Fresh fact and five isolated reader results](review/script-v2.md) cover [this exact narration](narration.txt), title and cover. No clustered exits.
 
 Mac media and signed-in voice session unavailable here. No recording or art. Next use the established Darren settings on the Mac, keep the natural take untouched and verify duration, alignment and blips with independent listening before art. Any script change returns to gate 3. Dec 21, 2:30 PM CT only if all gates pass.
+
+## Dec 21 · Voice pending
+
+Approved narration unchanged. Mac takes, drafts and Studio status unknown. On connection check active work, existing recordings and uploads first. Compare each take to the approved text. Only if none fits, record one separate natural Darren v4 take at tempo 1.0 with processing off. Stage a copy of narration.txt with that take, run LEAD’s local words.py and blips.py, audit the timing and require ≥0.95, 45–60 s and a fresh full listen. Two independent listeners must clear any false alert. No art before passage. Dec 21 at 2:30 PM Central only. Skip if missed.

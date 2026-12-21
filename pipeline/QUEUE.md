@@ -1,4 +1,4 @@
-# Afterclap queue (updated 2026-12-18, ChatGPT lead)
+# Afterclap queue (updated 2026-12-21, ChatGPT lead)
 
 **Trial active** since Matthew’s Dec 15 approval. [Slots, budget and scorecard](TRIAL-2026-12-15.md) · [channel review](../research/CHANNEL-REVIEW-2026-12-15.md). One ChatGPT lead Mon/Wed/Fri 11:23 AM Central. The old Claude lead is paused. Two fully gated Shorts per week for five weeks, week six for measurement. Conditional Wed and Mon 2:30 PM Central slots. Skip missed slots. No catch-up posts.
 
@@ -13,13 +13,14 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 | 3 | lf01-minefields | Long | 6 cut (held) | One [verified WHCA excerpt](../stories/lf01-minefields/review/archive-audio-2026-12-15.md) on disk. Acquire and inspect the two [official page excerpts](../stories/lf01-minefields/review/source-rights-2026-12-15.md). Check placement, captions and credits, render and recheck the full export independently. Refresh time-sensitive claims on upload day. Earlier SHIP covers the old version only. | hold |
 | – | Sounds-human study | Process | advisory | Use for specific edits. Blind authorship guesses and sentence counts do not decide release. | ongoing |
 | – | 25b-cia-vaccine | Short | 2 parked | Matthew approved parking after [two fact failures](../stories/25b-cia-vaccine/LOG.md). No voice or new work. | – |
-| 1 | push-bar | Short | 8 learn · public | [Why put a bar across a theatre exit?](https://youtube.com/shorts/-JOMYYPkGus) · [Dec 18 public check](../stories/push-bar/LOG.md) confirmed Dec 16 date, 27 views. Recover first 24h, publication time and notices in Studio. No re-upload. Read day seven after release time or use exact window later. | Dec 21 / Dec 23 / Jan 13 |
-| 2 | oregon-picnic | Short | 4 voice | [Script and package passed](../stories/oregon-picnic/review/script-v2.md). Record on Mac, verify timing and listener checks before any art. Slot conditional. | Mon Dec 21 |
-| 4 | samoa-payday | Short | 3 script | [Research passed](../stories/samoa-payday/LOG.md). Keep the different rules for lost work and daily interest. | Wed Dec 23 |
+| 1 | push-bar | Short | 8 learn · public | [Why put a bar across a theatre exit?](https://youtube.com/shorts/-JOMYYPkGus) · [Dec 18 public check](../stories/push-bar/LOG.md) confirmed Dec 16 date, 27 views. [Private recovery pending](../stories/push-bar/LOG.md). Verify notices before publishing. No re-upload. Read day seven after release time or use exact window later. | Dec 21 / Dec 23 / Jan 13 |
+| 2 | oregon-picnic | Short | 4 voice | [Script and package passed](../stories/oregon-picnic/review/script-v2.md). [Check existing takes and uploads](../stories/oregon-picnic/LOG.md) before recording. Mac unavailable. Skip if incomplete at 2:30 PM CT. | Mon Dec 21 |
+| 4 | samoa-payday | Short | 3 script | [v4 reviewed](../stories/samoa-payday/review/script-v4.md). Hold for owner on earlier reviewer split. No voice yet. | Wed Dec 23 |
 | 4a | australian-cash | Short | 3 script | [Research passed](../stories/australian-cash/LOG.md). Credit the joint campaign separately from the RBA wash test. | Mon Dec 28 |
-| 5 | Grand Teton, Alaska checks, Boston courts | Shorts | 2 research | Topic pass only. Find a third everyday subject for Jan 11 with a fresh selector. Upright stamp and NBA ball parked. | through Jan 18 |
+| 5 | Grand Teton, Alaska checks, Boston courts | Shorts | 2 research | Topic pass only. Jan 11 filled separately. Upright stamp and NBA ball parked. | through Jan 18 |
+| 5 | Tim Hortons | Short | 3 script | [Historical Canadian settlement](../stories/tim-hortons/LOG.md). Compare openings. Two app offers. | Jan 11 |
 | 5 | Egg sling | Short | 2 research | [Inspection angle passed](../research/TRIAL-TOPICS-REVIEW-2026-12-18.md). Verify patent example and independent evidence. | Dec 30 |
-| 5 | Oregon Trail · could you really float a covered wagon? | Short | 2 research | [Matthew’s game idea passed selection](../research/TRIAL-TOPICS-REVIEW-2026-12-18.md). Verify the separate crossings. Draw the wagon box becoming a ferry. [Broad history](https://www.youtube.com/watch?v=WLetDA2JRaA) already covered. | Jan 13 |
+| 5 | Oregon Trail · could you really float a covered wagon? | Short | 3 script | [Meeker’s Snake River crossing](../stories/oregon-trail/LOG.md). Compare openings on the box carrying its wheels. | Jan 13 |
 | – | Petrov | Unassigned | backlog | Outside this trial. | – |
 | – | Mongols 1242 | Long | backlog | No second commission during the trial. | after pilot decision |
 | – | 25-f-sound | Short | 3 parked | Four panel failures. Keep the research. | – |
@@ -35,4 +36,4 @@ Numbers (Dec 4, research/ANALYTICS-2026-12-04.md): 59 subs; 1.4K views Nov 27-De
 
 Images (2026-11-27): ChatGPT goes silent on image requests after a few per chat and refuses weapons/minefield scenes; Gemini made 25 in a row, then capped for the day (reset ~10 PM CT). Gemini output needs stories/lf01-minefields/prep.py before tracing.
 
-Weekly: Friday digest to Matthew; Monday Studio numbers into research/ANALYTICS-<date>.md. Monthly: independent template audit of the last 10 uploads.
+Weekly: Friday digest to Matthew; Monday Studio measurements stay private on the Mac per Dec 20 direction. No new private figures in Git. Monthly: independent template audit of the last 10 uploads.
