@@ -3,3 +3,9 @@
 ## 2026-12-15 · Research passed
 
 [Topic PASS](../../research/TRIAL-TOPICS-REVIEW-2026-12-15.md), [claim table](../../research/australian-cash.md), [independent gate 2 PASS](review/research-v1.md). Pair the fingertip with Samoa's calendar. Limit the design to the next-generation notes. Connor recalls Christmas. His mother is the named petition starter. Credit their campaign without asserting that it caused the RBA’s tests. Attribute the washer result to the RBA. Do not imply the bumps are indestructible or the test reproduced an ordinary wash. Use original, generic drawings and recheck design references and reproduction requirements before art. Script and packaging next, conditional Dec 28 slot.
+
+## Dec 21 · Gate 3 PASS
+
+[Three cold openings](review/hook-comparison.md) favored the washer. [v1](review/script-v1.md) raised a timing ambiguity. [v2](review/script-v2.md) dated the series and passed fresh independent facts and listening. No Mac access. No new take or art. Conditional Dec 28.
+
+After nearer work, check local activity, existing takes, exports and Studio uploads. Compare any take to [these exact words](narration.txt) before generating anything. If needed, record a separate natural Darren v4 take at tempo 1.0 with processing off. Stage words.py with local Whisper and blips.py, audit alignment ≥0.95 and 45–60 s duration, then independent full listening including name and closing counts. Every detector flag needs resolution under gate 4. Never alter the audio. Before art recheck RBA design and reproduction rules. Only original unbranded diagrams.

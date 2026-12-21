@@ -16,10 +16,10 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 | 1 | push-bar | Short | 8 learn · public | [Why put a bar across a theatre exit?](https://youtube.com/shorts/-JOMYYPkGus) · [Dec 18 public check](../stories/push-bar/LOG.md) confirmed Dec 16 date, 27 views. [Private recovery pending](../stories/push-bar/LOG.md). Verify notices before publishing. No re-upload. Read day seven after release time or use exact window later. | Dec 21 / Dec 23 / Jan 13 |
 | 2 | oregon-picnic | Short | 4 voice | [Script and package passed](../stories/oregon-picnic/review/script-v2.md). [Check existing takes and uploads](../stories/oregon-picnic/LOG.md) before recording. Mac unavailable. Skip if incomplete at 2:30 PM CT. | Mon Dec 21 |
 | 4 | samoa-payday | Short | 3 script | [v4 reviewed](../stories/samoa-payday/review/script-v4.md). Hold for owner on earlier reviewer split. No voice yet. | Wed Dec 23 |
-| 4a | australian-cash | Short | 3 script | [Research passed](../stories/australian-cash/LOG.md). Credit the joint campaign separately from the RBA wash test. | Mon Dec 28 |
+| 4a | australian-cash | Short | 4 voice | [Exact v2 passed](../stories/australian-cash/review/script-v2.md). Check existing takes and uploads. Natural read and independent listening next. | Mon Dec 28 |
 | 5 | Grand Teton, Alaska checks, Boston courts | Shorts | 2 research | Topic pass only. Jan 11 filled separately. Upright stamp and NBA ball parked. | through Jan 18 |
 | 5 | Tim Hortons | Short | 3 script | [Historical Canadian settlement](../stories/tim-hortons/LOG.md). Compare openings. Two app offers. | Jan 11 |
-| 5 | Egg sling | Short | 2 research | [Inspection angle passed](../research/TRIAL-TOPICS-REVIEW-2026-12-18.md). Verify patent example and independent evidence. | Dec 30 |
+| 5 | Egg sling | Short | 3 script | [Inspection goal verified](../stories/egg-sling/LOG.md). Compare two grips on the same box. | Dec 30 |
 | 5 | Oregon Trail · could you really float a covered wagon? | Short | 3 script | [Meeker’s Snake River crossing](../stories/oregon-trail/LOG.md). Compare openings on the box carrying its wheels. | Jan 13 |
 | – | Petrov | Unassigned | backlog | Outside this trial. | – |
 | – | Mongols 1242 | Long | backlog | No second commission during the trial. | after pilot decision |
