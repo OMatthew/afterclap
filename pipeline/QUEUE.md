@@ -17,8 +17,8 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 | – | 25b-cia-vaccine | Short | 2 parked | Matthew approved parking after [two fact failures](../stories/25b-cia-vaccine/LOG.md). No voice or new work. | – |
 | 1 | push-bar | Short | 8 learn · public | Theatre exit · Public Dec 16. Day seven after 2:30 PM CT or exact report later. | Dec 23 / Jan 13 |
 | – | oregon-picnic | Short | parked | Dec 21 missed. Keep [v2](../stories/oregon-picnic/review/script-v2.md) for the archive. No catch-up. | – |
-| 2 | samoa-payday | Short | 7 release | v4. [Approved cut](../stories/samoa-payday/review/cut-v1.md). Check the existing upload. Never duplicate. | Wed Dec 23 |
-| 3 | australian-cash | Short | 7 release | [Approved cut](../stories/australian-cash/review/cut-v1.md). Check existing uploads and [release status](../stories/australian-cash/LOG.md) first. | Mon Dec 28 |
+| 2 | samoa-payday | Short | 7 scheduled | [Schedule verified](../stories/samoa-payday/review/release-v1.md) for Wednesday, December 23 at 2:30 PM CT. Recheck the pending Guidelines result before release. Then confirm public playback and collect private age reports. Do not re-upload. | Dec 24 / Dec 30 / Jan 20 |
+| 3 | australian-cash | Short | 7 scheduled | [Schedule verified](../stories/australian-cash/review/release-v1.md) for Monday, December 28 at 2:30 PM CT. Confirm public playback and collect private age reports. Do not re-upload. | Dec 29 / Jan 4 / Jan 25 |
 | 5 | Grand Teton, Alaska checks, Boston courts | Shorts | 2 research | Topic pass only. Jan 11 filled separately. Upright stamp and NBA ball parked. | through Jan 18 |
 | 5 | Tim Hortons | Short | 3 script | [Historical Canadian settlement](../stories/tim-hortons/LOG.md). Compare openings. Two app offers. | Jan 11 |
 | 5 | Egg sling | Short | 4 voice | [v3 passed](../stories/egg-sling/review/script-checks.md). Check existing work, then record and verify exact narration. | Dec 30 |

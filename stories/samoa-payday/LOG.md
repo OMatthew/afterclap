@@ -13,3 +13,7 @@
 Matthew resolved the earlier split in favor of [v4](review/script-v4.md). Exact script, [voice pass](review/voice-v4.md) and [independent art pass](review/art-v1.md). The date on the torn page reaches the payslip. The daily-interest ledger leaves the middle entry empty. Keep the loan condition audible and the employee’s regular shift explicit. Check retention from the early pay answer through the trade explanation and the second answer. This pair tests whether a viewer interested in how money works will want another story about it.
 
 [Independent cut SHIP](review/cut-v1.md) on the full master. Rechecked all links in the [description](description.txt) and the primary evidence Dec 22. [Release instructions](publish.md) apply only to the exact verified file.
+
+[Release verified](review/release-v1.md) for Wednesday, December 23 at 2:30 PM Central. Public playback pending. No repeat upload.
+
+[Title revision](review/title-v2.md) passed factual review. Only the title changed on the existing scheduled copy. An independent operator verified the new title and original schedule. Check the outstanding Guidelines result before release.

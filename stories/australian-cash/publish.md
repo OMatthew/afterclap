@@ -1,5 +1,7 @@
 # Why did Australia’s Reserve Bank wash banknotes?
 
+**[Scheduled](review/release-v1.md) for Monday, December 28 at 2:30 PM Central. Do not upload again.**
+
 **Release requires a signed independent [SHIP](review/cut-v1.md) on the exact export.** Check for a previous [release record](review/release-v1.md), draft, scheduled or public copy first. Never duplicate. Stop for any flag or restriction.
 
 - Use only Afterclap @afterclapstories, UCYfyFL3eQ9JbGIqsFAbvhDg. Fresh release helper only.

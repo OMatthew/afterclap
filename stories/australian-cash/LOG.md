@@ -15,3 +15,5 @@ After nearer work, check local activity, existing takes, exports and Studio uplo
 [v2](review/script-v2.md) unchanged. [Voice pass](review/voice-v2.md), then RBA design and reproduction guidance rechecked. Original plain slips, enlarged cross sections and an unnumbered gauge. No currency reproductions, logos or fabricated measurements. [Independent art pass](review/art-v1.md). The washer is a lab test. Look for viewers who stay from Connor’s Christmas story through the two profiles and can use the count at the end. Dime ridges is the natural next story.
 
 [Independent cut SHIP](review/cut-v1.md) on the full master. Rechecked all links in the [description](description.txt) and the primary evidence Dec 22. [Release instructions](publish.md) apply only to the exact verified file.
+
+[Release verified](review/release-v1.md) for Monday, December 28 at 2:30 PM Central. Public playback pending. No repeat upload.

@@ -1,10 +1,12 @@
-# Who owed what when Samoa skipped Friday?
+# What happened when a country skipped Friday?
+
+**[Scheduled](review/release-v1.md) for Wednesday, December 23 at 2:30 PM Central. Do not upload again.**
 
 **Release requires a signed independent [SHIP](review/cut-v1.md) on the exact export.** Check for a previous [release record](review/release-v1.md), draft, scheduled or public copy first. Never duplicate. Stop for any flag or restriction.
 
 - Use only Afterclap @afterclapstories, UCYfyFL3eQ9JbGIqsFAbvhDg. Fresh release helper only.
 - Schedule for Wednesday Dec 23, 2026 at 2:30 PM Central, Chicago UTC−06, 20:30 UTC. Choose zone first. Reopen and verify stored date, time, offset and status. Skip if missed.
-- Title — Who owed what when Samoa skipped Friday?
+- [Title](review/title-v2.md) — What happened when a country skipped Friday?
 - Master — `~/Movies/Afterclap/work/samoa-payday/v1/samoa-payday-master.mp4` · SHA-256 `ffee94ff0ee7da55a1ef9cef0cb3bd05fd159aabc87b09b0ff3acc4c3446b27a`.
 - Use [the description](description.txt) exactly, including the one AI footer. Historical claims. [Research record](../../research/samoa-payday.md).
 - Cover — [Friday shift?](out/samoa-payday-cover.jpg) if Studio allows. [Checksums](out/checksums.json). Captions burned in. English, Education, general audience, not made for kids, no paid promotion. AI Yes for realistic synthetic narration. Original stylized drawings.

@@ -99,6 +99,8 @@ Keep the existing Darren voice and settings from LEAD.md. Never retime, pitch-sh
 No music or obligatory sting. Let the last image and narration finish the Short. Keep source audio in longer films brief, clearly attributed and captioned.
 
 ## Hook and packaging
+
+- When a title feels narrow, compare one version built around the event itself with one built around a personal consequence. Keep the detail a stranger can picture. Let the cover and first spoken line add information. Use a place name up front when it helps sell the puzzle. Keep it early in the story either way. Check the full promise against the ending. See [Samoa](stories/samoa-payday/review/title-v2.md).
 - **Compare the openings before committing to one (Matthew, Dec 16).** Try distinct ways into the actual evidence, such as a familiar action, human stakes, a historical puzzle, a design constraint or a surprising consequence. Give independent cold readers the alternatives in different orders. Ask what they picture, why they would stay and what the film owes them. Choose the strongest honest promise. Log the tradeoff separately from the final script gate. Preferences are hypotheses to check against actual viewing and retention. See [push-bar](stories/push-bar/review/hook-comparison.md).
 - Give the viewer one recognizable image and a surprising relationship in the first two seconds. Let the red paint point to a clue. Spoken and visible questions may complement each other. Keep opening type short and legible on a phone.
 - Make stakes clear in the first ten seconds. End on the answer. The earlier #18–22 experiment is evaluated in the [channel review](research/CHANNEL-REVIEW-2026-12-15.md).
