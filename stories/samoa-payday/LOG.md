@@ -7,3 +7,9 @@
 ## Dec 21 · Script review · Hold for decision
 
 [Three opening comparisons](review/hook-comparison.md) favored the missing shift. [Earlier reviews](review/script-history.md) split over retention and whether “used to send” implied a change in email habits. One factual FIX. The source cannot establish a change. [Proposed v4](review/script-v4.md) omits the anecdote, answers wages early and passed fresh facts and cold review with one exit. Escalated earlier disagreement. No voice until resolved. Recheck any edits. Dec 23 only if all gates pass.
+
+## Dec 22 · Owner cleared v4
+
+Matthew resolved the earlier split in favor of [v4](review/script-v4.md). Exact script, [voice pass](review/voice-v4.md) and [independent art pass](review/art-v1.md). The date on the torn page reaches the payslip. The daily-interest ledger leaves the middle entry empty. Keep the loan condition audible and the employee’s regular shift explicit. Check retention from the early pay answer through the trade explanation and the second answer. This pair tests whether a viewer interested in how money works will want another story about it.
+
+[Independent cut SHIP](review/cut-v1.md) on the full master. Rechecked all links in the [description](description.txt) and the primary evidence Dec 22. [Release instructions](publish.md) apply only to the exact verified file.

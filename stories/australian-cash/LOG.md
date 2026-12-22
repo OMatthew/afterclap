@@ -9,3 +9,9 @@
 [Three cold openings](review/hook-comparison.md) favored the washer. [v1](review/script-v1.md) raised a timing ambiguity. [v2](review/script-v2.md) dated the series and passed fresh independent facts and listening. No Mac access. No new take or art. Conditional Dec 28.
 
 After nearer work, check local activity, existing takes, exports and Studio uploads. Compare any take to [these exact words](narration.txt) before generating anything. If needed, record a separate natural Darren v4 take at tempo 1.0 with processing off. Stage words.py with local Whisper and blips.py, audit alignment ≥0.95 and 45–60 s duration, then independent full listening including name and closing counts. Every detector flag needs resolution under gate 4. Never alter the audio. Before art recheck RBA design and reproduction rules. Only original unbranded diagrams.
+
+## Dec 22 · Production
+
+[v2](review/script-v2.md) unchanged. [Voice pass](review/voice-v2.md), then RBA design and reproduction guidance rechecked. Original plain slips, enlarged cross sections and an unnumbered gauge. No currency reproductions, logos or fabricated measurements. [Independent art pass](review/art-v1.md). The washer is a lab test. Look for viewers who stay from Connor’s Christmas story through the two profiles and can use the count at the end. Dime ridges is the natural next story.
+
+[Independent cut SHIP](review/cut-v1.md) on the full master. Rechecked all links in the [description](description.txt) and the primary evidence Dec 22. [Release instructions](publish.md) apply only to the exact verified file.

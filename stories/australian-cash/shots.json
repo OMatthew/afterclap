@@ -1,0 +1,333 @@
+{
+  "story": "australian-cash",
+  "question": "Why did Australia’s Reserve Bank wash banknotes?",
+  "audio": "voice.mp3",
+  "fps": 30,
+  "frames": 1563,
+  "duration": 52.1,
+  "scenes": [
+    {
+      "id": "drum",
+      "first": 1,
+      "last": 11,
+      "line": "Why did Australia’s Reserve Bank put banknotes through a washing machine?",
+      "start": 0,
+      "end": 5.94
+    },
+    {
+      "id": "coins",
+      "first": 12,
+      "last": 21,
+      "line": "Connor McLeod, who’s blind, could tell coins apart by touch.",
+      "start": 5.94,
+      "end": 10.3
+    },
+    {
+      "id": "gift",
+      "first": 22,
+      "last": 41,
+      "line": "He remembers getting banknotes for Christmas and having to ask his mum over and over how much they were worth.",
+      "start": 10.3,
+      "end": 16.88
+    },
+    {
+      "id": "petition",
+      "first": 42,
+      "last": 54,
+      "line": "Connor and his mum campaigned for marks you could feel on the notes.",
+      "start": 16.88,
+      "end": 21.02
+    },
+    {
+      "id": "pocket",
+      "first": 55,
+      "last": 64,
+      "line": "How well would those marks hold up in people’s pockets?",
+      "start": 21.02,
+      "end": 24.1
+    },
+    {
+      "id": "profiles",
+      "first": 65,
+      "last": 88,
+      "line": "The bank tested two kinds on sample notes. One was printed in raised ink. The other was a bump pressed into the note itself.",
+      "start": 24.1,
+      "end": 32.34
+    },
+    {
+      "id": "wash",
+      "first": 89,
+      "last": 98,
+      "line": "The bank used a special washing machine to simulate wear,",
+      "start": 32.34,
+      "end": 35.48
+    },
+    {
+      "id": "gauge",
+      "first": 99,
+      "last": 105,
+      "line": "then measured the height of the marks.",
+      "start": 35.48,
+      "end": 37.56
+    },
+    {
+      "id": "results",
+      "first": 106,
+      "last": 116,
+      "line": "In that test, the raised ink failed. The pressed bump passed.",
+      "start": 37.56,
+      "end": 42.32
+    },
+    {
+      "id": "edge",
+      "first": 117,
+      "last": 140,
+      "line": "On the Australian banknote series that started in twenty sixteen, count the bumps along one long edge. One means five dollars. Two means ten.",
+      "start": 42.32,
+      "end": 52.1
+    }
+  ],
+  "captions": [
+    {
+      "t0": 0,
+      "t1": 1.48,
+      "text": "Why did Australia’s"
+    },
+    {
+      "t0": 1.48,
+      "t1": 2.1999999999999997,
+      "text": "Reserve Bank"
+    },
+    {
+      "t0": 2.1999999999999997,
+      "t1": 3.32,
+      "text": "put banknotes"
+    },
+    {
+      "t0": 3.32,
+      "t1": 5.28,
+      "text": "through a washing machine?"
+    },
+    {
+      "t0": 5.880000000000001,
+      "t1": 6.920000000000001,
+      "text": "Connor McLeod,"
+    },
+    {
+      "t0": 6.920000000000001,
+      "t1": 7.9,
+      "text": "who’s blind,"
+    },
+    {
+      "t0": 7.9,
+      "t1": 8.84,
+      "text": "could tell coins apart"
+    },
+    {
+      "t0": 8.84,
+      "t1": 10.08,
+      "text": "by touch."
+    },
+    {
+      "t0": 10.24,
+      "t1": 10.639999999999999,
+      "text": "He remembers"
+    },
+    {
+      "t0": 10.639999999999999,
+      "t1": 11.459999999999999,
+      "text": "getting banknotes"
+    },
+    {
+      "t0": 11.459999999999999,
+      "t1": 12.02,
+      "text": "for Christmas"
+    },
+    {
+      "t0": 12.02,
+      "t1": 12.82,
+      "text": "and having to"
+    },
+    {
+      "t0": 12.82,
+      "t1": 13.36,
+      "text": "ask his mum"
+    },
+    {
+      "t0": 13.36,
+      "t1": 14.7,
+      "text": "over and over"
+    },
+    {
+      "t0": 14.7,
+      "t1": 15.26,
+      "text": "how much"
+    },
+    {
+      "t0": 15.26,
+      "t1": 16.5,
+      "text": "they were worth."
+    },
+    {
+      "t0": 16.82,
+      "t1": 17.62,
+      "text": "Connor and his mum"
+    },
+    {
+      "t0": 17.62,
+      "t1": 18.700000000000003,
+      "text": "campaigned for marks"
+    },
+    {
+      "t0": 18.700000000000003,
+      "t1": 19.42,
+      "text": "you could feel"
+    },
+    {
+      "t0": 19.42,
+      "t1": 20.6,
+      "text": "on the notes."
+    },
+    {
+      "t0": 20.96,
+      "t1": 21.5,
+      "text": "How well would"
+    },
+    {
+      "t0": 21.5,
+      "t1": 22.48,
+      "text": "those marks hold up"
+    },
+    {
+      "t0": 22.48,
+      "t1": 23.78,
+      "text": "in people’s pockets?"
+    },
+    {
+      "t0": 24.040000000000003,
+      "t1": 24.700000000000003,
+      "text": "The bank tested"
+    },
+    {
+      "t0": 24.700000000000003,
+      "t1": 25.400000000000002,
+      "text": "two kinds"
+    },
+    {
+      "t0": 25.400000000000002,
+      "t1": 26.360000000000003,
+      "text": "on sample notes."
+    },
+    {
+      "t0": 26.360000000000003,
+      "t1": 27.580000000000002,
+      "text": "One was printed"
+    },
+    {
+      "t0": 27.580000000000002,
+      "t1": 28.860000000000003,
+      "text": "in raised ink."
+    },
+    {
+      "t0": 28.860000000000003,
+      "t1": 29.96,
+      "text": "The other was a bump"
+    },
+    {
+      "t0": 29.96,
+      "t1": 32.04,
+      "text": "pressed into the note itself."
+    },
+    {
+      "t0": 32.28,
+      "t1": 33.28,
+      "text": "The bank used a special"
+    },
+    {
+      "t0": 33.28,
+      "t1": 34.04,
+      "text": "washing machine"
+    },
+    {
+      "t0": 34.04,
+      "t1": 35.419999999999995,
+      "text": "to simulate wear,"
+    },
+    {
+      "t0": 35.419999999999995,
+      "t1": 35.94,
+      "text": "then measured"
+    },
+    {
+      "t0": 35.94,
+      "t1": 37.480000000000004,
+      "text": "the height of the marks."
+    },
+    {
+      "t0": 37.5,
+      "t1": 38.48,
+      "text": "In that test,"
+    },
+    {
+      "t0": 38.48,
+      "t1": 39.26,
+      "text": "the raised ink"
+    },
+    {
+      "t0": 39.26,
+      "t1": 40.08,
+      "text": "failed."
+    },
+    {
+      "t0": 40.08,
+      "t1": 40.86,
+      "text": "The pressed bump"
+    },
+    {
+      "t0": 40.86,
+      "t1": 41.9,
+      "text": "passed."
+    },
+    {
+      "t0": 42.26,
+      "t1": 42.98,
+      "text": "On the Australian"
+    },
+    {
+      "t0": 42.98,
+      "t1": 43.82,
+      "text": "banknote series"
+    },
+    {
+      "t0": 43.82,
+      "t1": 44.72,
+      "text": "that started in"
+    },
+    {
+      "t0": 44.72,
+      "t1": 45.86,
+      "text": "twenty sixteen,"
+    },
+    {
+      "t0": 45.86,
+      "t1": 46.48,
+      "text": "count the bumps"
+    },
+    {
+      "t0": 46.48,
+      "t1": 48.38,
+      "text": "along one long edge."
+    },
+    {
+      "t0": 48.58,
+      "t1": 50.11,
+      "text": "One means five dollars."
+    },
+    {
+      "t0": 50.379999999999995,
+      "t1": 52.1,
+      "text": "Two means ten."
+    }
+  ],
+  "chapters": []
+}

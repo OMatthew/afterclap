@@ -15,3 +15,7 @@ Mac media and signed-in voice session unavailable here. No recording or art. Nex
 ## Dec 21 · Voice pending
 
 Approved narration unchanged. Mac takes, drafts and Studio status unknown. On connection check active work, existing recordings and uploads first. Compare each take to the approved text. Only if none fits, record one separate natural Darren v4 take at tempo 1.0 with processing off. Stage a copy of narration.txt with that take, run LEAD’s local words.py and blips.py, audit the timing and require ≥0.95, 45–60 s and a fresh full listen. Two independent listeners must clear any false alert. No art before passage. Dec 21 at 2:30 PM Central only. Skip if missed.
+
+## Dec 22 · Slot closed
+
+Dec 21 passed without the Short. No copy in Studio in today’s check. Park the reviewed v2 and keep the evidence. No catch-up release or recording.

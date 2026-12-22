@@ -1,39 +1,34 @@
-# Afterclap queue (updated 2026-12-21, ChatGPT lead)
+# Afterclap queue (updated 2026-12-22, ChatGPT lead)
 
-**Trial active** since Matthew’s Dec 15 approval. [Slots, budget and scorecard](TRIAL-2026-12-15.md) · [channel review](../research/CHANNEL-REVIEW-2026-12-15.md). One ChatGPT lead Mon/Wed/Fri 11:23 AM Central. The old Claude lead is paused. Two fully gated Shorts per week for five weeks, week six for measurement. Conditional Wed and Mon 2:30 PM Central slots. Skip missed slots. No catch-up posts.
+**Trial active** since Matthew’s Dec 15 approval. [Slots, budget and scorecard](TRIAL-2026-12-15.md) · [channel review](../research/CHANNEL-REVIEW-2026-12-15.md). Two fully gated Shorts per week for five weeks, week six for measurement. Conditional Wed and Mon 2:30 PM Central slots. Skip missed slots. No catch-up posts.
+
+[Dec 22 run and cumulative work ledger](RUNS-2026-12-22.md) · [Earlier runs](RUNS.md). Check this supplement before using the Dec 21 ledger total.
 
 Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn. Gates: research/AUTONOMY-PLAN.md.
 
 | Pri | Story | Format | Stage | Next action | Due |
 |---|---|---|---|---|---|
-| 1 | 22-lightning-mine | Short (feeds lf01) | 8 learn | Public Dec 2 (1Ekpquxtv38). Dec 7: 1,264 views, stayed 67.6%. Old v3 upload lcHt58t8TE4 Private: Matthew's to delete. Next: related video to lf01 when out | when lf01 is out |
-| 1a | 24-b59 | Short | 8 learn | Public Dec 4 (9QxTxK6bYao). Dec 14: 1,261 views, stayed 72.3%; 0 views in the last 48 h. Channel 69 views Dec 8-14 (nothing new since Dec 4) | weekly |
-| 1b | 20-first-sleep | Short | 8 learn | Public Nov 28 (7tonTaAymP4). Dec 7: 12 views. About eight starts came from the feed by Dec 15, too few for a conclusion. Not counted for the kill switch | weekly |
-| 1c | 21-turkey-pardon / 23-blue-hippo | Shorts | 8 learn | Stayed 43.9% / 38.0% (ANALYTICS-2026-11-30). Old private copy LdHCdWmI4QE: Matthew's to delete | weekly |
+| 1 | 22-lightning-mine | Short | 8 learn | Public Dec 2. Related video to lf01 when out. | when lf01 is out |
+| 1a | 24-b59 | Short | 8 learn | Public Dec 4. | weekly |
+| 1b | 20-first-sleep | Short | 8 learn | Public Nov 28. | weekly |
+| 1c | 21-turkey-pardon / 23-blue-hippo | Shorts | 8 learn | Review with the back catalogue. | weekly |
 | 3 | lf01-minefields | Long | 6 cut (held) | One [verified WHCA excerpt](../stories/lf01-minefields/review/archive-audio-2026-12-15.md) on disk. Acquire and inspect the two [official page excerpts](../stories/lf01-minefields/review/source-rights-2026-12-15.md). Check placement, captions and credits, render and recheck the full export independently. Refresh time-sensitive claims on upload day. Earlier SHIP covers the old version only. | hold |
 | – | Sounds-human study | Process | advisory | Use for specific edits. Blind authorship guesses and sentence counts do not decide release. | ongoing |
 | – | 25b-cia-vaccine | Short | 2 parked | Matthew approved parking after [two fact failures](../stories/25b-cia-vaccine/LOG.md). No voice or new work. | – |
-| 1 | push-bar | Short | 8 learn · public | [Why put a bar across a theatre exit?](https://youtube.com/shorts/-JOMYYPkGus) · [Dec 18 public check](../stories/push-bar/LOG.md) confirmed Dec 16 date, 27 views. [Private recovery pending](../stories/push-bar/LOG.md). Verify notices before publishing. No re-upload. Read day seven after release time or use exact window later. | Dec 21 / Dec 23 / Jan 13 |
-| 2 | oregon-picnic | Short | 4 voice | [Script and package passed](../stories/oregon-picnic/review/script-v2.md). [Check existing takes and uploads](../stories/oregon-picnic/LOG.md) before recording. Mac unavailable. Skip if incomplete at 2:30 PM CT. | Mon Dec 21 |
-| 4 | samoa-payday | Short | 3 script | [v4 reviewed](../stories/samoa-payday/review/script-v4.md). Hold for owner on earlier reviewer split. No voice yet. | Wed Dec 23 |
-| 4a | australian-cash | Short | 4 voice | [Exact v2 passed](../stories/australian-cash/review/script-v2.md). Check existing takes and uploads. Natural read and independent listening next. | Mon Dec 28 |
+| 1 | push-bar | Short | 8 learn · public | Theatre exit · Public Dec 16. Day seven after 2:30 PM CT or exact report later. | Dec 23 / Jan 13 |
+| – | oregon-picnic | Short | parked | Dec 21 missed. Keep [v2](../stories/oregon-picnic/review/script-v2.md) for the archive. No catch-up. | – |
+| 2 | samoa-payday | Short | 7 release | v4. [Approved cut](../stories/samoa-payday/review/cut-v1.md). Check the existing upload. Never duplicate. | Wed Dec 23 |
+| 3 | australian-cash | Short | 7 release | [Approved cut](../stories/australian-cash/review/cut-v1.md). Check existing uploads and [release status](../stories/australian-cash/LOG.md) first. | Mon Dec 28 |
 | 5 | Grand Teton, Alaska checks, Boston courts | Shorts | 2 research | Topic pass only. Jan 11 filled separately. Upright stamp and NBA ball parked. | through Jan 18 |
 | 5 | Tim Hortons | Short | 3 script | [Historical Canadian settlement](../stories/tim-hortons/LOG.md). Compare openings. Two app offers. | Jan 11 |
-| 5 | Egg sling | Short | 3 script | [Inspection goal verified](../stories/egg-sling/LOG.md). Compare two grips on the same box. | Dec 30 |
+| 5 | Egg sling | Short | 4 voice | [v3 passed](../stories/egg-sling/review/script-checks.md). Check existing work, then record and verify exact narration. | Dec 30 |
 | 5 | Oregon Trail · could you really float a covered wagon? | Short | 3 script | [Meeker’s Snake River crossing](../stories/oregon-trail/LOG.md). Compare openings on the box carrying its wheels. | Jan 13 |
 | – | Petrov | Unassigned | backlog | Outside this trial. | – |
 | – | Mongols 1242 | Long | backlog | No second commission during the trial. | after pilot decision |
 | – | 25-f-sound | Short | 3 parked | Four panel failures. Keep the research. | – |
 | - | 19-sliced-bread | Short | dropped | 4 panel fails on the reason line (v5: 5 of 5 exits on the money line). Drawings kept | - |
 | - | Black Friday | Short | dropped | Revisit Nov 2027 | - |
-| - | Reposts to TikTok/Instagram | - | blocked | Needs Matthew: TikTok signed in as afterclapstories; S20 unlocked for Instagram | when he does it |
 
-Numbers (Dec 15, research/ANALYTICS-2026-12-15.md): 69 views Dec 8-14 (2.5K the week before); 60 subs; no flags; auto dubbing banner still there.
+Cross-posts remain on hold. Preserve all earlier versions. No comment, deletion or account changes.
 
-Numbers (Dec 7, research/ANALYTICS-2026-12-07.md): 60 subs; 2.5K views Nov 30-Dec 6, 16.4 h; 24 stayed 72.4%, 22 67.6%; no flags. Studio shows auto dubbing newly enabled on the channel (left alone; mention to Matthew in the digest).
-
-Numbers (Dec 4, research/ANALYTICS-2026-12-04.md): 59 subs; 1.4K views Nov 27-Dec 3; 22 stayed 67.4%, so the run of under-50% Shorts is broken. Earlier (Nov 30, research/ANALYTICS-2026-11-30.md): 57 subs; 1.2K views Nov 23-29. Stayed-to-watch fell to 44% (21) and 38% (23): both lose viewers in the first seconds. Two under 50% in a row; the kill switch is three. 22 opens with paint moving in frame 1 and the blast by ~4 s.
-
-Images (2026-11-27): ChatGPT goes silent on image requests after a few per chat and refuses weapons/minefield scenes; Gemini made 25 in a row, then capped for the day (reset ~10 PM CT). Gemini output needs stories/lf01-minefields/prep.py before tracing.
-
-Weekly: Friday digest to Matthew; Monday Studio measurements stay private on the Mac per Dec 20 direction. No new private figures in Git. Monthly: independent template audit of the last 10 uploads.
+Weekly digest on Friday. Keep Studio data on the Mac. Monthly template audit of the latest ten uploads.

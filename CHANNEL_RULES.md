@@ -58,6 +58,15 @@ Viewers hear the script once, at Darren's pace, with an accent. After Short 05's
 - **Sound like a person.** The [study](research/SOUNDS-HUMAN-2026-12-02.md) is diagnostic. Vary rhythm, make causal links audible and give the narrator an observation worth making. Skip forced pronouns, asides, contractions, sentence quotas and obligatory questions. Never invent memories or testimony. Compare the last five openings and endings. An authorship guess is not a gate.
 - A fresh listener checks actual audio before drawings. Escalate disputed judgments to Matthew. Check comprehension cold after every substantive change.
 
+## What Afterclap brings to a story
+
+- Before drafting, write the one observation a viewer could take away from our telling. Put two pieces of evidence side by side, follow a consequence to someone’s pocket, or choose a standard and defend it. One missing Friday counted on a payslip and disappeared from a loan calculation. That comparison is the story.
+- A judgment should give viewers a reason they can weigh. For example, a mark on a banknote ought to be judged after the note has been carried around. Explain what the test actually measured. Distinguish our reading from the record. No invented personal experience, borrowed outrage or compulsory take. The neutrality and prediction rules below still apply.
+- A viewer can predict an outcome by looking at two possible grips on the same carton. Give enough evidence to make a choice and a beat to make it. Show the result in the film. Vary the structure. A question that could end any video can go.
+- When a viewer could add first-hand evidence or reasonably disagree, suggest one specific question privately to Matthew. Only he posts or replies. Give the ending to the answer.
+- At selection, name a plausible viewer, a real sign of interest and another story that viewer would choose. Ask cold readers who might get the link and why. Check actual viewing through the reveal, sharing, subscribing and returning separately when data allows. A tiny sample settles little.
+- Dec 22. Keep the absurdity experiment parked. The private Mars proof stays private.
+
 ## Story engine (from Kallaway's storytelling videos, 2026-10-19)
 Open on the puzzle, make the cause clear and give the viewer a reason to remember the answer. Use these checks on every script.
 - **Stakes in the first ~10 s.** Not just a question: someone who wanted something or stood to lose something (the gangs vs the householder; the city vs the kids). One plain clause is enough. No invented drama.

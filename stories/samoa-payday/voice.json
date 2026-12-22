@@ -1,0 +1,25 @@
+{
+  "script": "narration.txt",
+  "voice_id": "9TYDukkUVpJPDSIuv3ir",
+  "model_id": "eleven_v4",
+  "source": "Darren, native ElevenLabs v4 web take, version 2. Unprocessed.",
+  "take": "v4-B",
+  "stability": 0.5,
+  "similarity": 0.75,
+  "tempo": 1,
+  "duration_sec": 45.479125,
+  "sha256": "fece9d26d3f3b413640ebb252fe82b389712a271019d24750ed9d36c4c4658fa",
+  "match": 0.988,
+  "alignment": "small.en",
+  "flag_seconds": [
+    [
+      2.29,
+      2.29
+    ],
+    [
+      39.39,
+      39.43
+    ]
+  ],
+  "unresolved": 0
+}
