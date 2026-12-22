@@ -3,23 +3,14 @@
   "voice_id": "9TYDukkUVpJPDSIuv3ir",
   "model_id": "eleven_v4",
   "source": "Darren, native ElevenLabs v4 web take, version 2. Unprocessed.",
-  "take": "v4-B",
+  "take": "v5-B",
   "stability": 0.5,
   "similarity": 0.75,
   "tempo": 1,
-  "duration_sec": 45.479125,
-  "sha256": "fece9d26d3f3b413640ebb252fe82b389712a271019d24750ed9d36c4c4658fa",
-  "match": 0.988,
+  "duration_sec": 46.02775,
+  "sha256": "26aaa0c31d3c6efae991940c66c8e3b05abc7db17cbb8282b0e137f292e919cd",
+  "match": 0.977,
   "alignment": "small.en",
-  "flag_seconds": [
-    [
-      2.29,
-      2.29
-    ],
-    [
-      39.39,
-      39.43
-    ]
-  ],
+  "flag_seconds": [],
   "unresolved": 0
 }

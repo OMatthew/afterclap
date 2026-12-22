@@ -43,10 +43,10 @@ const scenes=specs.map(([first,id],i)=>{
  const last=(specs[i+1]?.[0]||tokens.length+1)-1;
  return {id,first,last,line:tokens.slice(first-1,last).join(' '),start:i?t(first):0,end:specs[i+1]?t(last+1):duration};
 });
-const breaks=[4,7,10,13,15,18,22,24,28,31,35,38,40,43,46,50,54,58,60,63,66,69,73,75,79,81,84,88,93,98,101,104,107,110,112,115,119,121,124,127,130];
+const breaks=[3,5,10,13,15,18,22,24,28,31,35,38,40,43,46,50,54,58,60,63,66,69,73,75,79,81,84,88,93,98,101,104,107,110,112,115,119,121,124,127,130];
 const caps=breaks.map((b,i)=>{
  const a=(breaks[i-1]||0)+1;
- return {t0:Math.max(0,t(a)-.06),t1:Math.min(end(b)+.55,b===tokens.length?duration:t(b+1)-.06),text:tokens.slice(a-1,b).join(' ')};
+ return {t0:Math.max(0,t(a)-.06),t1:Math.min(end(b)+(b===10?1.16:.55),b===tokens.length?duration:t(b+1)-.06),text:tokens.slice(a-1,b).join(' ')};
 });
 assert.strictEqual(caps.map(c=>c.text).join(' '),tokens.join(' '));
 const pi=Math.PI, tau=2*pi,cos=Math.cos,sin=Math.sin;
@@ -175,7 +175,7 @@ function draw(g,sc,q,cover){
  }
  switch(sc.id){
  case 'shift':{
-   const f=cover?0:u(.46,2.10),h=cover?0:u(2.8,4.1);
+   const f=cover?0:u(t(3),end(5)),h=cover?0:u(t(6),end(10)+.44);
    shadow(398,662,264);
    clock(363,408,1.15,-1.5+.87*f+.34*h);
    at(604,194,1,.1,()=>{
@@ -189,16 +189,16 @@ function draw(g,sc,q,cover){
    if(h>.7){L(778,409,842,381);F(788,438,855,427);F(787,469,830,479)}
    break}
  case 'midnight':{
-   const mid=u(7.35,9.02),fly=u(9.0,10.55);
+   const mid=u(t(17),t(22)+.23),fly=u(t(22)+.22,t(28)+.21);
    arc(176,139,66,67,.1,4.85,6);pen([[185,73],[147,114],[149,156],[183,184],[215,183],[242,145]],5);
    for(let [x,y] of [[87,242],[254,89],[361,124],[745,210],[794,74]]){F(x-10,y,x+11,y);F(x,y-14,x,y+15)}
    palm(741,612,1.18,.11);F(145,612,846,613);F(201,627,818,627);
    clock(391,405,.96,-1.1*(1-mid));
-   if(q>=8.9&&q<9.8){L(208,194,171,153);L(557,196,586,154);F(584,221,633,208)}
+   if(q>=t(22)+.14&&q<end(24)){L(208,194,171,153);L(557,196,586,154);F(584,221,633,208)}
    if(fly<1){leaf(654-535*fly,516-660*fly,.97,-.16-1.6*fly);if(fly>.04)F(733-525*fly,577-620*fly,776-514*fly,624-620*fly)}
    break}
  case 'wages':{
-   const move=u(13.83,15.63),add=u(15.58,16.32);
+   const move=u(t(37),t(42)+.25),add=u(t(42),t(46)+.08);
    shadow(452,653,322);
    at(395,380,1.17,-.07,()=>{
     box(-239,-203,530,375);F(-240,-201,24,0,292,-195);
@@ -208,32 +208,32 @@ function draw(g,sc,q,cover){
    coins(757,592,2+Math.floor(add*2.99),1.25);
    break}
  case 'interest':{
-   const h=u(19.4,21.7);
+   const h=u(t(53),t(61));
    shadow(466,620,350);bank(422,361,1.2);
    coins(203,648,3,1.06);coins(343,668,2,.86);
    leaf(744-21*h,510-250*h,1.18,-.12+.22*h);
    break}
  case 'offices':{
    // Parallel counters on different working days, realignment is conceptual.
-   const open=u(24.2,25.35),close=u(26.7,27.5),switching=u(30.25,32.62),both=u(32.6,33.9);
+   const open=u(t(67)-.1,t(73)),close=u(t(76)-.12,t(79)+.26),switching=u(t(86),end(93)),both=u(t(94),t(98));
    const a=448-440*switching;
    for(let i=0;i<11;i++)F(a,91+51*i,a-1,124+51*i);
    shop(263,420,.87,1-open,true);
    shop(691,420,.99,close*(1-both),false);
-   const px=260+423*ease(q,26.08,27.5)-215*both;
-   dot(g,px,113-28*sin(pi*switching),23,q-23.1,arrive*(1-lift));
-   if(q>32.55){let k=u(32.55,33.54);pen([[267,185],[311,151],[363,129],[418,113],[522,114],[595,137],[661,176]],5,null,k);if(k>.96){L(661,176,617,180);L(661,176,648,143)}}
+   const px=260+423*ease(q,t(74),t(79)+.26)-215*both;
+   dot(g,px,113-28*sin(pi*switching),23,q-sc.start+.12,arrive*(1-lift));
+   if(q>t(94)){let k=u(t(94),t(97)+.24);pen([[267,185],[311,151],[363,129],[418,113],[522,114],[595,137],[661,176]],5,null,k);if(k>.96){L(661,176,617,180);L(661,176,648,143)}}
    break}
  case 'loan':{
    bank(457,176,.61);box(110,351,697,292);box(120,341,697,289);
    for(let x of [350,578])L(x,341,x,629);
    for(let y of [398,566])F(122,y,815,y);
    for(let x of [233,461,690]){F(x-50,369,x+53,368);F(x-64,593,x+65,593)}
-   const k=u(37.95,38.73),m=u(39.52,40.18);
+   const k=u(t(111)-.25,end(112)-.04),m=u(t(113)-.1,t(115)+.44);
    const tick=(x,h)=>pen([[x-60,488],[x-24,528],[x+62,425]],12,null,h);
    tick(233,k);tick(690,m);
-   const v=u(38.81,39.84);
-   dot(g,234+457*v,528-114*sin(pi*v),21,q-37.5,k*(1-lift));
+   const v=u(t(112)+.17,t(115)+.04);
+   dot(g,234+457*v,528-114*sin(pi*v),21,q-t(111)+.52,k*(1-lift));
    break}
  case 'accounts':{
    // Pay still has the date. The matching hole in the loan book stays empty.
@@ -241,11 +241,11 @@ function draw(g,sc,q,cover){
    box(557,380,259,264);F(557,465,815,465);F(557,558,815,558);
    for(let h of [423,598])L(644,h,668,h+25,726,h-26);
    for(let i=0;i<4;i++){F(621+36*i,483,637+36*i,483);F(621+36*i,540,637+36*i,540)}
-   const back=u(41.35,42.97);
+   const back=u(t(117),t(124));
    leaf(458-288*back,63+319*back,.69-.41*back,.07-.14*back);
    coins(338,585,3,.96);coins(455,611,2,.8);
-   const r=u(43.48,44.85);
-   if(r>0)dot(g,672+167*sin(pi*r),442+179*r,20,q-43.44,Math.min(1,r*9));
+   const r=u(t(125),t(130)+.15);
+   if(r>0)dot(g,672+167*sin(pi*r),442+179*r,20,q-t(125)+.05,Math.min(1,r*9));
    break}
  }
 }
@@ -281,7 +281,7 @@ async function painter(){
 async function proof(dir){
  fs.mkdirSync(dir,{recursive:true});
  const frame=await painter();
- for(const q of ['cover',0,1.7,4.4,7.6,9.6,10.97,12.8,16.4,20.5,25.8,28.7,32.2,34.6,38.82,40.45,42.95,45.25]){
+ for(const q of ['cover',0,1.7,3.3,4.4,7.6,9.6,11.1,12.8,16.9,20.5,26,28.7,32.2,34.6,39.56,40.97,43.56,45.7]){
    const f=frame(q==='cover'?0:q,q==='cover');
    fs.writeFileSync(path.join(dir,q+'.jpg'),f.toBuffer('image/jpeg',92));
  }
@@ -297,4 +297,3 @@ async function proof(dir){
 }
 module.exports={painter,scenes,fps,frames,duration,caps};
 if(require.main===module)proof(process.argv[2]).catch(e=>{console.error(e);process.exitCode=1});
-

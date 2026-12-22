@@ -16,7 +16,7 @@ async function run(){
  }
  const frame=await painter();
  fs.writeFileSync(dest('-cover.jpg'),frame(0,true).toBuffer('image/jpeg',95));
- const plan={story:stem,question:'Who owed what when Samoa skipped Friday?',audio:'voice.mp3',fps,frames,duration,scenes,captions,chapters:[]};
+ const plan={story:stem,question:'What happened when a country skipped Friday?',audio:'voice.mp3',fps,frames,duration,scenes,captions,chapters:[]};
  fs.writeFileSync(path.join(__dirname,'shots.json'),JSON.stringify(plan,null,2)+'\n');
  writeSidecars(plan,output,stem);
  const enc=(crf,preset,file)=>['-map','0:v','-map','1:a','-c:v','libx264','-crf',String(crf),'-threads','3','-preset',preset,

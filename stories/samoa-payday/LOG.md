@@ -17,3 +17,11 @@ Matthew resolved the earlier split in favor of [v4](review/script-v4.md). Exact 
 [Release verified](review/release-v1.md) for Wednesday, December 23 at 2:30 PM Central. Public playback pending. No repeat upload.
 
 [Title revision](review/title-v2.md) passed factual review. Only the title changed on the existing scheduled copy. An independent operator verified the new title and original schedule. Check the outstanding Guidelines result before release.
+
+## Dec 22 · The viewer’s missing pay
+
+Matthew asked to replace the opening before the scheduled release. [v5](review/script-v5.md) asks “If your country skipped Friday, would you still get paid?” The remaining 120 words, title, cover and description are unchanged. The cover image is byte-identical. See the [fresh script and listening checks](review/script-voice-v5.md), [motion check](review/art-v2.md) and [full export decision](review/cut-v2.md).
+
+The second complete take keeps one consistent voice. The new 46.50-second master uses the natural read with no retiming. All 41 caption cues follow it. The presenter finishes the question before the calendar turns. The old master and its materials are preserved locally. All three source links opened again on Dec 22.
+
+Only the second export is intended for release. Refer to the [replacement record](review/release-v2.md) before taking any action. No further uploads. Treat this as a single release with no audience comparison to the private first version.
