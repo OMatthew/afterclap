@@ -46,3 +46,7 @@ Recover the first 24 hours in Studio if available. Keep the Dec 18 observation s
 ## Dec 21 · Measurement outstanding
 
 No signed-in channel verification. No new observation or clearance. A read-only helper on the Mac should verify the exact channel, notices and release time, recover the first 24 hours if possible and collect Dec 14–20 privately. Keep viewing, sharing, subscriptions and returning viewers separate. Day seven after actual release time Dec 23 or exact window later.
+
+## Dec 23 · Before the day-seven window closed
+
+The Dec 22 supplement records private weekly recovery. Check those records before collecting more. Retrieve the exact first seven days after the actual anniversary and examine the demonstration at 39.26–48.21 separately from initial interest, sharing, subscriber gains and channel returns. No early count substituted.

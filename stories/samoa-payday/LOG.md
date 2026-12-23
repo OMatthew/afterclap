@@ -25,3 +25,9 @@ Matthew asked to replace the opening before the scheduled release. [v5](review/s
 The second complete take keeps one consistent voice. The new 46.50-second master uses the natural read with no retiming. All 41 caption cues follow it. The presenter finishes the question before the calendar turns. The old master and its materials are preserved locally. All three source links opened again on Dec 22.
 
 Only the second export is intended for release. Refer to the [replacement record](review/release-v2.md) before taking any action. No further uploads. Treat this as a single release with no audience comparison to the private first version.
+
+## Dec 23 · Pre-release check blocked
+
+The [replacement record](review/release-v2.md) and [superseded record](review/release-v1.md) are Dec 22 evidence only. The Mac archive was unavailable and Studio required sign-in. Matthew alerted before the slot. No live confirmation of either file, notices, restrictions or final checks. No upload or changes.
+
+Reopen both in the exact channel by filename. Only samoa-payday-v5-opening.mp4 with the pay question belongs in the Dec 23 2:30 PM Chicago slot. Preserve samoa-payday-master.mp4 privately without a date. Verify the delayed copyright result on the replacement and Guidelines on the original, plus both checks on each. Stop and alert on any discrepancy. After the slot check actual public playback and record the release time privately. No catch-up.

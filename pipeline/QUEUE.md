@@ -1,8 +1,8 @@
-# Afterclap queue (updated 2026-12-22, ChatGPT lead)
+# Afterclap queue (updated 2026-12-23, ChatGPT lead)
 
 **Trial active** since Matthew’s Dec 15 approval. [Slots, budget and scorecard](TRIAL-2026-12-15.md) · [channel review](../research/CHANNEL-REVIEW-2026-12-15.md). Two fully gated Shorts per week for five weeks, week six for measurement. Conditional Wed and Mon 2:30 PM Central slots. Skip missed slots. No catch-up posts.
 
-[Dec 22 run and cumulative work ledger](RUNS-2026-12-22.md) · [Earlier runs](RUNS.md). Check this supplement before using the Dec 21 ledger total.
+[Dec 22 run and cumulative work ledger](RUNS-2026-12-22.md) · [Dec 23 and earlier runs](RUNS.md). Check this supplement before using the Dec 21 ledger total.
 
 Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn. Gates: research/AUTONOMY-PLAN.md.
 
@@ -17,10 +17,11 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 | – | 25b-cia-vaccine | Short | 2 parked | Matthew approved parking after [two fact failures](../stories/25b-cia-vaccine/LOG.md). No voice or new work. | – |
 | 1 | push-bar | Short | 8 learn · public | Theatre exit · Public Dec 16. Day seven after 2:30 PM CT or exact report later. | Dec 23 / Jan 13 |
 | – | oregon-picnic | Short | parked | Dec 21 missed. Keep [v2](../stories/oregon-picnic/review/script-v2.md) for the archive. No catch-up. | – |
-| 2 | samoa-payday | Short | 7 scheduled | [Replacement verified](../stories/samoa-payday/review/release-v2.md) · Dec 23 at 2:30 PM CT. Only samoa-payday-v5-opening.mp4 should release. Original private. Check pending copyright result before release and public playback afterward. No new upload. | Dec 23 / Dec 24 / Dec 30 / Jan 20 |
+| 2 | samoa-payday | Short | 7 recheck blocked | [Dec 22 replacement record](../stories/samoa-payday/review/release-v2.md) · Dec 23 at 2:30 PM CT. Only samoa-payday-v5-opening.mp4 should release. Dec 23 live verification blocked, owner alerted. Verify original private with no date, both checks and restrictions on both files, then public playback. No new upload. | Dec 23 / Dec 24 / Dec 30 / Jan 20 |
 | 3 | australian-cash | Short | 7 scheduled | [Schedule verified](../stories/australian-cash/review/release-v1.md) for Monday, December 28 at 2:30 PM CT. Confirm public playback and collect private age reports. Do not re-upload. | Dec 29 / Jan 4 / Jan 25 |
-| 5 | Grand Teton, Alaska checks, Boston courts | Shorts | 2 research | Topic pass only. Jan 11 filled separately. Upright stamp and NBA ball parked. | through Jan 18 |
-| 5 | Tim Hortons | Short | 3 script | [Historical Canadian settlement](../stories/tim-hortons/LOG.md). Compare openings. Two app offers. | Jan 11 |
+| 5 | Alaska checks, Boston courts | Shorts | 2 research | Topic pass only. Jan 11 filled separately. Upright stamp and NBA ball parked. | through Jan 18 |
+| 5 | Grand Teton | Short | 3 script | [Research passed](../stories/grand-teton/LOG.md). Compare park boundary and funding gap openings. | Jan 4 |
+| 5 | Tim Hortons | Short | 4 voice | [v4 passed](../stories/tim-hortons/review/script-v4.md). Check for existing work before recording. Two separate offers. | Jan 11 |
 | 5 | Egg sling | Short | 4 voice | [v3 passed](../stories/egg-sling/review/script-checks.md). Check existing work, then record and verify exact narration. | Dec 30 |
 | 5 | Oregon Trail · could you really float a covered wagon? | Short | 3 script | [Meeker’s Snake River crossing](../stories/oregon-trail/LOG.md). Compare openings on the box carrying its wheels. | Jan 13 |
 | – | Petrov | Unassigned | backlog | Outside this trial. | – |

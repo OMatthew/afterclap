@@ -1,0 +1,20 @@
+# Grand Teton · The square inside the park · Dec 23, 2026
+
+[Selection](TRIAL-TOPICS-REVIEW-2026-12-15.md) · [Story log](../stories/grand-teton/LOG.md)
+
+Keep the outer line still. A visitor tracing the park on a map could reasonably think the park owned everything inside. Trace a pronghorn's route across the square before showing who owned it. The animal could already cross. The sale changed who controlled the land along its route.
+
+| When | Evidence | Limits |
+|---|---|---|
+| 2003 to 2024 | [Public Law 108-32 §§3–5](https://www.govinfo.gov/content/pkg/PLAW-108publ32/pdf/PLAW-108publ32.pdf), [Interior](https://www.doi.gov/node/61081) and [WyoFile](https://wyofile.com/after-decades-of-political-maneuvering-grand-teton-buys-wyomings-kelly-parcel-today/) distinguish Wyoming’s 640-acre Kelly parcel inside Grand Teton’s exterior boundary from federal ownership. Wyoming held this square mile for schools. | Draw ownership separately from the boundary. Avoid suggesting the entire park was bought or every right transferred. |
+| 2022 appraisal and 2024 terms | [Wyoming session laws, ch. 118 §324](https://wyoleg.gov/2024/SessionLaws.pdf#page=352) set a $100 million floor for this direct sale and allowed outside funding. The [published agreement, pp. 2–3, 5](https://wyofile.com/wp-content/uploads/2024/12/Kelly-Parcel-sales-agreement2.pdf#page=2) puts the federal contribution at the [$62,425,000 appraisal](https://wyofile.com/wp-content/uploads/2023/10/2022-Kelly-Appraisal-Report_Redacted-for-State-Release-1.pdf#page=7) and the gap at $37,575,000. [Appraisal reporting](https://wyofile.com/up-for-auction-could-a-corner-lot-in-grand-teton-national-park-really-be-developed/) | The posted agreement has blank signatures. Use it for the terms, never as proof of closing. It excludes mineral rights. Avoid generalizing about federal purchasing rules. |
+| Dec 27–30, 2024 | [Governor’s certification](https://wyofile.com/kelly-parcel-sale-clears-last-key-hurdle-with-gordons-certification/) also mattered. [Interior](https://www.doi.gov/node/61081), the [Foundation](https://www.gtnpf.org/blog-post/kelly-parcel-purchased-and-preserved-in-grand-teton-national-park) and [WyoFile](https://wyofile.com/after-decades-of-political-maneuvering-grand-teton-buys-wyomings-kelly-parcel-today/) document the Dec 30 purchase. About $62.4 million came from the Land and Water Conservation Fund and the Grand Teton National Park Foundation raised about $37.6 million privately. | Explain the gap with two parts of one price. Pledges included multi-year commitments backed by bridge financing. Money alone did not satisfy every condition. The 2026 completion deadline is historical. |
+| Dec 2024 | §324(a) directs the proceeds to the common school account of the permanent land fund. [Wyoming Public Radio](https://www.wyomingpublicmedia.org/natural-resources-energy/2024-12-30/wyoming-intends-to-buy-federal-land-with-kelly-parcel-sale-funds) described a possible later investment. Interior identifies a migration corridor used by pronghorn, elk and mule deer. | No classroom windfall, guaranteed subdivision, blocked route or claim about later purchases. |
+
+## Audience and production
+
+The [public lands discussion](https://www.reddit.com/r/PublicLands/comments/1ekp1y6) and the participation reported by Interior suggest a real argument over use of public land. A map reader who shares a park trip with friends might also choose the Oregon Trail crossing. A familiar Western landscape hides a practical problem in each.
+
+Indexed YouTube results included [general inholdings](https://www.youtube.com/watch?v=iz_D7VXV6KI), [sale approval](https://www.youtube.com/watch?v=zCwrfWPmlJc) and a [trust-land forum](https://www.youtube.com/watch?v=Nj0DkFH2ooM). No exact match found for the fixed outline plus the funding gap. Search coverage is incomplete. Compare the boundary and funding openings before drafting.
+
+Draw a fresh map using §324(c) and the agreement exhibit for geography. No borrowed art or news footage. Stick to historical facts. Reopen sources before scripting and check any current access claim separately.

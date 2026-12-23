@@ -1,0 +1,10 @@
+Back in twenty nineteen, how could Tim Hortons tell when your phone was near a rival coffee shop?
+Your phone could be in your pocket.
+If you’d allowed location access, the Tim Hortons app could keep tracking you while you weren’t using it.
+The app sent location data to a company called Radar.
+Tim Hortons chose nine competitors, and Radar logged when phones crossed invisible lines around their shops.
+A crossing could suggest a visit, but it couldn’t prove you’d even gone inside.
+That background tracking ended in June twenty twenty.
+Years later, some of the people who’d been tracked got two offers in the Tim Hortons app.
+Both were part of a settlement approved by a Canadian court.
+Along with steps to erase location data, the settlement offered customers a hot drink and a baked good.
