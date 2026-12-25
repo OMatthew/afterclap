@@ -13,3 +13,7 @@ Two readers chose the grip puzzle and one chose the opinion. Try the puzzle firs
 ## Dec 22 · [Gate 3 passed](review/script-checks.md)
 
 The v3 opinion gives a reason before the lift. A fresh checker confirmed the final two source links and labels. Exact narration, title and cover approved for voice. No audio, art or upload yet. Keep the Dec 30 slot conditional. Verify takes and existing uploads first.
+
+## Dec 25 · Voice access pending
+
+Dec 30 at risk. Last confirmed stage is the v3 script. No Mac or signed-in Studio access to establish whether any takes, masters or uploads exist. Check all three first. If none, record the approved narration at natural speed and run gate 4 before art. Skip the slot if the remaining gates cannot clear in time.

@@ -31,3 +31,9 @@ Only the second export is intended for release. Refer to the [replacement record
 The [replacement record](review/release-v2.md) and [superseded record](review/release-v1.md) are Dec 22 evidence only. The Mac archive was unavailable and Studio required sign-in. Matthew alerted before the slot. No live confirmation of either file, notices, restrictions or final checks. No upload or changes.
 
 Reopen both in the exact channel by filename. Only samoa-payday-v5-opening.mp4 with the pay question belongs in the Dec 23 2:30 PM Chicago slot. Preserve samoa-payday-master.mp4 privately without a date. Verify the delayed copyright result on the replacement and Guidelines on the original, plus both checks on each. Stop and alert on any discrepancy. After the slot check actual public playback and record the release time privately. No catch-up.
+
+## Dec 25 · Public listing only
+
+[Afterclap Shorts](https://www.youtube.com/@afterclapstories/shorts) showed one [Samoa listing](https://www.youtube.com/shorts/5Bv1RAOG3X0) dated Dec 23, with the expected title, description footer, disclosure and related dime Short. Playback buffered through one reload. Neither the title nor cover identifies the file. Do not infer the opening or the other copy’s status.
+
+Match the public ID to the signed records on the Mac. In Studio verify both filenames, visibility and timing, restrictions and both final checks. Confirm the v5 pay question in playback and recover the exact first day privately. Signed-in access and the Mac were unavailable. No changes or new upload.
