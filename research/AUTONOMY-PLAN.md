@@ -21,10 +21,19 @@ Nothing shipped from Nov 13 to Nov 20: the planned Shorts (sliced bread, turkey 
 | 4. Voice | Maker and fresh listener | Approve actual audio, names, pace, words.py match ≥0.95, zero unresolved blips and duration 45–60 s for Shorts or 8–11 minutes for longs. Never retime. |
 | 5. Art | Artist and fresh visual reviewer | Start after voice approval. Inspect all traces, characters, hands, phone-size clarity and paint travel. No red on faces or near mouths. |
 | 6. Cut | Independent full-cut reviewer | Match captions word for word, check sources, numbers, art, paint paths and first frame, watch and hear the entire exact export and record SHIP. Recheck all affected gates after a change. |
-| 7. Publish | fresh low-cost helper | Account and channel checks; title and cover don't answer the question; disclosure footer; time-sensitive line re-checked that day |
+| 7. Publish | fresh low-cost helper | Account and channel checks; title and cover leave the payoff open and the film earns any bold claim; disclosure footer; time-sensitive line re-checked that day |
 | 8. Learn | lead, weekly | Studio numbers into `research/ANALYTICS-*.md`; what to keep or change, decided on data from at least 5 uploads, not one |
 
 Each reviewer must be independent of the maker. Log version, evidence and verdict. A failed gate sends the story back one stage with the reason written down. Two fails at the same gate, or reviewers who disagree, goes to Matthew as a short written choice.
+
+### Reviewing an argument (Dec 25, 2026)
+
+Use the [channel guidance](../CHANNEL_RULES.md#long-form-essays-and-strong-opinions-matthew-dec-25-2026) within the existing gates. For long films, read the [case study](../reference/long-form.md) before selection.
+
+1. At selection, ask what the historical evidence changes about a present-day question. A comparison can be illuminating even when neither event caused the other.
+2. In the claim table, separate the sourced facts from our interpretation or forecast. Check the strongest objection. For a forecast, record the basis, the time horizon and an observable result that would count against it.
+3. Ask cold readers what the title promised, which scene delivered it and where our judgment began. Ask the checker to identify any unsupported premise, misleading omission or implied certainty. Reviewers can disagree with the conclusion and still pass a well-supported argument. Distinguish that from conflicting gate verdicts, which still go to Matthew.
+4. At the learning stage, revisit dated predictions when the evidence is available. Record misses as well as hits.
 
 ### Voice detector decisions
 

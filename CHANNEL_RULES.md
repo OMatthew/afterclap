@@ -6,6 +6,10 @@ Started 2026-10-05.
 ## What the channel is
 Vertical Shorts (45–60 s) and one long pilot. Answer an everyday question or a question about a consequential decision with a true chain of cause and effect. Wonder and dry wit. No morals.
 
+**Understanding the modern world through the strange, forgotten and surprisingly relevant stories of the past.**
+
+Afterclap has a second meaning for us. Something starts long ago and you can still hear the echo today. Sometimes we can trace a decision all the way to the present. Sometimes two people centuries apart face the same choice. Tell viewers which connection we found.
+
 ## The groove check (Matthew's rule)
 At every key decision (story, angle, hook, title, visual, music, name), ask: **"Is this what most AI would choose?"** If yes, choose something less obvious.
 - Keep a running groove list (see `research/STORY_BANK.md`). Stories on it are out.
@@ -24,7 +28,7 @@ Each story stands alone. Plan connections when they are real and pay off any tea
 - **Deliberate exceptions** (same look, feel and purpose): entry-point videos in a slightly different format that welcome new viewers into the thread, and special standalone Shorts. They sit outside the numbered thread.
 
 ## Accuracy
-- Every claim in a script has a source in that video's fact table. Two independent reliable sources for the central link.
+- Source every factual claim in the fact table, including the premises behind an opinion or forecast. Two independent reliable sources for the central link.
 - Hedge causality: "part of the reason," "lined up with." Never "all because."
 - If the popular version is a myth, say so or skip it.
 - **True, not timid (Matthew, 2026-10-09).** Pick the most interesting phrasing that is still true. Hedge claims of cause ("partly because"), not every noun: "Why was margarine once dyed pink?" beats "Why did some states want margarine dyed pink?", and "Why is old glass purple?" doesn't claim all old glass is. A title or line only needs a hedge when a fair viewer would hear it as false without one.
@@ -61,7 +65,7 @@ Viewers hear the script once, at Darren's pace, with an accent. After Short 05's
 ## What Afterclap brings to a story
 
 - Before drafting, write the one observation a viewer could take away from our telling. Put two pieces of evidence side by side, follow a consequence to someone’s pocket, or choose a standard and defend it. One missing Friday counted on a payslip and disappeared from a loan calculation. That comparison is the story.
-- A judgment should give viewers a reason they can weigh. For example, a mark on a banknote ought to be judged after the note has been carried around. Explain what the test actually measured. Distinguish our reading from the record. No invented personal experience, borrowed outrage or compulsory take. The neutrality and prediction rules below still apply.
+- A judgment should give viewers a reason they can weigh. For example, a mark on a banknote ought to be judged after the note has been carried around. Explain what the test actually measured. Distinguish our reading from the record. No invented personal experience, borrowed outrage or compulsory take. Give a well-informed take room to be bold.
 - A viewer can predict an outcome by looking at two possible grips on the same carton. Give enough evidence to make a choice and a beat to make it. Show the result in the film. Vary the structure. A question that could end any video can go.
 - When a viewer could add first-hand evidence or reasonably disagree, suggest one specific question privately to Matthew. Only he posts or replies. Give the ending to the answer.
 - At selection, name a plausible viewer, a real sign of interest and another story that viewer would choose. Ask cold readers who might get the link and why. Check actual viewing through the reveal, sharing, subscribing and returning separately when data allows. A tiny sample settles little.
@@ -76,6 +80,14 @@ Open on the puzzle, make the cause clear and give the viewer a reason to remembe
 - **Rhythm.** Put each sentence on its own line; if the line lengths all look the same, vary them: one short line after a long one lands the turn.
 - **Show while you tell.** The first frame shows the thing the question is about, before the first word lands.
 We don't take the casino framing literally: no fake cliffhangers, no withheld answers, no manufactured outrage. Calm and honest beats compulsive.
+
+## Long-form essays and strong opinions (Matthew, Dec 25, 2026)
+
+- Start with something a viewer cares about today. Find an older story that changes how we see it. In the pitch, name the moment in the present that looks different by the end. See the [Ecce case study and pilot treatment](reference/long-form.md).
+- Build around a piece of evidence worth hearing or seeing firsthand. Give the source time to complicate our argument. Keep the hand-inked world around it. Leave room for surprise, humor and disagreement.
+- Own the judgment. A strong opinion can stand in the title and in the narrator’s voice. A listener should be able to tell what happened, what we make of it and where someone else might reasonably disagree. Ordinary phrasing is enough. Save “I think” for places where it adds clarity.
+- A prediction is welcome when we have a reason for it. Say what we expect and why. Record what would change our minds and when to check back. Keep real uncertainty audible. No need to force a forecast into every story.
+- Make the strongest fair case against our reading during research. Keep contrary evidence in the film when omitting it would mislead. A clip can establish what someone said or did. An inference about their motives needs evidence and should sound like an inference. An opinion label cannot rescue a false premise.
 
 ## Source media in long videos (Matthew, 2026-12-15)
 Long videos (not Shorts) keep the hand-inked style but may drop in real source media, audio or video, where it is relevant and adds proof or a second voice: archive news audio, a veteran or witness, official footage, a document.
@@ -99,6 +111,8 @@ Keep the existing Darren voice and settings from LEAD.md. Never retime, pitch-sh
 No music or obligatory sting. Let the last image and narration finish the Short. Keep source audio in longer films brief, clearly attributed and captioned.
 
 ## Hook and packaging
+
+- An essay title can state a provocative judgment and leave the viewer asking how we could possibly defend it. The title and cover must leave that payoff open. Compare the bold version with a direct question. Ask what a stranger would expect us to prove and point to the scene that earns it. “Best written” invites an argument about taste. “Most watched” makes a measurable claim. Check the whole impression, including the image.
 
 - When a title feels narrow, compare one version built around the event itself with one built around a personal consequence. Keep the detail a stranger can picture. Let the cover and first spoken line add information. Use a place name up front when it helps sell the puzzle. Keep it early in the story either way. Check the full promise against the ending. See [Samoa](stories/samoa-payday/review/title-v2.md).
 - **Compare the openings before committing to one (Matthew, Dec 16).** Try distinct ways into the actual evidence, such as a familiar action, human stakes, a historical puzzle, a design constraint or a surprising consequence. Give independent cold readers the alternatives in different orders. Ask what they picture, why they would stay and what the film owes them. Choose the strongest honest promise. Log the tradeoff separately from the final script gate. Preferences are hypotheses to check against actual viewing and retention. See [push-bar](stories/push-bar/review/hook-comparison.md).
@@ -129,9 +143,9 @@ Follow the [current gate table](research/AUTONOMY-PLAN.md). Each maker is separa
 Pull no punches. Darker and edgier subjects are in: intelligence agencies (FBI, CIA), cartels, genocide, war, current events, well-attested conspiracy-adjacent history, early humans and hominids, mass extinctions, mysteries with dark sides, deadly voyages. The bar stays the same: everything documented (declassified files, court records, official inquiries, peer-reviewed work), and contested parts named as contested. No full-on conspiracy theories.
 - Tell it straight, without softening what happened and without gore. Show consequences, not wounds.
 - Respect for real victims: no jokes, no sensational thumbnails of suffering, no glorifying cartels or killers.
-- Current events and politics: neutral and sourced on all sides; no predictions of our own.
+- On current events and politics, report the evidence fairly and represent serious disagreements accurately. We can argue a position and make informed predictions under the same rules above.
 - Paint: the rule that red never reads as blood matters more here. Paint the documents, the maps, the objects (a file stamp, a route, a ship's hull), never bodies.
-- Ads: YouTube limits ads on graphic or sensational treatment of violence and tragedy, not on educational context. Keep titles and covers factual (no shock words), and the description sourced.
+- Ads: YouTube limits ads on graphic or sensational treatment of violence and tragedy, not on educational context. Keep factual implications accurate, avoid shock words and source the description.
 Seed list: research/TOPICS-EDGY.md.
 
 ## Numbers (Matthew, 2026-10-26)
