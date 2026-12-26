@@ -44,3 +44,27 @@ The [coffee app research](../research/tim-hortons.md) gives us a quieter example
 > I’d call that a pretty good deal for the coffee shop. Even the settlement gave customers a reason to come back.
 
 The argument turns on an incentive anyone can recognize. Give the audience the data deletion terms too. Whether the offers actually brought anyone back, or whether the company intended them to, would take separate evidence. This is a writing example only. Leave the approved Short alone.
+
+## Essay backlog
+
+Matthew liked all six hooks on Dec 25 and singled out jawlines for its relevance to online audiences. These are leads to investigate. The [minefields pilot](#the-minefields-pilot) is the only film in production.
+
+### Why are young men obsessed with their jawlines?
+
+First pitch to explore after the pilot decision. Compare the direct question with **When Did a Good Jawline Become a Measure of Character?** Only use the second title if the evidence supports that connection.
+
+Open on a hand-inked profile. A red line follows the jaw. Pull back to reveal the edge of a phone. Let the viewer see what somebody thinks they can learn from that line. Later, put the same stroke on an actual historical illustration, if the source warrants it.
+
+The question I’d follow is why a number can make a stranger’s opinion about your face feel like a fact. Find a modern example in its full context, then look for a physiognomy text that explicitly reads character from the jaw or chin. Check what each author actually claims. Rating attractiveness, guessing character and predicting success are three different judgments. If they differ, the change itself might be the story. A visual resemblance alone cannot establish descent.
+
+Let someone who finds the ratings useful make their case. Look for the strongest objection to our reading, including the possibility that some of the material is a joke. Avoid treating a handful of posts as a survey of young men. Return to the same profile and ask who decided what the line meant.
+
+### Other hooks to keep
+
+| Present-day question | Historical lead to investigate |
+| --- | --- |
+| Why does everything require a subscription now? | Follow one object people used to buy outright through renting, installment plans and recurring fees. What did the final payment once get you? |
+| Why are we so uncomfortable being bored? | Compare an older account of waiting with the reflex to reach for a phone. Find a distinct story beyond Ecce’s use of Pascal. |
+| Why do people get attached to AI companions? | Compare an early ELIZA exchange with a modern one. What did the person on each side of the comparison know about the program? |
+| Why do countries want landmines back? | See the existing pilot above. Keep the farmer’s timeline in view alongside the army’s. |
+| Why does everyone seem to have a side hustle? | Pair a household ledger from the fight for shorter working hours with a modern workday. Who could afford to stop after eight hours? |

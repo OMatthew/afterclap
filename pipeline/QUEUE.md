@@ -26,6 +26,7 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 | 5 | Egg sling | Short | 4 voice | [v3 passed](../stories/egg-sling/review/script-checks.md). Mac needed. Check takes, masters and Studio before recording. | Dec 30 |
 | 5 | Oregon Trail · could you really float a covered wagon? | Short | 3 script | [Meeker’s Snake River crossing](../stories/oregon-trail/LOG.md). Compare openings on the box carrying its wheels. | Jan 13 |
 | – | Petrov | Unassigned | backlog | Outside this trial. | – |
+| – | Jawlines and the history of judging faces | Long | backlog | First lead to explore in the [essay backlog](../reference/long-form.md#essay-backlog). No second commission during the trial. | after pilot decision |
 | – | Mongols 1242 | Long | backlog | No second commission during the trial. | after pilot decision |
 | – | 25-f-sound | Short | 3 parked | Four panel failures. Keep the research. | – |
 | - | 19-sliced-bread | Short | dropped | 4 panel fails on the reason line (v5: 5 of 5 exits on the money line). Drawings kept | - |
