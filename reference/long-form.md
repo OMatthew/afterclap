@@ -14,6 +14,22 @@ A useful question for a pitch is “What will I see differently tomorrow?” A v
 
 Borrow the freedom to put two unlikely sources in conversation. A historical comparison earns its place if it changes how we read a particular scene. If the passage could be replaced with any wise quotation, keep looking. Preserve the original context, credit each excerpt and follow the channel’s rights checks.
 
+## Making an idea visible
+
+[Robertus’s Moloch explainer](https://www.youtube.com/watch?v=vxgxLp1kaGM) gives an abstract idea a switch you can flip. At [0:46](https://www.youtube.com/watch?v=vxgxLp1kaGM&t=46s), you have a fish farm and a choice about the cost of filtering its waste. The screen keeps one farmer’s income, the neighbors’ income and the state of the lake in view together. The viewer can understand the incentive before hearing the term for it. The opening of [our egg carton Short](../stories/egg-sling/narration.txt) already offers this kind of choice. Leave time to pick a grip before the drawing moves.
+
+**The part I’d keep from the original.** In [Scott Alexander’s 2014 essay, example 3](https://slatestarcodex.com/2014/07/30/meditations-on-moloch/), Steve is the first farmer to turn off his filter. Once 400 filters are off, he earns $600 a month, down from $700 when everyone filtered. Now Steve wants everyone to sign an agreement. That’s a wonderful bit of casting. You can explain why he changes his mind without changing a thing about his personality. It’s a thought experiment. Keep it clear that Steve is fictional.
+
+**Listen for the second use of a rhythm.** The paired sentences about nobody being evil or stupid in the opening work as a riddle. Around [1:23](https://www.youtube.com/watch?v=vxgxLp1kaGM&t=83s) the same emphasis on “nobody” comes back as a sweeping claim about countries. A neat sentence can make a disputed premise sound settled. On a cold listen, mark where you know how the narrator will finish a sentence before you know what happened. Try giving that time to a detail from the source.
+
+A possible read over the drawing, with the dollar amounts already visible on the ledger:
+
+> By the time four hundred filters are off, Steve’s making a hundred dollars less a month than he used to. So he goes around the lake trying to get everybody to agree to turn them back on.
+
+Let the viewer recognize Steve. Keep his original drawing and give him the petition. See whether a listener remembers who he was before adding a reminder in the voiceover.
+
+For the jawline pitch, show a profile and let the viewer form an impression. Add a precise-looking score without changing the drawing. Did the number change how much they trusted their own judgment? Treat that as an open question. Any demonstration we invent should be clearly illustrative.
+
 ## The minefields pilot
 
 **My pick for the first title comparison**
