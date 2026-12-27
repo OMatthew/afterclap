@@ -52,3 +52,7 @@ Five [source leads](review/source-rights-2026-12-15.md) include two records of o
 A separate listener verified [02:40.400–02:46.250](review/archive-audio-2026-12-15.md), a 5.85-second statement about signing by President Clinton in 1997. Keep his qualification about the draft, date, credit and subtitles together. No insert or change to the cut yet. The source list is a shortlist only. Review the other records individually and require a fresh full-cut verdict and upload-day check.
 
 Checked the two official date lines for the Poland and Finland passages against the original publications and reviewed the documentary exclusions in both copyright acts. See the [selection notes](review/source-rights-2026-12-15.md#follow-up-verification--dec-15). Browser exports did not yield verified local PDFs. Capture the authentic pages before any layout change. Hold remains in effect.
+
+## Dec 27 · Official date lines ready
+
+[Two original pages and two verified excerpts](review/pages-2026-12-27.md) saved to local source media. Poland starts at 00:38.640 in v5. The film opens in Belgium. Label Finland’s domestic repeal precisely and credit the separate treaty confirmation. No cut changed. Re-cue inserts to the spoken words on the new timeline, test with subtitles and get independent review of the whole new export. Hold continues.

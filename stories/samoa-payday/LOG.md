@@ -37,3 +37,7 @@ Reopen both in the exact channel by filename. Only samoa-payday-v5-opening.mp4 w
 [Afterclap Shorts](https://www.youtube.com/@afterclapstories/shorts) showed one [Samoa listing](https://www.youtube.com/shorts/5Bv1RAOG3X0) dated Dec 23, with the expected title, description footer, disclosure and related dime Short. Playback buffered through one reload. Neither the title nor cover identifies the file. Do not infer the opening or the other copy’s status.
 
 Match the public ID to the signed records on the Mac. In Studio verify both filenames, visibility and timing, restrictions and both final checks. Confirm the v5 pay question in playback and recover the exact first day privately. Signed-in access and the Mac were unavailable. No changes or new upload.
+
+## Dec 27 · Release reconciled
+
+The Dec 26 private record confirms [the public replacement](https://www.youtube.com/shorts/5Bv1RAOG3X0) by filename and opening playback, Dec 23 at 2:30 PM Central. The original remains private. No pending checks or restrictions visible on either. First day recovered privately. Next check Dec 30 after 2:30 PM Central. Leave both alone.

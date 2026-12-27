@@ -50,3 +50,7 @@ No signed-in channel verification. No new observation or clearance. A read-only 
 ## Dec 23 · Before the day-seven window closed
 
 The Dec 22 supplement records private weekly recovery. Check those records before collecting more. Retrieve the exact first seven days after the actual anniversary and examine the demonstration at 39.26–48.21 separately from initial interest, sharing, subscriber gains and channel returns. No early count substituted.
+
+## Dec 27 · Measurement
+
+Recovered first-day and first-week views, average duration and percentage viewed in the exact Studio windows. See the Dec 27 private record. Feed showings and individual exit points remain unknown. Day 28 on Jan 13.

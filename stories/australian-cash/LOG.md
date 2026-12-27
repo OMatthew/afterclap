@@ -17,3 +17,7 @@ After nearer work, check local activity, existing takes, exports and Studio uplo
 [Independent cut SHIP](review/cut-v1.md) on the full master. Rechecked all links in the [description](description.txt) and the primary evidence Dec 22. [Release instructions](publish.md) apply only to the exact verified file.
 
 [Release verified](review/release-v1.md) for Monday, December 28 at 2:30 PM Central. Public playback pending. No repeat upload.
+
+## Dec 27 · Schedule rechecked
+
+Verified existing schedule in Afterclap Studio for Dec 28 at 2:30 PM Central (UTC−6), no visible notice. Leave it in place. Confirm public playback after release. First day on Dec 29 after release time.
