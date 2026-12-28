@@ -42,17 +42,17 @@ For the jawline pitch, show a profile and let the viewer form an impression. Add
 
 Keep [our own excerpt lengths, captions, framing and clearance checks](../CHANNEL_RULES.md#source-media-in-long-videos-matthew-2026-12-15). Trace a compilation back to each original and preserve context. Never edit strangers into a fake exchange. Review based on the YouTube transcript, selected frames and comments. No retention data.
 
+## Small Print and the story before the headline
+
+Dec 28. [Cuba](https://www.youtube.com/watch?v=tkxWheLAdcs) appeared Dec 4, 24 days before the strikes. At 0:33 you could still be expecting the Cold War explanation. By 0:42 the chronology makes that answer look too recent. A question over the Guantánamo checks at 1:13 buys a reason to stay. The apple at 4:04 returns around 10:07 and 21:08. Each time it carries more of the argument. The audience has something familiar to recognize after a lot of intervening history.
+
+[Donbas](https://www.youtube.com/watch?v=E8lSL-RlCyw) and [Saudi Arabia and the Houthis](https://www.youtube.com/watch?v=o1YW2EPEHSA) also sell a puzzle you can see on a simple map. Wealth and power make the outcome look odd. Three visible successes can't establish a hit rate. [An external count](https://socialblade.com/youtube/channel/UCVVJwmz-6FO6jZbd3c1-FEw) indicated more uploads earlier. No retention, traffic source or causal inference.
+
+For Afterclap, write down the answer a viewer would give in five seconds. Find a dated object that makes that answer inadequate. Bring it back when the viewer has learned enough to see something else. Look for questions people already have a reason to ask while a story develops. [Havana working note](../research/HEADLINES-2026-12-28.md).
+
 ## The minefields pilot
 
-**My pick for the first title comparison**
-
-The Worst Thing About a Minefield Is How Well It Works
-
-**Question to test alongside it**
-
-Why Do Countries Want Landmines Back?
-
-The first title makes a judgment. The second promises a policy explanation. Give cold readers each version with the actual cover. Find out what “works” means to them. If they expect a ranking of weapons or an argument that every minefield succeeds, the title needs work.
+**Why Do Countries Want Landmines Back?** with **WHAT CHANGED?**. [The v8 decision](../stories/lf01-minefields/review/voice-v8.md) supersedes the earlier title test. A boot over one mine gives the viewer the consequence. A million beside that boot could be mistaken for a death toll. Show what the number measures inside the film, first at 0:18 and again at 3:25. Put the two announcements on separate pages and let the viewer recognize the number.
 
 **The argument.** An army wants to delay someone crossing a field. A farmer wants to know the day it will be safe to cross again. I’d judge the decision to lay mines by how convincingly anyone can answer the farmer.
 
@@ -63,7 +63,7 @@ The first title makes a judgment. The second promises a policy explanation. Give
 3. Give the security argument its strongest showing in the Ukraine section. If the audience can’t understand why a government might want these weapons, the judgment comes too cheaply. The [official dates](../stories/lf01-minefields/review/source-rights-2026-12-15.md) establish specific legal events. They tell us nothing by themselves about when a field will be mined.
 4. On the return to the farmhouse, try letting the drawing linger. We have exact dates for governments changing their minds. We have no comparable date to put on the drawing for the family. That’s the echo I’d want the audience to carry away.
 
-For the next review, ask whether the existing ending earns the stronger title. If the answer is no, test the question first. Any proposed change to the narration goes back through the affected checks. Keep the current recording intact. The [pilot](../stories/lf01-minefields/LOG.md) now has [both official pages](../stories/lf01-minefields/review/pages-2026-12-27.md). Placement, a new export, current facts and independent review remain open.
+Check the [current cut status](../stories/lf01-minefields/LOG.md) before touching any export. The [two source strips](../stories/lf01-minefields/review/pages-2026-12-27.md) concern different legal events.
 
 ## A different kind of take
 
@@ -146,3 +146,11 @@ The anecdotes are at 24. The national comparison is at 25. Keep the labels visib
 **If this approach works.** Hold the birthday fixed and change the year. A first job at 18 could follow how you found work before online applications. A day at 40 could compare the age of the youngest child, care for parents, the workday and the quieter question of whether there’s time to start over. [Susanne Schmidt’s history of the midlife crisis](https://press.uchicago.edu/ucp/books/book/chicago/M/bo48408362.html) gives us a way to examine how a question once posed to women and men became a joke about a man buying a sports car. Check the original advice columns and contemporary reactions. A changing stereotype alone tells us little about how common an experience was.
 
 Question to take home. “When you were my age, what did your parents still help you with?” Keep this as one exploratory pitch. No series order or change to the trial.
+
+## Why Do We Still Have UFOs With Cameras Everywhere?
+
+UFOs / UAPs · Future research only. Keep jawlines first. One question for a viewer looking at a strange moving shape is how fast it is going. Draw the camera and the line of sight. Ask how far away the object is. Try two distances before naming any explanation.
+
+Start with the [17½-minute infrared recording over Al Taqaddum in 2017](https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_Al_Taqaddam_Case_Resolution_Final.pdf). AARO assessed with high confidence that the object was consistent with a cluster of balloons. Look at what the investigators had beyond the image, including weather and sensor data. Seek the original recording, clear it and identify what an independent viewer can reproduce.
+
+Go back to [Project Blue Book](https://www.archives.gov/research/military/air-force/ufos). Of 12,618 reported sightings, 701 remained unidentified. The [National Archives inventory](https://www.archives.gov/research/alic/reference/archives-resources/archival-material-intrinsic-value.html) describes 23 sound recordings, including interviews, and 20 motion pictures filed by case number in RG 341. [Start with the motion picture catalog, series 61934](https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download). Check individual rights, especially where the Air Force collected civilian material. Pick one actual unresolved file with an eyewitness and the investigator’s working notes. Compare what each person could know. Keep their uncertainty intact. No claims that all cases share an explanation. [NASA's study](https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf) is a starting point on measurement. End by replaying the same opening view with one consequential piece of information restored. Proceed only if we can demonstrate the difference and hear or read from a witness.

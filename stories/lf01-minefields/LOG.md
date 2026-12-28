@@ -76,3 +76,7 @@ Placement 01 clipped a transition and omitted the year context. Placement 02 res
 ## Dec 28 · v8 narration and the Clinton insert
 
 [Script v8](review/script-v8.txt) passed independent facts and five isolated reads. [Natural voice and evidence](review/voice-v8.md) passed at 8:17.74 including the archive, with three complete takes and draft captions. [New scene plan](review/scene-plan-v8.md). Use the local voice-08 directory. Next rebuild and review art against these timings. No final cut or release.
+
+## Dec 28 · v8 full picture and independent cut review
+
+[Picture and release record](review/picture-08.md). Cut-08, 8:18.875. [Factual refresh](review/refresh-v8.md), fresh art PASS and [independent SHIP](review/cut-08-independent.md) on the exact file, English sidecar, cover A and [revised description](description-v8.txt). Three source placements verified. The captioned review copy has identical audio and video streams. Physical handset check and submission-day refresh outstanding. No upload. All earlier film versions remain held.

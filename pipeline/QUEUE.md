@@ -12,7 +12,7 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 | 1a | 24-b59 | Short | 8 learn | Public Dec 4. | weekly |
 | 1b | 20-first-sleep | Short | 8 learn | Public Nov 28. | weekly |
 | 1c | 21-turkey-pardon / 23-blue-hippo | Shorts | 8 learn | Review with the back catalogue. | weekly |
-| 3 | lf01-minefields | Long | 5 art · legacy cut held | [v8 narration passed](../stories/lf01-minefields/review/voice-v8.md). [Picture plan and inserts](../stories/lf01-minefields/review/scene-plan-v8.md). Build new scenes against voice-08. Check on phone, refresh claims, review art and full cut independently. | hold |
+| 3 | lf01-minefields | Long | 6 SHIP · device check open | [Cut-08 release record](../stories/lf01-minefields/review/picture-08.md). Check 2:58 and 4:57–5:04 with subtitles on a physical phone. Refresh expiring claims and channel status before fresh release helper. No upload yet. Preserve the Shorts calendar. | next available device |
 | – | Sounds-human study | Process | advisory | Use for specific edits. Blind authorship guesses and sentence counts do not decide release. | ongoing |
 | – | 25b-cia-vaccine | Short | 2 parked | Matthew approved parking after [two fact failures](../stories/25b-cia-vaccine/LOG.md). No voice or new work. | – |
 | 1 | push-bar | Short | 8 learn · public | Theatre exit · Public Dec 16. First day and week reviewed privately. | Jan 13 |
@@ -27,6 +27,8 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 | 5 | Oregon Trail · could you really float a covered wagon? | Short | 3 script | [Meeker’s Snake River crossing](../stories/oregon-trail/LOG.md). Compare openings on the box carrying its wheels. | Jan 13 |
 | – | Petrov | Unassigned | backlog | Outside this trial. | – |
 | – | Jawlines and the history of judging faces | Long | backlog | First lead in the [essay backlog](../reference/long-form.md#essay-backlog). [Generations at the same age](../reference/long-form.md#were-your-parents-really-further-ahead-at-25) is the next candidate, followed by AI and the working day, then Marvel and myth. No second commission during the trial. | after pilot decision |
+| – | UFOs / UAPs | Long | backlog | [Cameras everywhere](../reference/long-form.md#why-do-we-still-have-ufos-with-cameras-everywhere). Project Blue Book interviews and a modern infrared recording. No change to existing priorities. | after pilot decision |
+| – | Havana flag | Research | watch | [Three years became 54](../research/HEADLINES-2026-12-28.md). Check current records if revisited. No substitute for Egg sling. | no slot |
 | – | Mongols 1242 | Long | backlog | No second commission during the trial. | after pilot decision |
 | – | 25-f-sound | Short | 3 parked | Four panel failures. Keep the research. | – |
 | - | 19-sliced-bread | Short | dropped | 4 panel fails on the reason line (v5: 5 of 5 exits on the money line). Drawings kept | - |
