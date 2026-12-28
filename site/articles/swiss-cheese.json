@@ -1,0 +1,64 @@
+{
+  "title": "Why did Swiss cheese start losing its holes?",
+  "art": "swiss",
+  "alt": "A wheel of Swiss cheese with a wedge cut out to reveal the holes.",
+  "topic": "Food",
+  "short": "swiss",
+  "duration": "1:28",
+  "summary": "Modern milking equipment kept tiny flecks of hay out of the milk. In Emmentaler, those specks give bubbles of gas a place to start.",
+  "heading": "How do you count the holes in a whole cheese?",
+  "paragraphs": [
+    "Cut a wheel of Emmentaler in half and you can count the holes you see. You’ll miss the ones an inch further in. And if you want to see how the holes grow over the next hundred days, you’ve already cut your experiment in two.",
+    "So a team of researchers took their cheeses for CT scans. In a study published in 2015, they made experimental wheels with microfiltered milk and varied the dose of powdered hay. Even the biggest dose was just four milligrams in ninety liters of milk.",
+    "X-rays let the researchers follow the holes, which cheesemakers call eyes, from day 30 to day 130. Changing the amount of hay changed how many eyes formed. During fermentation, bacteria make carbon dioxide. A particle of hay gives that gas somewhere to gather.",
+    "In an open pail, a few bits of hay could find their own way into the milk. As farmers enclosed the trip from cow to tank, cheesemakers lost an ingredient they’d never had to put on a shopping list.",
+    "When the makers of Emmentaler asked to add hay flower powder deliberately, the Swiss agriculture office objected. It feared a more industrial process would make the cheese less distinctive. Why not just filter the milk a little less?",
+    "In 2025 the Swiss Federal Administrative Court sided with the cheesemakers. It counted hay particles as a traditional part of Emmentaler. A century ago, who would have thought you’d need a judge to put a bit of hay back in a bucket of milk?"
+  ],
+  "sources": [
+    [
+      "Guggisberg and colleagues · International Dairy Journal",
+      "The doses, the scans and the effect on the number of eyes",
+      "https://www.sciencedirect.com/science/article/pii/S0958694615000631"
+    ],
+    [
+      "Swiss Federal Administrative Court · 2025",
+      "Why the court allowed hay flower powder in Emmentaler",
+      "https://www.bvger.ch/en/newsroom/media-releases/enough-holes-in-emmental-cheese-1722"
+    ],
+    [
+      "SWI swissinfo.ch",
+      "The producers’ case and the agriculture office’s objection",
+      "https://www.swissinfo.ch/eng/swiss-made/court-allows-aids-for-the-holes-in-emmental-cheese/89148415"
+    ]
+  ],
+  "related": "american",
+  "timeline": {
+    "label": "The missing holes",
+    "kind": "Restoration",
+    "events": [
+      [
+        2005,
+        "Around 2005",
+        "The milk gets cleaner",
+        "As modern milking equipment keeps hay out, Emmentaler gradually loses some of its holes.",
+        2
+      ],
+      [
+        2015,
+        "2015",
+        "A wheel goes through a CT scanner",
+        "An experiment shows that tiny amounts of powdered hay can control how many holes form.",
+        1
+      ],
+      [
+        2025,
+        "2025",
+        "The holes get a hearing",
+        "A Swiss court allows the producers to add hay flower powder to help restore a familiar feature.",
+        2
+      ]
+    ]
+  },
+  "published": "2026-12-28"
+}

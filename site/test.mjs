@@ -16,7 +16,14 @@ const run=(reason,...args)=>{
  return result.stdout
 }
 // Isolate the tests from the real publication calendar.
-save('articles/minefields',{...JSON.parse(read('articles/balloons.json')),title:'Why do countries want landmines back?',story:'lf01-minefields',short:undefined})
+save("published",{})
+const example=JSON.parse(read('articles/balloons.json'))
+for(const f of fs.readdirSync('articles'))if(!JSON.parse(read('articles/'+f)).short)fs.unlinkSync('articles/'+f)
+const testDocument={...example,timeline:{...example.timeline,label:'UNPUBLISHED TRAIL'},published:undefined,title:'Why do countries want landmines back?',story:'lf01-minefields',short:undefined}
+save('articles/minefields',testDocument)
+save('articles/minefields',{...testDocument,timeline:{...testDocument.timeline,events:[[1900,'1900','Title','Text',99],[1901,'1901','Title','Text',1]]}})
+run('Invalid timeline or citation','--review')
+save('articles/minefields',testDocument)
 const approved=JSON.parse(run(null,'--review').split('_review')[0])
 save('reviewed',approved)
 save('published',{})
@@ -24,8 +31,17 @@ run()
 const page=read('_public/index.html')
 assert(!/Huambo|Lavater|jawlines|minefields|film pending/.test(page))
 assert(!fs.existsSync('_public/media/I.jpg')&&!fs.existsSync('_public/media/deminer.webp'))
+assert.match(page,/src="\/site-[a-f0-9]{12}\.js"/)
+assert.match(page,/href="\/style-[a-f0-9]{12}\.css"/)
+const timeline=read('_public/timeline/index.html')
+assert(!timeline.includes('UNPUBLISHED TRAIL'))
+assert(!read('_public/sitemap.xml').includes('/minefields/'))
+assert(timeline.includes('id="years"')&&timeline.includes('id="balloons"'))
+assert(read('_public/robots.txt').includes('Allow: /')&&read('_review/robots.txt').includes('Disallow: /'))
+assert(read('_public/index.html').includes('msvalidate.01')&&!read('_review/index.html').includes('google-site-verification'))
+assert(!read('_review/index.html').includes('data-cf-beacon'))
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Chicago'}).format(new Date())
-const film={title:'Why Do Countries Want Landmines Back?',id:'MockFilm000',story:'lf01-minefields',verifiedOn:today}
+const film={title:'Why Do Countries Want Landmines Back?',id:'MockFilm000',story:'lf01-minefields',verifiedOn:today,publishedOn:today}
 const proof={channel:'https://www.youtube.com/@afterclapstories/videos',date:today,films:[{...film,played:true,public:true,captions:true}]}
 save('check',proof)
 save('published',{minefields:{...film,verifiedOn:'2099-01-01'}})
@@ -42,6 +58,8 @@ run('Missing public playback proof')
 save('check',proof)
 run()
 assert(read('_public/index.html').includes('MockFilm000')&&!fs.existsSync('_public/jawlines'))
+assert(read('_public/timeline/index.html').includes('UNPUBLISHED TRAIL'))
+assert(read('_public/sitemap.xml').includes('/minefields/'))
 fs.appendFileSync('articles/minefields.json',' ')
 run('Unreviewed changes')
 console.log('Passed embargo, future date, duplicate ID, wrong title, missing/private evidence, verified release and changed copy tests.')

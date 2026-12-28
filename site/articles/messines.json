@@ -1,0 +1,70 @@
+{
+  "title": "Why did a Belgian field explode in 1955?",
+  "art": "belgium",
+  "alt": "Lightning strikes a power pylon above cows in a field.",
+  "topic": "Conflict",
+  "short": "belgium",
+  "duration": "0:52",
+  "summary": "Lightning set off a British mine left over from the First World War. The soldiers who put it there had expected to use it in 1916.",
+  "heading": "The field and the farm",
+  "paragraphs": [
+    "At the Battle of Messines on June 7, 1917, the British blew up nineteen mines beneath the German lines. You could count every one of those explosions and still miss the four that matter to this story.",
+    "Look at the British plan reproduced by historian Simon Jones. At the southern end of the battlefield, two tunnels run toward a bulge in the German trenches known as the Birdcage. At the ends sit four charges. British tunnellers had put them there the previous spring. By the time the attack went ahead, the plan had changed. The four stayed underground.",
+    "Thirty-eight summers after the battle, a thunderstorm passed over the old front. Lightning struck a power pylon and one of the four charges went off. The Guardian reports that the crater measured about forty meters across. Windows broke miles away. A cow was killed. No people were hurt.",
+    "The film also shows a farm. To find it on Jones’s maps, turn to Peckham. Water and sand had cut off access to a smaller charge there. When the farm was rebuilt after the war, its new site lined up with that lost charge.",
+    "Put the maps side by side. The crater tells you where one mine went off. It’s the farmhouse that makes you wonder what the other fields still hold. Jones reconstructed the locations from wartime records. His maps can’t tell us the condition of anything underground today."
+  ],
+  "sources": [
+    [
+      "Simon Jones · Myths of Messines",
+      "The Birdcage and Peckham plans overlaid on aerial photographs",
+      "https://simonjoneshistorian.com/2017/05/01/lost-mines-of-messines/"
+    ],
+    [
+      "The Guardian · Weatherwatch",
+      "The 1955 storm, pylon and crater",
+      "https://www.theguardian.com/news/2020/aug/03/weatherwatch-lightning-unleashes-lost-belgian-mine-flanders-first-world-war"
+    ],
+    [
+      "Australian War Memorial",
+      "The opening of the Battle of Messines",
+      "https://www.awm.gov.au/articles/blog/battle-of-messines"
+    ]
+  ],
+  "related": "flash",
+  "timeline": {
+    "label": "The field in Belgium",
+    "kind": "Aftermath",
+    "events": [
+      [
+        1916,
+        "Spring 1916",
+        "Four charges go underground",
+        "British tunnellers prepare for an attack at the Birdcage. The attack is postponed.",
+        1
+      ],
+      [
+        1917,
+        "June 7, 1917",
+        "The plan changes",
+        "Nineteen mines explode at Messines. The British leave the four at the Birdcage in reserve.",
+        1
+      ],
+      [
+        1955,
+        "Summer 1955",
+        "Lightning strikes a pylon",
+        "One of the four explodes under farmland, leaving a crater about forty meters wide.",
+        2
+      ],
+      [
+        2017,
+        "2017",
+        "Two maps tell two stories",
+        "Simon Jones shows where the blast happened and where a farm was rebuilt over a different charge at Peckham.",
+        1
+      ]
+    ]
+  },
+  "published": "2026-12-28"
+}

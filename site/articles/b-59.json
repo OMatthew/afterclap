@@ -1,0 +1,71 @@
+{
+  "title": "What did Vasily Arkhipov do aboard B-59?",
+  "art": "flash",
+  "alt": "A submarine surfaces under a crescent moon.",
+  "topic": "Conflict",
+  "short": "flash",
+  "duration": "0:59",
+  "summary": "In the National Security Archive’s reconstruction, Vasily Arkhipov saw that American ships were signaling and called his captain back. How close did B-59 come to firing a nuclear torpedo?",
+  "heading": "What each man could see",
+  "paragraphs": [
+    "On October 27, 1962, Gary Slaughter was watching a Soviet submarine from the American destroyer USS Cony. He had already asked its captain if he needed help. The answer was a curt no.",
+    "Then an American patrol plane flew over the ships. Slaughter remembered a burst of light for the camera, followed by a particularly bad view of the submarine. He could see straight down its torpedo tubes.",
+    "Slaughter’s captain told him to apologize for the plane. Slaughter recalled the Soviet captain acknowledging the message and closing the torpedo doors. From Cony, he could see the doors. He couldn’t hear the conversation on the submarine.",
+    "The accounts from the Soviet side are harder to piece together. We can’t be sure which events Slaughter and the Soviet officers were describing at the same moment. In a 2012 interview, Ryurik Ketov, who commanded a different submarine, said B-59’s captain Valentin Savitsky called for a dive and for the nuclear torpedo to be prepared. A signals officer and his gear briefly blocked the way down. In the National Security Archive’s reconstruction, Arkhipov saw the American signals and called Savitsky back. The order never reached the torpedo officer.",
+    "A separate account by B-59 officer Vadim Orlov places a torpedo order earlier, while the boat was still submerged. Other commanders disputed it. A tidy scene in which three men take a vote is hard to find in these records.",
+    "Slaughter remembered one more message from the submarine. The crew had reconsidered his offer of help. Could he send over some fresh bread and cigarettes?"
+  ],
+  "sources": [
+    [
+      "Gary Slaughter · Task & Purpose",
+      "The view from USS Cony and the request for bread",
+      "https://taskandpurpose.com/news/cuban-missile-crisis-nuclear-torpedo/"
+    ],
+    [
+      "National Security Archive · 2022",
+      "Arkhipov’s remarks, Ketov’s interview and the limits of the testimony",
+      "https://nsarchive.gwu.edu/briefing-book/russia-programs/2022-10-03/soviet-submarines-nuclear-torpedoes-cuban-missile-crisis"
+    ],
+    [
+      "National Security Archive · 2002",
+      "The disagreement over Orlov’s account",
+      "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB75/"
+    ]
+  ],
+  "related": "belgium",
+  "timeline": {
+    "label": "The submarine B-59",
+    "kind": "Recollections",
+    "events": [
+      [
+        1962,
+        "Oct. 27, 1962",
+        "A plane lights up the sea",
+        "Gary Slaughter later recalls looking straight at B-59’s torpedo tubes and signaling an apology.",
+        1
+      ],
+      [
+        2002,
+        "2002",
+        "The crew’s accounts draw scrutiny",
+        "A conference in Havana brings the nuclear torpedo into public debate. The sequence of orders is disputed.",
+        3
+      ],
+      [
+        2012,
+        "2012",
+        "A commander describes the delay",
+        "Ryurik Ketov recounts how a blocked stairway bought time. He commanded another boat.",
+        2
+      ],
+      [
+        2022,
+        "2022",
+        "Arkhipov’s remarks appear in English",
+        "The National Security Archive publishes his 1997 talk. He leaves out his own role in calming the captain.",
+        2
+      ]
+    ]
+  },
+  "published": "2026-12-28"
+}

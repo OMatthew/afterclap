@@ -1,0 +1,86 @@
+{
+  "title": "Why is a dime smaller than a nickel?",
+  "art": "dime",
+  "alt": "A smaller coin with a torch beside a larger coin with a shield.",
+  "topic": "Money",
+  "short": "dime",
+  "duration": "1:19",
+  "summary": "A dime was a small silver coin. The original five-cent piece was smaller still. Then the Mint started making five cents out of cheaper metal.",
+  "heading": "The other five cents",
+  "paragraphs": [
+    "Put a dime and a nickel on the table. Ask someone to pick out the coin worth more money with their eyes closed. Chances are they’ll feel for the little one.",
+    "Now try the same trick in 1867. You’d have to ask which five-cent piece they had in mind.",
+    "For years the Mint had made a tiny silver coin called a half dime. Its name told you exactly where it belonged. Two of them made a dime. Then, in 1866, the Mint introduced a second way to make five cents. A mixture of copper and nickel let the Mint make a bigger coin without putting five cents’ worth of silver into it.",
+    "Take the coins dated 1867. The silver half dime measured 15.9 millimeters across, the dime 17.9 and the Shield nickel 20.5. Line them up from smallest to largest and read off the values. Five, ten, five.",
+    "The Mint kept striking half dimes through 1873. In 1965 the circulating dime lost its silver too. Today a dime measures 17.91 millimeters across and a nickel measures 21.21. The coin that would have made the order look sensible is the one we stopped making."
+  ],
+  "sources": [
+    [
+      "U.S. Mint · Nickel",
+      "The two five-cent pieces made from 1866 to 1873",
+      "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/nickel"
+    ],
+    [
+      "U.S. Mint · Historic coin production",
+      "How the Mint changed the metals in 1866 and 1965",
+      "https://www.usmint.gov/learn/history/historic-coin-production"
+    ],
+    [
+      "U.S. Mint · Coin specifications",
+      "Compare the diameter and edge of each circulating coin",
+      "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/coin-specifications"
+    ],
+    [
+      "PCGS · 1867 half dime",
+      "Diameter and composition of the half dime",
+      "https://www.pcgs.com/coinfacts/coin/details/4390"
+    ],
+    [
+      "PCGS · 1867 dime",
+      "Diameter and composition of the dime",
+      "https://www.pcgs.com/coinfacts/coin/1867-10c/4645/55"
+    ],
+    [
+      "PCGS · 1867 Shield nickel",
+      "Diameter and composition of the Shield nickel",
+      "https://www.pcgs.com/coinfacts/coin/1867-5c-no-rays/3794/55"
+    ]
+  ],
+  "related": "ridges",
+  "timeline": {
+    "label": "The five-cent piece",
+    "kind": "Coin design",
+    "events": [
+      [
+        1866,
+        "1866",
+        "Two ways to make five cents",
+        "The Mint starts making larger copper-nickel coins alongside silver half dimes.",
+        1
+      ],
+      [
+        1873,
+        "1873",
+        "The little one disappears",
+        "The Mint strikes its last silver half dimes. The larger nickel carries on.",
+        1
+      ],
+      [
+        1965,
+        "1965",
+        "The dime loses its silver",
+        "The Mint switches metals for circulating dimes. The little ten-cent coin still fits inside the outline of a nickel.",
+        2
+      ],
+      [
+        2026,
+        "Today",
+        "Try it with your change",
+        "Center a dime on a nickel. It leaves a rim of nickel about 1.65 millimeters wide all the way around.",
+        3
+      ]
+    ]
+  },
+  "published": "2026-12-28",
+  "artNote": "Illustration not to scale."
+}

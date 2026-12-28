@@ -21,7 +21,7 @@ const signature=digest(files.map(f=>digest(fs.readFileSync(root+f))).join('\n'))
 assert.equal(json(root+'approved.json')[slug],signature,'Review revised files first')
 const published=json('published.json'),reviewed=json('reviewed.json')
 assert(!published[slug]&&!reviewed[slug])
-published[slug]={story:article.story,id:film.id,title:film.title,verifiedOn:proof.date}
+published[slug]={story:article.story,id:film.id,title:film.title,verifiedOn:proof.date,publishedOn:proof.date}
 reviewed[slug]=signature
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'afterclap-verified-'))
 for(const f of ['build.mjs','articles','media','style.css','site.js','shorts.json'])fs.cpSync(f,temp+'/'+f,{recursive:true})

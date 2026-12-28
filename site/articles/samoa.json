@@ -1,0 +1,58 @@
+{
+  "title": "Did Samoans get paid for the Friday they skipped?",
+  "art": "samoa",
+  "alt": "An alarm clock beside a calendar showing the thirtieth.",
+  "topic": "Everyday life",
+  "short": "samoa",
+  "duration": "0:47",
+  "summary": "By law, yes, if they would normally have worked that day. Samoa skipped December 30, 2011, and wrote separate rules for a worker’s pay and a borrower’s interest.",
+  "heading": "One missing day, two different totals",
+  "paragraphs": [
+    "Imagine you worked a regular Friday shift and had a loan that charged interest by the day. On Thursday night you went to bed in Samoa. The next morning was Saturday, December 31.",
+    "On your payslip, Friday survived. Section 8 of Samoa’s International Date Line Act protected pay and allowances for the usual hours you lost in the switch. Someone who normally had Fridays off got no extra shift out of it.",
+    "On your loan statement, Friday disappeared. Under section 7, if the loan agreement required interest to be calculated daily, the lender had to leave that day out.",
+    "The reason for all this arithmetic was a phone call you couldn’t easily make on a Friday afternoon. By then it was Saturday in Australia and New Zealand. Their Monday began on Samoa’s Sunday. Changing sides of the date line brought the working weeks into step.",
+    "Samoa had made the trip the other way in 1892. That time, to align the calendar with American trade, the country had two Fourths of July in a row."
+  ],
+  "sources": [
+    [
+      "Samoa · International Date Line Act 2011",
+      "Read sections 7 and 8 together on page 3 for interest and pay",
+      "https://www.ag.gov.ws/wp-content/uploads/2024/02/International-Date-Line-Act-2011.pdf#page=3"
+    ],
+    [
+      "The Guardian · December 2011",
+      "Trading days with Australia and New Zealand, and the two Fourths of July",
+      "https://www.theguardian.com/world/2011/dec/28/samoa-skips-friday-30-december"
+    ]
+  ],
+  "related": "cash",
+  "timeline": {
+    "label": "The missing Friday",
+    "kind": "Reversal",
+    "events": [
+      [
+        1892,
+        "July 1892",
+        "A day twice over",
+        "Samoa observes July 4 twice to bring its calendar closer to American trading partners.",
+        2
+      ],
+      [
+        2011,
+        "Dec. 29, 2011",
+        "A Thursday night in Samoa",
+        "The calendar is about to move back across the date line to match trading days with Australia and New Zealand.",
+        2
+      ],
+      [
+        2011,
+        "Dec. 31, 2011",
+        "Saturday follows Thursday",
+        "The lost Friday counts for usual wages. For loans calculated daily, it earns no interest.",
+        1
+      ]
+    ]
+  },
+  "published": "2026-12-28"
+}

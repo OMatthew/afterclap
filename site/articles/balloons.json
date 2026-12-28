@@ -32,5 +32,26 @@
       "https://parade.com/news/macys-released-thanksgiving-day-parade-balloons-into-sky-nearly-took-down-airplane"
     ]
   ],
-  "related": "hippo"
+  "related": "hippo",
+  "timeline": {
+    "label": "The flying cat",
+    "kind": "Contest rules",
+    "events": [
+      [
+        1931,
+        "1931",
+        "A pilot catches a dragon",
+        "Clarence Chamberlin collects $25. Macy’s then rules out pilots catching balloons in flight.",
+        1
+      ],
+      [
+        1932,
+        "1932",
+        "The prize is off the table",
+        "A student pilot steers toward a giant cat. The plane tangles with the balloon. Both people aboard survive.",
+        1
+      ]
+    ]
+  },
+  "published": "2026-12-28"
 }

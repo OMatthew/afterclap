@@ -8,7 +8,7 @@ if(filters){
   for(const b of filters.children)b.setAttribute('aria-pressed',String(b===button))
   let count=0
   for(const card of document.querySelectorAll('#archive .card')){
-   card.hidden=!['All',card.dataset.topic,card.dataset.type].includes(selection)
+   card.hidden=selection==='Stories with notes'?card.dataset.notes!=='yes':!['All',card.dataset.topic,card.dataset.type].includes(selection)
    if(!card.hidden)count++
   }
   document.querySelector('[role=status]').textContent=count+' stories shown'
@@ -37,5 +37,38 @@ for(const a of document.querySelectorAll('[data-video]')){
   dialog.append(close,direct,iframe)
   document.body.append(dialog)
   dialog.showModal()
+ })
+}
+
+// The dates and sources are ordinary HTML links even without scripting.
+const atlas=document.querySelector('.atlas')
+if(atlas){
+ const years=document.querySelector('#years')
+ const modes=[...document.querySelectorAll('.modes a')]
+ const choices=[...atlas.querySelectorAll('.pick a')]
+ const panels=[...atlas.querySelectorAll('.sequence')]
+ const show=(jump=false)=>{
+  const calendar=location.hash==='#years'
+  const point=document.getElementById(location.hash.slice(1))?.closest('.events li')
+  const active=point?.closest('.sequence')||panels.find(p=>'#'+p.id===location.hash)||panels.find(p=>'#'+p.id===modes[0].hash)||panels[0]
+  const current=(link,yes)=>yes?link.setAttribute('aria-current','true'):link.removeAttribute('aria-current')
+  years.hidden=!calendar
+  atlas.hidden=calendar
+  panels.forEach(p=>p.hidden=p!==active)
+  choices.forEach(c=>current(c,c.hash==='#'+active.id))
+  modes.forEach((c,i)=>current(c,i===Number(calendar)))
+  if(!calendar)modes[0].hash=active.id
+  if(jump||point){
+   const target=point||(calendar?years:active)
+   target.focus({preventScroll:true})
+   const top=document.querySelector('.clock')
+   const dest=point||matchMedia('(max-width:790px)').matches&&!calendar?target:top
+   dest.scrollIntoView({block:'start'})
+  }
+ }
+ show(false)
+ addEventListener('hashchange',()=>show(true))
+ atlas.querySelector('.pick').addEventListener('click',e=>{
+  if(e.target.closest('a')?.hash===location.hash)show(true)
  })
 }
