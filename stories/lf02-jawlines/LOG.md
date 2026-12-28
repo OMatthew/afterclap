@@ -80,3 +80,5 @@ Approved file SHA-256 08302210401684981fe5d34cd9ccd4cdd4b5eafd4e7e5642f64c54a6a8
 Median 76%, no three at a single line. All five heard the reason to pay a second time as our judgment. Two held on interest. An additional independent assessment recommended recording after checking the window, chair, road and hypothetical retest. The shoulder recess shows why the outline is repeatable. The road matters to the people paying for it. The unopened jar dates the second trial. Keep that date and both hypothetical outcomes visible in the cut. Do not suggest an app test was conducted.
 
 [Gate 4 PASS](review/voice-v13.md). The uninterrupted v13/B take runs 498.24 seconds, two independent full listens and replay of all three detector alerts. Use voice-13b for picture. [Engraving checks](review/sources-v13.md).
+
+[Gate 5 PASS](review/picture-v13.md). The reviewer identified problems in the phone placement and example labels. Two revisions cleared. The first 1920 × 1080 render started with source take B and the 175-caption sidecar.
