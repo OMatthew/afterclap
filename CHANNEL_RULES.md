@@ -130,7 +130,7 @@ No music or obligatory sting. Let the last image and narration finish the Short.
 Only Matthew handles accounts, passwords, deleting videos and comment replies. On Dec 16, 2026 he approved YouTube’s standard submission acknowledgment for this and all future Afterclap uploads. All other terms remain his to accept.
 
 ## Cadence and success bar
-Matthew approved the [trial and scorecard](pipeline/TRIAL-2026-12-15.md) on Dec 15. Two Shorts per week for five weeks, then measure in week six. One long pilot subject to the existing source-media hold. No daily posting, catch-up batches or second film.
+Matthew approved the [trial and scorecard](pipeline/TRIAL-2026-12-15.md) on Dec 15. Two Shorts per week for five weeks, then measure in week six. Matthew approved Jawlines alongside Minefields on Dec 28 under the same budget and gates. No daily posting, catch-up batches or third film.
 
 ## Independent review
 Follow the [current gate table](research/AUTONOMY-PLAN.md). Each maker is separate from the reviewer for that work. Require fresh script and listening reviews and an independent SHIP on the exact finished export, with sound and frames. Rerun every affected check after edits. A writer or prior version cannot supply sign-off.

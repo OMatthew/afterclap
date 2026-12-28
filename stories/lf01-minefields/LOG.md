@@ -80,3 +80,9 @@ Placement 01 clipped a transition and omitted the year context. Placement 02 res
 ## Dec 28 · v8 full picture and independent cut review
 
 [Picture and release record](review/picture-08.md). Cut-08, 8:18.875. [Factual refresh](review/refresh-v8.md), fresh art PASS and [independent SHIP](review/cut-08-independent.md) on the exact file, English sidecar, cover A and [revised description](description-v8.txt). Three source placements verified. The captioned review copy has identical audio and video streams. Physical handset check and submission-day refresh outstanding. No upload. All earlier film versions remain held.
+
+## Dec 28 · Mobile playback and final fact check
+
+[Player check](review/playback-08.md) passed on the encoded review copy using a 390 × 220 simulated display with real selectable subtitles. Two readers identified the draft qualification, refusal and distinct legal events. S20 visible by USB but direct Android connection blocked. Matthew prefers simulators where a physical device adds no specific benefit. No physical viewing claimed.
+
+A fresh checker revisited [the open claims](review/refresh-v8.md) on Dec 28. [Finnish reporting](https://yle.fi/a/74-20252040), [the Monitor](https://the-monitor.org/online-reader/landmine-monitor-2026), [December coverage](https://euobserver.com/255261/), [UN depositary](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-5&chapter=26&clang=_en), [HALO](https://www.halotrust.org/news/generations-of-safety-huambos-legacy-of-transformation/) and [the Flemish inventory](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/304293) support the existing wording. No change to the film, title, description or cover. Treat Finnish volume and production start as goals. Check again if delayed.

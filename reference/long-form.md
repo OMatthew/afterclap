@@ -75,15 +75,15 @@ The argument turns on an incentive anyone can recognize. Give the audience the d
 
 ## Essay backlog
 
-Matthew liked all six hooks on Dec 25 and singled out jawlines for its relevance to online audiences. These are leads to investigate. The [minefields pilot](#the-minefields-pilot) is the only film in production.
+Matthew liked all six hooks on Dec 25 and singled out jawlines for its relevance to online audiences. These are leads to investigate. Dec 28 update. Matthew commissioned [Jawlines](../stories/lf02-jawlines/LOG.md) alongside the [minefields pilot](#the-minefields-pilot). Keep the remaining pitches in reserve.
 
 **Dec 27 programming pass.** Nine essay directions so far. I would test the jawline score first, followed by the two childhood bedrooms, the missing hour and the hammer. The pilot gets its own decision first. A good pitch needs someone who might care before we mention the history, a particular source that changes how they see it, and something they could reasonably argue with us about afterward.
 
 ### Why are young men obsessed with their jawlines?
 
-First pitch to explore after the pilot decision. Compare the direct question with **When Did a Good Jawline Become a Measure of Character?** Only use the second title if the evidence supports that connection.
+Original pitch, now in development. Compare the direct question with **When Did a Good Jawline Become a Measure of Character?** Only use the second title if the evidence supports that connection.
 
-Open on a hand-inked profile. A red line follows the jaw. Pull back to reveal the edge of a phone. Let the viewer see what somebody thinks they can learn from that line. Later, put the same stroke on an actual historical illustration, if the source warrants it.
+Open on a hand-inked profile. A black pencil follows the shadow on paper. Keep red away from faces. Pull back to reveal the edge of a phone. Let the viewer see what somebody thinks they can learn from that line. Later, put the same stroke on an actual historical illustration, if the source warrants it.
 
 The question I’d follow is why a number can make a stranger’s opinion about your face feel like a fact. Find a modern example in its full context, then look for a physiognomy text that explicitly reads character from the jaw or chin. Check what each author actually claims. Rating attractiveness, guessing character and predicting success are three different judgments. If they differ, the change itself might be the story. A visual resemblance alone cannot establish descent.
 
