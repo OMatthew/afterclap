@@ -12,7 +12,7 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 | 1a | 24-b59 | Short | 8 learn | Public Dec 4. | weekly |
 | 1b | 20-first-sleep | Short | 8 learn | Public Nov 28. | weekly |
 | 1c | 21-turkey-pardon / 23-blue-hippo | Shorts | 8 learn | Review with the back catalogue. | weekly |
-| 3 | lf01-minefields | Long | 3–4 recheck · cut held | [Placement preview and legacy speed issue](../stories/lf01-minefields/LOG.md#dec-28--placement-preview-only-held-for-narration-and-source-review). Recheck script facts and recover or record natural-speed voice before rebuilding. Retain all three source leads. Compare [titles](../reference/long-form.md#the-minefields-pilot), re-cue documents and archive, check credits, captions, updated layout and chapters. New independent SHIP and upload-day refresh required. | hold |
+| 3 | lf01-minefields | Long | 4 voice · legacy cut held | [v7 script passed](../stories/lf01-minefields/review/decision-2026-12-28.md). Verify names and current plans, then stage new natural speech separately. Rebuild with all three source cues, new art and full cut review. | hold |
 | – | Sounds-human study | Process | advisory | Use for specific edits. Blind authorship guesses and sentence counts do not decide release. | ongoing |
 | – | 25b-cia-vaccine | Short | 2 parked | Matthew approved parking after [two fact failures](../stories/25b-cia-vaccine/LOG.md). No voice or new work. | – |
 | 1 | push-bar | Short | 8 learn · public | Theatre exit · Public Dec 16. First day and week reviewed privately. | Jan 13 |
@@ -21,7 +21,7 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 | 3 | australian-cash | Short | 7 scheduled | [Saved schedule](../stories/australian-cash/review/release-v1.md) for Monday, December 28 at 2:30 PM CT. Schedule reverified Dec 28 before release. Check public playback after release. Do not re-upload. | Dec 29 / Jan 4 / Jan 25 |
 | 5 | Boston courts | Shorts | 2 research | Verify the exact court and the homes lost before the highway fight. Start with a train under the hoop. | Jan 18 |
 | 5 | Alaska checks | Short | 3 script | [Same-day draft](../stories/alaska-checks/review/hook-comparison.md). Tighten the neighbors and distinguish later applications for children before audio. | Jan 6 |
-| 5 | Grand Teton | Short | 4 voice | [Price opening v3 passed](../stories/grand-teton/review/script-v3.md). Record at natural speed after checking for duplicates. Confirm 45–60 seconds and run voice checks before art. | Jan 4 |
+| 5 | Grand Teton | Short | 5 art | [v4-B approved locally](../stories/grand-teton/LOG.md#dec-28--voice-approved-for-art). Draw the square, migration, fence and $10 payoff. Keep media local. Fresh art and cut reviews before scheduling. | Jan 4 |
 | 5 | Tim Hortons | Short | 4 voice | [v4 passed](../stories/tim-hortons/review/script-v4.md). Keep the phone in the pocket and let the same app deliver the settlement offers. Check existing work before recording. | Jan 11 |
 | 5 | Egg sling | Short | 1 editorial hold | [Hold v3](../stories/egg-sling/LOG.md). Both takes short. No more recording, art or scheduling. No substitute. Skip if still held. | Dec 30 |
 | 5 | Oregon Trail · could you really float a covered wagon? | Short | 3 script | [Meeker’s Snake River crossing](../stories/oregon-trail/LOG.md). Compare openings on the box carrying its wheels. | Jan 13 |

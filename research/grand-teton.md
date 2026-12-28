@@ -18,3 +18,7 @@ The [public lands discussion](https://www.reddit.com/r/PublicLands/comments/1ekp
 Indexed YouTube results included [general inholdings](https://www.youtube.com/watch?v=iz_D7VXV6KI), [sale approval](https://www.youtube.com/watch?v=zCwrfWPmlJc) and a [trust-land forum](https://www.youtube.com/watch?v=Nj0DkFH2ooM). No exact match found for the fixed outline plus the funding gap. Search coverage is incomplete. Compare the boundary and funding openings before drafting.
 
 Draw a fresh map using §324(c) and the agreement exhibit for geography. No borrowed art or news footage. Stick to historical facts. Reopen sources before scripting and check any current access claim separately.
+
+## Dec 28 · What the fence and the last gift add
+
+[Interior](https://www.doi.gov/node/61081) places the start of the migration here. [NPS](https://www.nps.gov/places/000/path-of-the-pronghorn-turnout.htm) describes a journey of up to 150 miles, 60 mph sprints and the tendency to crawl under fences. The animal slows and ducks. Never show a 150-mile sprint or an impassable wall. [WyoFile](https://wyofile.com/after-decades-of-political-maneuvering-grand-teton-buys-wyomings-kelly-parcel-today/) reports advocacy for auction and the possibility of private housing. Ghost in a possible development only. [The Foundation](https://www.gtnpf.org/blog-post/kelly-parcel-purchased-and-preserved-in-grand-teton-national-park) reports gifts ranging from $10 to $15 million, with bridge financing against some pledges. A ten-dollar gift is documented. Its donor, method and order are unknown.

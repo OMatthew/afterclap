@@ -21,3 +21,15 @@ Carry one unresolved choice through the price gap. Would you spend the differenc
 ## Dec 28 · Gate 3 passed on the price opening
 
 [Three reads](review/hook-comparison.md) and [v3 with independent checks](review/script-v3.md). Retained the earlier [narration](review/narration-v2.txt). No matching upload among 29 Shorts or existing take or master in project media. The new recording will need normal-speed generation, confirmation of duration, alignment, detector and independent listening before art. Jan 4 slot unchanged.
+
+## Dec 28 · Voice approved for art
+
+External review of [v3](review/script-v3.md) by Opus 5.6 High and Gemini Neon placed the school obligation earlier. The title keeps the paradox Opus liked, with the actual price. Two natural reads of [v3](review/narration-v3.txt) ran 40.20 and 39.55 seconds. One unsuccessful voice round. Neither advanced. The new [v4](review/script-v4.md) earns the time with a fence, an animal in motion and a ten-dollar gift. [Evidence](../../research/grand-teton.md#dec-28--what-the-fence-and-the-last-gift-add).
+
+Independent facts PASS on the exact v4 title, cover and words. Five isolated reads, all PASS and END. All understood ownership, schools, the risk of development and the private contribution. All five wondered why lawmakers set that particular premium. In art, label the $100m minimum as the legislature's condition and the $62m federal contribution as the appraisal. Avoid inventing a motive or suggesting schools received cash immediately. The public auction was a proposal. The actual sale went directly to the federal government.
+
+Gate 4 PASS on v4-B, 48.1175 s. Two independent listeners heard both complete natural Darren v4 takes and preferred B for its quieter pauses and the ten-dollar landing. Both confirmed the amounts, speed, distance, names and wording. B has zero detector flags. A was the same length, with flags at 8.47–8.55 and 42.17 seconds. Both listeners heard natural pauses or breath. A remains unused.
+
+Local master folder ~/Desktop/Projects/afterclap-misc/voice/short-31-grand-teton/v4-B/approved contains the matching narration, voice.mp3, voice.json and words.json. SHA-256 972b65f936b2d2852acd3ea5266cf29d2e83e9bc2b40ab3d1992ce9ecd5c25f1. Keep media local. The ordinary small.en and base.en transcripts scored 0.923 with numerals and dropped both “dollars” tokens. For an independent word-for-word transcript, the local spoken/align.py wrapper suppressed digit and dollar glyphs in base.en, with no script prompt or scoring change. words.py reported 0.983. Listeners confirmed “start” and “sixty-two.” The zero-duration “a” in “Give them a fence” was timed from small.en along with its neighbors through “though.” All 147 tokens match, with positive durations and no overlap. No audio edit.
+
+Next draw an original outline with the square touching the eastern edge. Leave that edge in place through the last frame. Run one line from the route to a fence rail and back to the map. Keep the animal visible while the price changes hands. End on the $10 beside the square. Check at phone width, then fresh art and cut reviews. Jan 4 remains conditional.
