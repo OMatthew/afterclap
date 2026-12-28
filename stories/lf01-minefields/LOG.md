@@ -72,3 +72,7 @@ Placement 01 clipped a transition and omitted the year context. Placement 02 res
 ## Dec 28 · Script v7 passed, old edit held
 
 [Decision, evidence and reviewer record](review/decision-2026-12-28.md). [v7](review/script-v7.txt) is the next recording script. The existing root narration and timeline still describe the legacy cut. Stage new voice separately. No new audio or release for this film.
+
+## Dec 28 · v8 narration and the Clinton insert
+
+[Script v8](review/script-v8.txt) passed independent facts and five isolated reads. [Natural voice and evidence](review/voice-v8.md) passed at 8:17.74 including the archive, with three complete takes and draft captions. [New scene plan](review/scene-plan-v8.md). Use the local voice-08 directory. Next rebuild and review art against these timings. No final cut or release.

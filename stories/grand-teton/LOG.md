@@ -33,3 +33,9 @@ Gate 4 PASS on v4-B, 48.1175 s. Two independent listeners heard both complete na
 Local master folder ~/Desktop/Projects/afterclap-misc/voice/short-31-grand-teton/v4-B/approved contains the matching narration, voice.mp3, voice.json and words.json. SHA-256 972b65f936b2d2852acd3ea5266cf29d2e83e9bc2b40ab3d1992ce9ecd5c25f1. Keep media local. The ordinary small.en and base.en transcripts scored 0.923 with numerals and dropped both “dollars” tokens. For an independent word-for-word transcript, the local spoken/align.py wrapper suppressed digit and dollar glyphs in base.en, with no script prompt or scoring change. words.py reported 0.983. Listeners confirmed “start” and “sixty-two.” The zero-duration “a” in “Give them a fence” was timed from small.en along with its neighbors through “though.” All 147 tokens match, with positive durations and no overlap. No audio edit.
 
 Next draw an original outline with the square touching the eastern edge. Leave that edge in place through the last frame. Run one line from the route to a fence rail and back to the map. Keep the animal visible while the price changes hands. End on the $10 beside the square. Check at phone width, then fresh art and cut reviews. Jan 4 remains conditional.
+
+## Dec 28 · v2 approved and scheduled for January 4
+
+The first image asks why land inside the park cost $100 million. The boundary holds still as ownership changes. A running pronghorn has to crouch at a possible fence. The envelope at the end belongs to the smallest gift.
+
+[Art and corrections](review/art-v2.md) · [Independent SHIP](review/cut-v2.md) · [Saved schedule](review/release-v2.md). The 48.6 s master passed on the second cut. Keep this upload. Verify public playback after the scheduled time and record actual release time locally. Compare how many stay through ownership, the money split and the gift.
