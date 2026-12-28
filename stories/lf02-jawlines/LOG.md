@@ -1,6 +1,6 @@
 # Jawlines · Dec 28, 2026
 
-Matthew asked to fast-track long form and then approved both films within the existing budget and checks. [Trial amendment](../../pipeline/TRIAL-2026-12-15.md#december-28-amendment). No recording, artwork or submission yet.
+Matthew asked to fast-track long form and then approved both films within the existing budget and checks. [Trial amendment](../../pipeline/TRIAL-2026-12-15.md#december-28-amendment).
 
 ## Independent reviews
 
@@ -82,3 +82,26 @@ Median 76%, no three at a single line. All five heard the reason to pay a second
 [Gate 4 PASS](review/voice-v13.md). The uninterrupted v13/B take runs 498.24 seconds, two independent full listens and replay of all three detector alerts. Use voice-13b for picture. [Engraving checks](review/sources-v13.md).
 
 [Gate 5 PASS](review/picture-v13.md). The reviewer identified problems in the phone placement and example labels. Two revisions cleared. The first 1920 × 1080 render started with source take B and the 175-caption sidecar.
+
+[Gate 6 SHIP](review/cut-01-independent.md). Independent review passed on the complete 8:19.375 cut. All 175 captions checked. The lead checked six passages in a phone-size player. The description links directly to the illustrated edition.
+
+## What to check after publication
+
+The simulated readers disagreed about leaving the phone for the chair, the road and the retest. Compare the following passages against the surrounding retention curve at seven and 28 days. Note traffic sources and sample size. The reader estimates were editorial tests, never audience measurements.
+
+| Time | Question |
+|---|---|
+| 0:03–0:30 | After the jawline score, do viewers stay through the correction about skin and the joke about the garage? |
+| 1:00–1:20 | Does the ten-second comparison carry people into the shoulder recess? |
+| 2:41–2:59 | Do viewers stay long enough to see the road reach the kitchen? |
+| 3:36–4:10 | When the candidate starts dating, does changing the question carry the photo comparison? |
+| 6:46–7:18 | Do viewers follow the move from a month of moisturizer back to the first morning? |
+| 7:48–8:19 | How many reach the chair callback, the reason to keep paying and the last pair of photos? |
+
+Record any local dips or replays and the share remaining at the answer. A change at a timestamp alone cannot establish its cause. If Studio lacks enough data, leave that question open.
+
+## Gate 7 · Scheduled Jan 5
+
+An independent helper verified the channel, stop conditions and four release file hashes, then uploaded once. Studio cleared copyright and Community Guidelines. SD and HD processing finished. Saved title, cover, description including chapters and credits, English, Education, general audience, no paid promotion and AI disclosure verified. No Shorts playlist. All 175 manual English caption texts matched on reopening. Studio displayed 8:20 for the 8:19.375 file. Private preview played through 0:04.
+
+Saved and reopened Tuesday, Jan 5, 2027 at 2:30 PM Chicago, UTC−06. Private until release, Premiere off. The lead chose the same slot a week after Minefields to separate the opening weeks and preserve the Shorts calendar. Keep the private receipt outside Git. Check public playback and captions after release and measure from actual publication. Day 28 is expected Feb 2, after the trial.

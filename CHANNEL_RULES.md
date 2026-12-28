@@ -4,7 +4,7 @@ Matthew owns Afterclap. ChatGPT/Codex leads with independent reviewers. The [six
 Started 2026-10-05.
 
 ## What the channel is
-Vertical Shorts (45–60 s) and one long pilot. Answer an everyday question or a question about a consequential decision with a true chain of cause and effect. Wonder and dry wit. No morals.
+Vertical Shorts (45–60 s) and two approved long films, Minefields and Jawlines. Answer an everyday question or a question about a consequential decision with a true chain of cause and effect. Wonder and dry wit. No morals.
 
 **Understanding the modern world through the strange, forgotten and surprisingly relevant stories of the past.**
 
@@ -94,7 +94,7 @@ Long videos (not Shorts) keep the hand-inked style but may drop in real source m
 - It sits on the paper: a taped-on photo, a small inked TV, projector or radio frame, with captions for any speech. The paper strip and the paint stay; no full-screen stock-footage cuts.
 - Short and sparing: about 3-10 s each, roughly one every 1-2 minutes, only where it proves or adds what the narration can't. It also breaks up the single-narrator rhythm (see "Sound like a person").
 - Rights first: prefer public-domain and government sources (US military/DoD, National Archives, Library of Congress, NASA, other public-domain archives); credit every clip in the description. Licensed news footage (BBC, AP, Pathé, etc.) only as short commented excerpts after a Content ID risk check, or not at all.
-- Shorts stay as they are for now. First use: lf01-minefields (held for it, 2026-12-15).
+- Shorts stay as they are for now. The [Minefields v8 review](stories/lf01-minefields/review/cut-08-independent.md) cleared the archival excerpts on Dec 28.
 
 ## Look
 - Black-and-white line art on warm paper, lots of empty space.
