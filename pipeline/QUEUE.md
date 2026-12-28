@@ -12,8 +12,8 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 | 1a | 24-b59 | Short | 8 learn | Public Dec 4. | weekly |
 | 1b | 20-first-sleep | Short | 8 learn | Public Nov 28. | weekly |
 | 1c | 21-turkey-pardon / 23-blue-hippo | Shorts | 8 learn | Review with the back catalogue. | weekly |
-| 1 | lf02-jawlines | Long | 3 rewrite | [Script record](../stories/lf02-jawlines/LOG.md). Run alongside Minefields under [Dec 28 approval](TRIAL-2026-12-15.md#december-28-amendment). No pilot-result wait. | now |
-| 1 | lf01-minefields | Long | 6 SHIP · caption playback passed | [390 px playback](../stories/lf01-minefields/review/playback-08.md) and [release record](../stories/lf01-minefields/review/picture-08.md). Refresh expiring claims and channel status before fresh release helper. Preserve the Shorts calendar. | now |
+| 1 | lf02-jawlines | Long | 3 review | v9 read under eight minutes. [Script record](../stories/lf02-jawlines/LOG.md). Run alongside Minefields under [Dec 28 approval](TRIAL-2026-12-15.md#december-28-amendment). No pilot-result wait. | now |
+| 1 | lf01-minefields | Long | 7 scheduled | [Reopened and verified](../stories/lf01-minefields/LOG.md#gate-7--scheduled-dec-29) for Dec 29, 2:30 PM Central. Check public playback, captions, related link from #22 and record day 28 separately. Do not re-upload. | Dec 29 / Jan 26 |
 | – | Sounds-human study | Process | advisory | Use for specific edits. Blind authorship guesses and sentence counts do not decide release. | ongoing |
 | – | 25b-cia-vaccine | Short | 2 parked | Matthew approved parking after [two fact failures](../stories/25b-cia-vaccine/LOG.md). No voice or new work. | – |
 | 1 | push-bar | Short | 8 learn · public | Theatre exit · Public Dec 16. First day and week reviewed privately. | Jan 13 |

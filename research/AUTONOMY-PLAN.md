@@ -24,7 +24,7 @@ Nothing shipped from Nov 13 to Nov 20: the planned Shorts (sliced bread, turkey 
 | 7. Publish | fresh low-cost helper | Account and channel checks; title and cover leave the payoff open and the film earns any bold claim; disclosure footer; time-sensitive line re-checked that day |
 | 8. Learn | lead, weekly | Studio numbers into `research/ANALYTICS-*.md`; what to keep or change, decided on data from at least 5 uploads, not one |
 
-Each reviewer must be independent of the maker. Log version, evidence and verdict. A failed gate sends the story back one stage with the reason written down. Two fails at the same gate, or reviewers who disagree, goes to Matthew as a short written choice.
+Each reviewer must be independent of the maker. Log version, evidence and verdict. A failed gate sends the story back one stage with the reason written down. Matthew delegated editorial judgment on Dec 28, 2026. After two editorial holds or conflicting recommendations, the lead records the disagreement, checks the evidence and chooses a different treatment or parks the story. Give the revised version to fresh independent reviewers and rerun all affected gates. If a specific question remains disputed, get a fresh independent assessment of that question. An unresolved factual, clarity, rights or safety issue blocks release. Keep spending and time inside the trial. Summarize outcomes in the digest. Only interrupt Matthew for a decision requiring his authority, an account or sign-in problem, policy flag, or channel stop condition. No self-approval or automatic pass.
 
 ### Reviewing an argument (Dec 25, 2026)
 
@@ -32,15 +32,15 @@ Use the [channel guidance](../CHANNEL_RULES.md#long-form-essays-and-strong-opini
 
 1. At selection, ask what the historical evidence changes about a present-day question. A comparison can be illuminating even when neither event caused the other.
 2. In the claim table, separate the sourced facts from our interpretation or forecast. Check the strongest objection. For a forecast, record the basis, the time horizon and an observable result that would count against it.
-3. Ask cold readers what the title promised, which scene delivered it and where our judgment began. Ask the checker to identify any unsupported premise, misleading omission or implied certainty. Reviewers can disagree with the conclusion and still pass a well-supported argument. Distinguish that from conflicting gate verdicts, which still go to Matthew.
+3. Ask cold readers what the title promised, which scene delivered it and where our judgment began. Ask the checker to identify any unsupported premise, misleading omission or implied certainty. Reviewers can disagree with the conclusion and still pass a well-supported argument. Distinguish that from conflicting gate verdicts, which require independent resolution under the Dec 28 rule.
 4. At the learning stage, revisit dated predictions when the evidence is available. Record misses as well as hits.
 
 ### Voice detector decisions
 
-Matthew approved this exception on Dec 15, 2026. Record the raw detector output, precise flag times and exact take. Two independent listeners who did not produce the recording must each hear the full take, replay the flagged passages and document why each is a false alarm. Collect their opinions separately. Both must agree before clearing any flag. Keep their notes and the untouched recording. A genuine or disputed noise blocks the take. The usual escalation for disagreement or two failures still applies. All other voice checks stay in force.
+Matthew approved this exception on Dec 15, 2026. Record the raw detector output, precise flag times and exact take. Two independent listeners who did not produce the recording must each hear the full take, replay the flagged passages and document why each is a false alarm. Collect their opinions separately. Both must agree before clearing any flag. Keep their notes and the untouched recording. A genuine or disputed noise blocks the take. A disputed take stays blocked. Use a fresh take or park the story under the Dec 28 rule. All other voice checks stay in force.
 
 ## Staying clearly "not mass-produced"
-- Two fully gated Shorts in each of five weeks. No extra film beyond lf01. No compensating for skipped slots.
+- Two fully gated Shorts in each of five weeks. Only the approved lf01 and lf02 long films. No compensating for skipped slots.
 - Every story is original research with sources in the description; no story is a re-skin of another.
 - Variety rule: openings, structures and paint moves rotate; an independent monthly "template audit" of the last 10 uploads asks whether a viewer could tell they came from a template, and lists fixes.
 - The constant parts are the brand (paper, ink, red paint, the narrator), not the story shape.
