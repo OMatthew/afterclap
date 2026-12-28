@@ -34,3 +34,7 @@ The comparison rests on independent records of each practice. The psychology pap
 [White et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5391387/), Profile Image Dataset and Selection experiment, Fig. 3. Twelve photos per participant. The comparison uses the mean rating difference between the choices most and least likely to be used. Unfamiliar selectors had a larger gap for impressions of competence and trustworthiness. The difference for attractiveness was not significant. Use no student pictures. The job, mother, photocopier and second immediate selfie are imagined. We have no test data for variation on repeated scans. The two hypothetical outcomes show why a baseline matters.
 
 v11 removes the mother anecdote. The paired professional profiles illustrate the design. The two average differences and lack of a statistically significant advantage for attractiveness refer to the overall Selection experiment across contexts. No claim about finding dates or getting a job.
+
+v12 uses only Todorov and Porter for the change in picture choice. The brother, dinner question, jacket, hypothetical vote and both outcomes of the ten-second test are the narrator's examples. No claims drawn from White in this version. No estimate of what score Sam thought his skin deserved.
+
+v13 omits the speech at the wedding. The example of finishing last on an exam with 90 points illustrates an arithmetic possibility. No inference about any Umax reference group or the actual class of the narrator.

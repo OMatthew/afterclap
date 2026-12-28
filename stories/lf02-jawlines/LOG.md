@@ -58,3 +58,25 @@ The two original downloads ran 410.80 and 408.96 seconds, both below eight minut
 The ten-second retake gives the viewer an immediate way of thinking about the moisturizer story. [v10](review/script-v10.txt) also tried White's experiment on the strongest reason to seek a second opinion. The checker confirmed the research but held the invented childhood anecdote. Jake 7/40%, Marcus 8/78%, Dana 8/74%, Tyler 7/35%, Priya 8/74%. All five flagged the turn to the anonymous inventor. Three or more exits in the same place block even with a median of 74%. No audio generation for this draft.
 
 [v11](review/script-v11.txt) names Umax first, moves the fourteen points ahead of the chair, drops the framed picture and gives the pastor a name at once. Mark all the imagined examples. The first number was Sam's jaw, the light comment concerned his skin and the gap belongs to Shaan.
+
+### v11 and v12 · script holds
+
+- v11. Jake 7/45%, Marcus 8/80%, Dana 8/76%, Tyler 6.5/35%, Priya 8.5/78%. Median 76%. Four at risk around the chair, and too much mental arithmetic for the listeners in the profile experiment. The checker wanted evidence of the exact estimate of Sam's own skin score. Cut that estimate and White's experiment. The immediate ten-second comparison now motivates the shoulder recess.
+- [v12](review/script-v12.txt). Facts passed. Jake 8/72%, Marcus 8/80%, Dana 8/75%, Tyler 7/35%, Priya 8/74%. Median 74%. Four identified the same second wedding story as an exit risk. Held. Remove it and name the potential score directly to avoid confusion with the earlier percentile.
+- [v13](review/script-v13.txt) introduces the show by name, goes directly from the wedding to paying a stranger and uses an exam to show why points alone tell us little about rank. Keep the exam visibly imaginary. Each version checked for unexplained jargon, earned jokes, names, hook, announcements, repetition and the spoken chain. The matching shadow drawings and the two uses for the same photograph are the two visual comparisons.
+
+### Gate 3 · v13 PASS
+
+Approved file SHA-256 08302210401684981fe5d34cd9ccd4cdd4b5eafd4e7e5642f64c54a6a83f650a. Title and cover checked with the full narration. Independent fact PASS. Show the evenly split dinner vote as 50 and 50. Caption “fifty one way” with a break after “fifty” if possible.
+
+| Reader | Click /10 | End | Risk |
+|---|---:|---:|---|
+| Jake | 7 | 40% | Would leave at the window trial. |
+| Marcus | 8 | 80% | Road story, saved by the kitchen. |
+| Dana | 8 | 80% | Road story. Keep the app visible. |
+| Tyler | 7 | 35% | Would leave at the old chair. |
+| Priya | 8.5 | 76% | Wall example. Chair return earns it. |
+
+Median 76%, no three at a single line. All five heard the reason to pay a second time as our judgment. Two held on interest. An additional independent assessment recommended recording after checking the window, chair, road and hypothetical retest. The shoulder recess shows why the outline is repeatable. The road matters to the people paying for it. The unopened jar dates the second trial. Keep that date and both hypothetical outcomes visible in the cut. Do not suggest an app test was conducted.
+
+[Gate 4 PASS](review/voice-v13.md). The uninterrupted v13/B take runs 498.24 seconds, two independent full listens and replay of all three detector alerts. Use voice-13b for picture. [Engraving checks](review/sources-v13.md).
