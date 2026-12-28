@@ -20,7 +20,7 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 | 2 | samoa-payday | Short | 8 learn · public | [Dec 23](https://www.youtube.com/shorts/5Bv1RAOG3X0). [Replacement verified](../stories/samoa-payday/LOG.md). Original private. First day recovered. | Dec 30 / Jan 20 |
 | 3 | australian-cash | Short | 7 scheduled | [Saved schedule](../stories/australian-cash/review/release-v1.md) for Monday, December 28 at 2:30 PM CT. Schedule reverified Dec 28 before release. Check public playback after release. Do not re-upload. | Dec 29 / Jan 4 / Jan 25 |
 | 5 | Boston courts | Shorts | 2 research | Verify the exact court and the homes lost before the highway fight. Start with a train under the hoop. | Jan 18 |
-| 5 | Alaska checks | Short | 3 script | [Same-day draft](../stories/alaska-checks/review/hook-comparison.md). Tighten the neighbors and distinguish later applications for children before audio. | Jan 6 |
+| 5 | Alaska checks | Short | 4 voice | [v7 passed](../stories/alaska-checks/review/gate-v7.md). Check existing takes, exports and Studio before recording. Listen for “more than you” and the later forms. | Jan 6 |
 | 5 | Grand Teton | Short | 7 scheduled | [Verified January 4 at 2:30 PM CT](../stories/grand-teton/review/release-v2.md). Check public playback after release. Do not re-upload. | Jan 5 / Jan 11 / Feb 1 |
 | 5 | Tim Hortons | Short | 4 voice | [v4 passed](../stories/tim-hortons/review/script-v4.md). Keep the phone in the pocket and let the same app deliver the settlement offers. Check existing work before recording. | Jan 11 |
 | 5 | Egg sling | Short | 1 editorial hold | [Hold v3](../stories/egg-sling/LOG.md). Both takes short. No more recording, art or scheduling. No substitute. Skip if still held. | Dec 30 |
