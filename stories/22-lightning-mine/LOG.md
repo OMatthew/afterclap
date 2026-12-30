@@ -21,3 +21,7 @@
 - Publish: v4 replaces the scheduled v3 upload (lcHt58t8TE4 set to Private, not deleted: Matthew's to delete).
 - Re-uploaded as 1Ekpquxtv38, scheduled Wed Dec 2, 2:30 PM CT (Chicago picked first); fields re-read; old lcHt58t8TE4 set to Private (not deleted).
 - 2026-12-02 2:46 PM: Public confirmed (title, footer); 20 first sleep's related video now 22; 24's related video set to 22.
+
+## Dec 30 · Related video open
+
+The public Short still points to B-59. [Minefields](../lf01-minefields/LOG.md) is listed. Verify playback and captions and reconcile the related link with signed-in access. No edit made.

@@ -21,3 +21,7 @@ After nearer work, check local activity, existing takes, exports and Studio uplo
 ## Dec 27 · Schedule rechecked
 
 Verified existing schedule in Afterclap Studio for Dec 28 at 2:30 PM Central (UTC−6), no visible notice. Leave it in place. Confirm public playback after release. First day on Dec 29 after release time.
+
+## Dec 30 · Listed publicly
+
+[Australian cash](https://www.youtube.com/shorts/dw87PjkLafo) matches the public channel and archive entry. Player kept buffering after reload. Confirm playback, English cues, actual publication time, notices and the private release record on the Mac. Recover first day privately. No upload or archive change.

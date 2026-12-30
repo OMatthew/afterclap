@@ -92,3 +92,9 @@ A fresh checker revisited [the open claims](review/refresh-v8.md) on Dec 28. [Fi
 The independent release helper checked the current channel and stop conditions, then submitted the exact [approved export, cover, caption sidecar and description](review/cut-08-independent.md) once. Studio reported no issues on copyright or Community Guidelines. The helper verified one 8:19 film, SD and HD processing complete, English manual captions published and all 165 cue texts matching, cover A, chapters and credits, audience, language, Education category, no paid promotion and AI disclosure. Kept the film out of the Shorts playlist.
 
 Saved and reopened Tuesday, December 29, 2026 at 2:30 p.m. Chicago, UTC−06. Private until then. No other edits. Verify actual public playback and captions after release, then check the related video from #22. The private record and link stay outside Git. Measure day 28 from actual publication.
+
+## Dec 30 · Public listing confirmed, playback open
+
+[Why Do Countries Want Landmines Back?](https://www.youtube.com/watch?v=Yh7wiVnWSrU) appeared on @afterclapstories/videos at 8:19. The player offered manual English separately from automatic captions. Selected manual English, but playback buffered at 0:00 even after reload. Neither moving picture nor rendered cues verified here. This does not establish a defect in the upload.
+
+[Messines](https://www.youtube.com/shorts/1Ekpquxtv38) still links to B-59. Verify playback, visible cues and the matching private record first. Reconcile the link in the correct Studio channel. Keep the approved article and timeline private until the fresh receipt and protected build pass. No deployment or IndexNow submission.

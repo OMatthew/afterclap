@@ -1,4 +1,4 @@
-# Afterclap queue (updated 2026-12-28, ChatGPT lead)
+# Afterclap queue (updated 2026-12-30, ChatGPT lead)
 
 **Trial active** since Matthew’s Dec 15 approval. [Slots, budget and scorecard](TRIAL-2026-12-15.md) · [channel review](../research/CHANNEL-REVIEW-2026-12-15.md). Two fully gated Shorts per week for five weeks, week six for measurement. Conditional Wed and Mon 2:30 PM Central slots. Skip missed slots. No catch-up posts.
 
@@ -8,23 +8,23 @@ Stages: 1 topic, 2 research, 3 script, 4 voice, 5 art, 6 cut, 7 publish, 8 learn
 
 | Pri | Story | Format | Stage | Next action | Due |
 |---|---|---|---|---|---|
-| 1 | 22-lightning-mine | Short | 8 learn | Public Dec 2. Related video to lf01 when out. | when lf01 is out |
+| 1 | 22-lightning-mine | Short | 8 learn | Public Dec 2. Still links to B-59. Reconcile after lf01 playback clears. | next connected check |
 | 1a | 24-b59 | Short | 8 learn | Public Dec 4. | weekly |
 | 1b | 20-first-sleep | Short | 8 learn | Public Nov 28. | weekly |
 | 1c | 21-turkey-pardon / 23-blue-hippo | Shorts | 8 learn | Review with the back catalogue. | weekly |
 | 1 | lf02-jawlines | Long | 7 scheduled | [Jawlines](../stories/lf02-jawlines/LOG.md#gate-7--scheduled-jan-5) Jan 5, 2:30 PM Central. Recheck dated claims on Jan 4, then verify public playback and English captions after release and publish the approved [jawlines companion](../site/README.md). [Review retention](../stories/lf02-jawlines/LOG.md#what-to-check-after-publication) separately. Do not re-upload. | Jan 4–6 / Jan 12 / Feb 2 |
-| 1 | lf01-minefields | Long | 7 scheduled | [Reopened and verified](../stories/lf01-minefields/LOG.md#gate-7--scheduled-dec-29) for Dec 29, 2:30 PM Central. Check public playback, captions and related link from #22. Publish the approved [minefields companion](../site/README.md) and record day 28 separately. Do not re-upload. | Dec 29–30 / Jan 5 / Jan 26 |
+| 1 | lf01-minefields | Long | 7 public listing | [Minefields](https://www.youtube.com/watch?v=Yh7wiVnWSrU) listed. Manual English offered. [Playback and visible cues pending](../stories/lf01-minefields/LOG.md). Reconcile #22 and publish companion only after checks. No re-upload. | next connected check / Jan 5 / Jan 26 |
 | – | Sounds-human study | Process | advisory | Use for specific edits. Blind authorship guesses and sentence counts do not decide release. | ongoing |
 | – | 25b-cia-vaccine | Short | 2 parked | Matthew approved parking after [two fact failures](../stories/25b-cia-vaccine/LOG.md). No voice or new work. | – |
 | 1 | push-bar | Short | 8 learn · public | Theatre exit · Public Dec 16. First day and week reviewed privately. | Jan 13 |
 | – | oregon-picnic | Short | parked | Dec 21 missed. Keep [v2](../stories/oregon-picnic/review/script-v2.md) for the archive. No catch-up. | – |
-| 2 | samoa-payday | Short | 8 learn · public | [Dec 23](https://www.youtube.com/shorts/5Bv1RAOG3X0). [Replacement verified](../stories/samoa-payday/LOG.md). Original private. First day recovered. | Dec 30 / Jan 20 |
-| 3 | australian-cash | Short | 7 scheduled | [Saved schedule](../stories/australian-cash/review/release-v1.md) for Monday, December 28 at 2:30 PM CT. Schedule reverified Dec 28 before release. Check public playback after release. Do not re-upload. | Dec 29 / Jan 4 / Jan 25 |
+| 2 | samoa-payday | Short | 8 learn · public | [Dec 23](https://www.youtube.com/shorts/5Bv1RAOG3X0). [Replacement verified](../stories/samoa-payday/LOG.md). Original private. First day recovered. Retrieve day seven privately after Dec 30 at 2:30 PM CT. | Dec 30 / Jan 20 |
+| 3 | australian-cash | Short | 7 public listing | [Listed](https://www.youtube.com/shorts/dw87PjkLafo). [Playback and captions pending](../stories/australian-cash/LOG.md). Recover first day privately. No re-upload. | next connected check / Jan 4 / Jan 25 |
 | 5 | Boston courts | Shorts | 2 research | Verify the exact court and the homes lost before the highway fight. Start with a train under the hoop. | Jan 18 |
-| 5 | Alaska checks | Short | 3 script | [Same-day draft](../stories/alaska-checks/review/hook-comparison.md). Tighten the neighbors and distinguish later applications for children before audio. | Jan 6 |
+| 5 | Alaska checks | Short | 4 voice | [v9 same week](../stories/alaska-checks/LOG.md) only. Check existing takes, masters, Studio and stop conditions first. Natural 45–60 s take and all remaining gates required. | Jan 6 |
 | 5 | Grand Teton | Short | 7 scheduled | [Verified January 4 at 2:30 PM CT](../stories/grand-teton/review/release-v2.md). Check public playback after release. Do not re-upload. | Jan 5 / Jan 11 / Feb 1 |
 | 5 | Tim Hortons | Short | 4 voice | [v4 passed](../stories/tim-hortons/review/script-v4.md). Keep the phone in the pocket and let the same app deliver the settlement offers. Check existing work before recording. | Jan 11 |
-| 5 | Egg sling | Short | 1 editorial hold | [Hold v3](../stories/egg-sling/LOG.md). Both takes short. No more recording, art or scheduling. No substitute. Skip if still held. | Dec 30 |
+| 5 | Egg sling | Short | 1 skipped | [Hold v3](../stories/egg-sling/LOG.md). Both takes short. No more recording, art or scheduling. No substitute. Dec 30 skipped. | Dec 30 |
 | 5 | Oregon Trail · could you really float a covered wagon? | Short | 3 script | [Meeker’s Snake River crossing](../stories/oregon-trail/LOG.md). Compare openings on the box carrying its wheels. | Jan 13 |
 | – | Petrov | Unassigned | backlog | Outside this trial. | – |
 | – | UFOs / UAPs | Long | backlog | [Cameras everywhere](../reference/long-form.md#why-do-we-still-have-ufos-with-cameras-everywhere). Project Blue Book interviews and a modern infrared recording. No change to existing priorities. | after pilot decision |
