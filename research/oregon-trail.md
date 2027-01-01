@@ -11,3 +11,13 @@
 [May 2026 conversation](https://www.reddit.com/r/nostalgia/comments/1tnu75t/oregon_trail/) recalls the game choice. [OCTA](https://www.youtube.com/watch?v=_LptUAhcihg&t=128s) already covers caulking. Indexed results did not establish an exact wheel reversal Short. Native results unverified. [Designer background](https://www.philipbouchard.com/oregon-trail/crossing-rivers.html) for context only. No direct inspiration claim. Historical evidence stable. Refresh overlap and links before lock.
 
 [US public domain book record](https://www.gutenberg.org/ebooks/52652). Use original drawings only. No game assets, photos, facsimiles or clips. A still would lose the motion of the same rim changing jobs.
+
+## Jan 1, 2027 · The price of a crossing
+
+[Meeker, pp. 47–48](https://www.gutenberg.org/cache/epub/52652/pg52652-images.html) says he had used up his money outfitting in Iowa. The other travelers asked three to five dollars **per wagon**, with livestock to swim separately. They used wagon beds as a ferry. He describes following their example himself. No claim that he bought a ticket or was turned away. Both versions describe the other travelers' makeshift ferry. Omit the number of beds, rigging and precise location. The later account by the same man adds no independent witness.
+
+[Brown, pp. 13–14](https://tile.loc.gov/storage-services/service/mss/wpalh/wpalh-30020231/wpalh-30020231.pdf#page=15) distinguishes floating the boxes from fording with them raised. [Bristol, PDF p. 9](https://museumofthemountainman.com/wp-content/uploads/2013/12/facingpagesbrochure.pdf#page=9) describes detaching and sealing beds and putting dismantled wagon parts aboard. Neither witnessed Meeker's load. Keep the water over the edge, omit an exact freeboard. Never demonstrate a specific placement of the axles or the use of a particular knife.
+
+A [river-choice discussion](https://www.reddit.com/r/Xennials/comments/1ap4g3l/) and the May nostalgia thread explain why a viewer might send this to an old classmate. A fresh indexed YouTube search surfaced broader trail histories. No clear match for the wheels changing jobs surfaced. Native ranking unknown. The same viewer might choose [Australian cash](https://www.youtube.com/shorts/dw87PjkLafo) for another unlikely object put in water and tested.
+
+For a possible illustrated article, keep the 1847 Brown journey, 1852 Meeker crossing and 1862 Bristol journey as separate recollections of a method. No claim that one traveler taught the next. Check the years, distinguish event and publication dates, and keep the draft and approvals on the Mac.

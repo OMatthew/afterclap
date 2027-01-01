@@ -98,3 +98,7 @@ Saved and reopened Tuesday, December 29, 2026 at 2:30 p.m. Chicago, UTC−06. Pr
 [Why Do Countries Want Landmines Back?](https://www.youtube.com/watch?v=Yh7wiVnWSrU) appeared on @afterclapstories/videos at 8:19. The player offered manual English separately from automatic captions. Selected manual English, but playback buffered at 0:00 even after reload. Neither moving picture nor rendered cues verified here. This does not establish a defect in the upload.
 
 [Messines](https://www.youtube.com/shorts/1Ekpquxtv38) still links to B-59. Verify playback, visible cues and the matching private record first. Reconcile the link in the correct Studio channel. Keep the approved article and timeline private until the fresh receipt and protected build pass. No deployment or IndexNow submission.
+
+## Jan 1 · First cue visible
+
+Matched the Videos tab, title and public ID again. The English opening cue appeared at 0:00. Playback remained at zero with a spinner after reload. No moving frames or advancing cue sequence verified. Messines still links to B-59. Keep the companion and timeline private until the Mac verification and publication checks pass.

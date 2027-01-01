@@ -25,3 +25,7 @@ Verified existing schedule in Afterclap Studio for Dec 28 at 2:30 PM Central (UT
 ## Dec 30 · Listed publicly
 
 [Australian cash](https://www.youtube.com/shorts/dw87PjkLafo) matches the public channel and archive entry. Player kept buffering after reload. Confirm playback, English cues, actual publication time, notices and the private release record on the Mac. Recover first day privately. No upload or archive change.
+
+## Jan 1 · Public check
+
+Title and ID still match the latest Short. Player buffered after reload. Motion and English captions remain unverified. Keep the existing listing and archive record.
